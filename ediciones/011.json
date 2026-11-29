@@ -1,0 +1,89 @@
+{
+  "numero": "011",
+  "fecha": "2026-11-29",
+  "fecha_texto": "domingo 29 nov 2026",
+  "fecha_corta": "29 nov",
+  "nota_edicion": "Domingo flojo de noticias y sin newsletters de Gestión ni El Comercio en el correo. Dos notas son del jueves 26 (Capeco y CADE); el resto, de viernes a hoy.",
+  "portada": {
+    "tema": "inmo",
+    "minutos": 4,
+    "titular": "El Estado ya ubicó 53 terrenos propios para levantar megaproyectos de vivienda social",
+    "que_paso": "El ministro de Vivienda, Mauricio Arnillas, dijo que identificaron 53 terrenos piloto del Estado en todo el país para megaproyectos de vivienda de interés social, dentro de la estrategia Ciudad de Oportunidades. La cifra podría crecer con convenios con municipios y las Fuerzas Armadas. (Infobae, sábado 28.)",
+    "por_que_importa": "Ayer vimos la idea; hoy hay una lista. Si el Estado pone suelo habilitado, aparece oferta de terrenos grandes para vivienda social que hoy no existe en el mercado, y las inmobiliarias entran solo a construir.",
+    "zoom": "El modelo: el Estado deja el terreno con agua, desagüe, pistas, colegios, postas, áreas verdes y hasta un pequeño parque industrial, usando obras por impuestos (empresas que pagan parte de su impuesto a la renta haciendo obras) o inversión privada. Arnillas habló de un megaproyecto vertical de 20 mil viviendas: a esa escala, el costo de agua y saneamiento se reparte entre muchas unidades. Es fruto de 110 días de trabajo; no se dieron ubicaciones ni fechas.",
+    "para_conversar": "La pregunta clave es dónde están los 53 terrenos y con qué calendario. Sin ubicaciones no se puede estimar demanda ni precios. Y un proyecto de 20 mil unidades necesita un comprador con crédito: ahí vuelven Techo Propio y el bono.",
+    "fuente": "https://www.infobae.com/peru/2026/11/28/gobierno-ya-tiene-claro-los-53-terrenos-que-posee-para-realizar-megaproyectos-de-vivienda/"
+  },
+  "historias": [
+    {
+      "tema": "inmo",
+      "visual": "bars",
+      "titulo": "indecopi remata 30 inmuebles este lunes",
+      "bajada": "Hay un depa en Los Olivos desde S/ 182,626.",
+      "que_paso": "Indecopi remata el lunes 30, desde las 8:40 a. m. en su sede de San Borja, 30 inmuebles embargados en Lima, Junín y Arequipa. Ejemplos de precio base: una casa en Huancayo desde S/ 51,582, un departamento en Los Olivos desde S/ 182,626 y una casa en Arequipa desde S/ 44,905. (Tu Diario Huánuco con datos de Indecopi y Andina, sábado 28.)",
+      "por_que_importa": "Los remates son un termómetro de precios por debajo del mercado. Para pujar hay que dejar al menos el 10% del valor de tasación (lo que un perito dice que vale el inmueble) en efectivo o cheque de gerencia.",
+      "para_conversar": "Comparar el precio base del depa en Los Olivos con lo que se pide por m² en proyectos nuevos de la zona es un buen ejercicio de valuación. Ojo: en un remate compras con cargas y estado reales, sin visita como en una venta normal.",
+      "fuente": "https://tudiariohuanuco.pe/hogar/remate-indecopi-30-noviembre-inmuebles-huancayo-lima-arequipa/"
+    },
+    {
+      "tema": "inmo",
+      "visual": "curve",
+      "titulo": "más de S/ 18 mil millones de obra pública se quedarían sin gastar",
+      "bajada": "Capeco dice que el MEF es muy optimista con la inversión hasta 2028.",
+      "que_paso": "Con el presupuesto ejecutado al 62%, Capeco calcula que al cierre de 2026 quedarán sin invertir más de S/ 18 mil millones. El MEF proyecta que la inversión pública crezca 2.2% este año, 9.4% en 2027 y 5.7% en 2028; Guido Valdivia, de Capeco, cree que esas cifras son demasiado optimistas. (Gestión, jueves 26.)",
+      "por_que_importa": "La obra pública (pistas, agua, colegios) es la que habilita suelo para vivienda. Si se ejecuta menos de lo previsto, los terrenos tardan más en tener servicios y los proyectos se retrasan. Conecta directo con la portada de hoy.",
+      "para_conversar": "Cinco programas sí gastarían todo su presupuesto: PRONIS, Agua Segura, ATU, ANIN y Provías. Los rezagados: el programa de saneamiento urbano, la Municipalidad de Lima y el de irrigaciones.",
+      "fuente": "https://gestion.pe/economia/mef-esta-siendo-muy-optimista-sobre-inversion-publica-hasta-2028-advierte-capeco-noticia/"
+    },
+    {
+      "tema": "ia",
+      "visual": "steps",
+      "titulo": "solo 1 de cada 3 empresas peruanas ya usa ia",
+      "bajada": "En la región son 43%. En CADE propusieron una ruta de tres pasos.",
+      "que_paso": "Víctor Laguna, CEO de PathPilot, contó en CADE Ejecutivos que el 33% de las empresas peruanas ha implementado IA, 10 puntos debajo del 43% regional. Su ruta: primero personas (dar acceso a herramientas), luego procesos (elegir qué tareas optimizar) y al final experiencia del cliente. (Correo, jueves 26.)",
+      "por_que_importa": "Brooke Weddle, de McKinsey, dijo en el mismo panel que los agentes de IA (programas que ejecutan tareas por su cuenta, no solo responden) sirven para revisar solicitudes y procesar documentos, con un humano decidiendo al final. Eso es medio trabajo de una consultoría inmobiliaria: leer partidas, contratos y estudios de mercado.",
+      "para_conversar": "Prueba el paso 2 en tu chamba: elige una tarea repetitiva (resumir fichas de proyectos, armar una tabla de comparables) y mide cuántas horas te ahorra un asistente de IA en una semana.",
+      "fuente": "https://diariocorreo.pe/peru/cade-2026-victor-laguna-revela-que-solo-el-33-de-empresas-peruanas-ha-implementado-ia-noticia/"
+    },
+    {
+      "tema": "fin",
+      "visual": "curve",
+      "titulo": "el mercado da casi por hecho que la fed sube tasas en diciembre",
+      "bajada": "Antes, el viernes 4 sale el empleo de EE. UU.",
+      "que_paso": "La Reserva Federal (el banco central de EE. UU.) se reúne el 8 y 9 de diciembre. En Polymarket (un mercado de apuestas) la probabilidad de una subida de 0.25 puntos estaba en 94.5% este domingo. Esta semana sale el empleo de noviembre: se esperan 90 mil puestos nuevos, frente a 165 mil del mes anterior. (Rio Times, domingo 29.)",
+      "por_que_importa": "Cuando la Fed sube, el dólar tiende a fortalecerse y el crédito se encarece en todo el mundo, incluido Perú. Para inmobiliario, eso presiona las tasas hipotecarias justo cuando las inmobiliarias ya pelean con una tasa local más alta.",
+      "para_conversar": "Dato local de la semana: el martes 1 sale la inflación de Lima de noviembre; el consenso espera 0.24% mensual.",
+      "fuente": "https://www.riotimesonline.com/key-market-events-for-the-week-of-november-30-december-4-2026/"
+    },
+    {
+      "tema": "peru",
+      "visual": "dots",
+      "titulo": "pwc ve inversionistas extranjeros mirando al perú",
+      "bajada": "Llegan consultas para comprar empresas; 2027 podría ser el año de cerrar tratos.",
+      "que_paso": "Gino Menchola, socio principal de PwC Perú, dijo a Andina en CADE que hay mucho interés de inversionistas internacionales. PwC recibe pedidos para evaluar empresas con miras a comprarlas o invertir, sobre todo en minería, hidrocarburos y agroindustria. (Andina, domingo 29.)",
+      "por_que_importa": "Espera que en 2027 se concreten inversiones, ventas de empresas y llegada de marcas, pese a El Niño. Y nota que el comercio y el retail se expanden fuera de Lima: más centros comerciales y cadenas en otras ciudades.",
+      "para_conversar": "Retail en provincias es demanda de terrenos y locales comerciales. Sus dos retos para que pase: menos trámites y más seguridad, jurídica y ciudadana.",
+      "fuente": "https://andina.pe/agencia/noticia-pwc-peru-esta-mira-inversionistas-internacionales-y-regiones-ofrecen-oportunidades-1101819.aspx"
+    },
+    {
+      "tema": "mundo",
+      "visual": "grid",
+      "titulo": "la opep+ se reúne hoy con el petróleo encima de us$ 85",
+      "bajada": "Lo esperado: que mantenga sus metas de producción hasta inicios de 2027.",
+      "que_paso": "El WTI (el petróleo de referencia en EE. UU.) subió 1.90% el viernes, a US$ 85.76, antes de la reunión ministerial de la OPEP+ de este domingo 29. El consenso apunta a que el cartel extienda sus metas actuales de producción hasta inicios de 2027. El oro también subió: 2.45%, a US$ 3,670.80. (FXStreet, viernes 27.)",
+      "por_que_importa": "Petróleo caro es combustible y transporte más caros, y eso se filtra a la inflación y a los costos de construcción. Si la OPEP+ sorprende, el analista ve al crudo probando US$ 88-90; si no, el riesgo es una baja hacia US$ 80.",
+      "para_conversar": "Oro en alza y petróleo firme suelen leerse como señal de nervios en el mercado. Con la Fed subiendo tasas en dos semanas, diciembre viene movido.",
+      "fuente": "https://www.fxstreet.com/analysis/gold-rebounds-oil-holds-85-and-crypto-tests-a-floor-how-november-ends-and-what-awaits-in-december-202611271019"
+    }
+  ],
+  "flashcards": [
+    { "q": "¿Cuántos terrenos del Estado identificó Vivienda para megaproyectos?", "a": "53 terrenos piloto en todo el país, y la cifra podría crecer con municipios y FF. AA." },
+    { "q": "¿Qué son las obras por impuestos?", "a": "Empresas que adelantan parte de su impuesto a la renta haciendo obras públicas. Vivienda quiere usarlas para habilitar terrenos." },
+    { "q": "¿Cuánto hay que dejar para pujar en un remate de Indecopi?", "a": "Al menos el 10% del valor de tasación, en efectivo o cheque de gerencia." },
+    { "q": "¿Qué porcentaje de empresas peruanas ha implementado IA?", "a": "33%, frente al 43% regional (PathPilot, en CADE)." },
+    { "q": "¿Cuánta obra pública quedaría sin gastar en 2026, según Capeco?", "a": "Más de S/ 18 mil millones, con el presupuesto ejecutado al 62%." },
+    { "q": "¿Cuándo se reúne la Fed y qué espera el mercado?", "a": "El 8 y 9 de diciembre; Polymarket daba 94.5% a una subida de 0.25 puntos." }
+  ],
+  "respuestas": [],
+  "curiosidades": []
+}

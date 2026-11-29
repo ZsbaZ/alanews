@@ -1,6 +1,13 @@
 {
   "ediciones": [
     {
+      "numero": "011",
+      "fecha_corta": "29 nov",
+      "dia": "dom",
+      "titular": "El Estado ya ubicó 53 terrenos propios para levantar megaproyectos de vivienda social",
+      "archivo": "ediciones/011.json"
+    },
+    {
       "numero": "010",
       "fecha_corta": "28 nov",
       "dia": "sáb",
