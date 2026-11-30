@@ -1,0 +1,90 @@
+{
+  "numero": "012",
+  "fecha": "2026-11-30",
+  "fecha_texto": "lunes 30 nov 2026",
+  "fecha_corta": "30 nov",
+  "nota_edicion": "Sin newsletters de Gestión ni El Comercio en el correo. Todo es de viernes a hoy; la nota de Mivivienda salió el viernes 27 en la noche.",
+  "portada": {
+    "tema": "fin",
+    "minutos": 4,
+    "titular": "Si la Fed sube el 9 de diciembre, la distancia con el BCRP queda en apenas 0.25 puntos",
+    "que_paso": "Un análisis del IPE en Gestión (sábado 28) junta dos presiones: El Niño doble (costero y global a la vez, algo que solo pasó en 1982-1983 y 1997-1998) y la Fed. El mercado le da más de 90% de probabilidad a que la Fed suba su tasa el 9 de diciembre desde el rango de 3.75%-4%. El BCRP ya subió de 4.25% a 4.50% a mediados de noviembre.",
+    "por_que_importa": "El diferencial de tasas (cuánto más paga invertir en soles que en dólares) se achicaría a 0.25 puntos. Menos premio por estar en soles puede empujar al dólar hacia arriba, y alrededor de 25% de la canasta del IPC está ligada al tipo de cambio. Eso presiona al BCRP a no bajar tasas, y las hipotecarias siguen la misma dirección.",
+    "zoom": "La inflación de octubre llegó a 5.3%, la más alta desde agosto de 2023. Transporte subió 15.8% y alimentos 6.3%. El petróleo WTI pasó de US$65 en febrero a US$102 en octubre. El FMI subió su proyección de inflación 2027 para Perú de 1.8% a 2.6%.",
+    "para_conversar": "Para un cliente que compra con crédito, la pregunta ya no es cuándo bajan las tasas sino cuánto más pueden subir. Por eso las inmobiliarias están saliendo con ofertas antes de que se enfríen las ventas.",
+    "fuente": "https://gestion.pe/economia/el-nino-y-tasas-de-interes-diferencial-de-tasas-entre-fed-y-bcrp-se-acortaria-en-un-contexto-de-fenomeno-doble-noticia/"
+  },
+  "historias": [
+    {
+      "tema": "inmo",
+      "visual": "bars",
+      "titulo": "mivivienda apunta a 1.25 millones de viviendas en cinco años",
+      "bajada": "Para este año proyecta cerca de 70 mil operaciones.",
+      "que_paso": "Gerardo Freiberg, presidente del directorio del Fondo Mivivienda, fijó la meta de impulsar 1,250,000 viviendas en el gobierno. Para 2026 proyecta unos 9,500 créditos con recursos del fondo y más de 60,000 intervenciones con la cobertura de riesgo de Techo Propio: cerca de 70,000 en total. (Infobae, viernes 27.)",
+      "por_que_importa": "La meta es enorme frente a la realidad: el fondo tiene más de 1,500 convenios con gobiernos locales, pero el bono sigue siendo el cuello de botella. Para 2027 el presupuesto inicial supera los S/ 500 millones (S/ 463.8 millones para el Bono Familiar Habitacional y S/ 85 millones para el Bono del Buen Pagador).",
+      "para_conversar": "Capeco advierte que, sin subsidios, la modalidad de vivienda nueva de Techo Propio podría casi desaparecer en 2027. La meta depende de que llegue la plata.",
+      "fuente": "https://www.infobae.com/peru/2026/11/27/fondo-mivivienda-proyecta-impulsar-la-construccion-de-125-millones-de-viviendas-durante-el-actual-gobierno/"
+    },
+    {
+      "tema": "inmo",
+      "visual": "dots",
+      "titulo": "proinversión le ofrece a colombia us$ 42 mil millones en obras",
+      "bajada": "87 proyectos y 9 adendas para ejecutar hasta 2030.",
+      "que_paso": "ProInversión presentó en Cartagena, el sábado 28, una cartera de 87 proyectos y 9 adendas (cambios a contratos ya firmados) por US$ 42,000 millones. Hoy 16 empresas colombianas participan en 28 proyectos concesionados, con unos US$ 2,634 millones invertidos. (Infobae, domingo 29.)",
+      "por_que_importa": "Carreteras, agua y energía son lo que vuelve rentable un terreno. Además, obras por impuestos ya suma S/ 28,268 millones adjudicados y S/ 15,946 millones en cartera (al 18 de noviembre).",
+      "para_conversar": "Perú está 4.º de 26 países de la región en asociaciones público-privadas según el Infrascopio del BID. Hoy el ministro Cuba va al Senado justo a hablar de cómo financiar obras por impuestos.",
+      "fuente": "https://www.infobae.com/peru/2026/11/29/colombia-podria-acceder-a-una-cartera-de-us-42000-millones-en-proyectos-de-infraestructura-en-peru/"
+    },
+    {
+      "tema": "ia",
+      "visual": "nodes",
+      "titulo": "openai apaga hoy agent builder",
+      "bajada": "Lo que no se exportó, se pierde.",
+      "que_paso": "OpenAI cierra este lunes 30 Agent Builder, su herramienta visual para armar agentes de IA (programas que encadenan pasos y herramientas por su cuenta). Con ella se van los prompts reutilizables y Evals. Lo anunció el 3 de junio, con unos 180 días de aviso. (Infobae, domingo 29.)",
+      "por_que_importa": "Los reemplazos son el Agents SDK (código en Python o TypeScript) o los agentes de espacio de trabajo dentro de ChatGPT. El código exportado es un punto de partida: hay que volver a conectar credenciales y servicios y probarlo de nuevo.",
+      "para_conversar": "Lección para cualquier flujo con IA en la chamba: documenta las instrucciones y los casos de prueba fuera de la plataforma. Las herramientas cambian rápido; tu proceso no debería depender de una sola.",
+      "fuente": "https://www.infobae.com/tecno/2026/11/29/openai-cerrara-el-30-de-noviembre-agent-builder-su-herramienta-para-crear-agentes-de-ia/"
+    },
+    {
+      "tema": "fin",
+      "visual": "curve",
+      "titulo": "el dólar cerró la semana en S/ 3.455",
+      "bajada": "Bajó desde S/ 3.474 del jueves y hoy abrió en S/ 3.4549.",
+      "que_paso": "Según el BCRP, el dólar cerró el viernes 27 en S/ 3.4550, frente a S/ 3.4740 del jueves. En el año acumula una subida de 2.71% (2025 cerró en S/ 3.364). Este lunes abrió en S/ 3.4549, según datos preliminares de Bloomberg. (Infobae, sábado 28; La República, lunes 30.)",
+      "por_que_importa": "Muchos departamentos se cotizan o se comparan en dólares. Con la Fed a punto de subir (ver portada), el respiro del viernes podría durar poco.",
+      "para_conversar": "La brecha en bancos es grande: hoy el BCP vende a S/ 3.540 y el BBVA a S/ 3.608. Para una cuota inicial en dólares, cotizar en casa de cambio (venta S/ 3.442) hace diferencia.",
+      "fuente": "https://www.infobae.com/peru/2026/11/28/dolar-cierra-esta-semana-a-la-baja-en-s-34550-euro-tambien-continua-en-caida/"
+    },
+    {
+      "tema": "peru",
+      "visual": "curve",
+      "titulo": "el mef baja su apuesta de crecimiento a 3.1%",
+      "bajada": "Y alista otro crédito suplementario para enero.",
+      "que_paso": "El MEF recortó su proyección de crecimiento 2026 de 3.4% a 3.1%, en parte por El Niño; para 2027 mantiene 3.4%. Además prepara un nuevo crédito suplementario (más presupuesto aprobado a mitad de año) desde enero de 2027, con prioridad en colegios, Pensión 65 y Juntos. El monto aún no está definido. (Gestión, domingo 29.)",
+      "por_que_importa": "En octubre el Congreso ya aprobó hasta S/ 8,228.4 millones por El Niño e infraestructura. Más gasto con menos crecimiento empuja el déficit: el propuesto para 2027 es 1.4% del PBI, y la meta de 1% recién se alcanzaría en 2031.",
+      "para_conversar": "Menos crecimiento suele significar menos empleo formal, y sin empleo formal no hay crédito hipotecario. Es el dato que conecta la macro con la demanda de vivienda.",
+      "fuente": "https://gestion.pe/economia/gobierno-de-peru-alista-un-nuevo-credito-suplementario-lo-que-incorporara-segun-el-mef-noticia/"
+    },
+    {
+      "tema": "mundo",
+      "visual": "grid",
+      "titulo": "la opep+ no se pone de acuerdo sobre 2027",
+      "bajada": "Las cuotas actuales siguen; lo demás se decide en junio.",
+      "que_paso": "En su reunión del domingo 29, la OPEP+ no logró acordar las metas de producción para 2027: Irak cuestionó cómo se mide la capacidad de cada país. Según delegados, las cuotas actuales siguen en el primer trimestre y las siguientes se fijarán en la reunión de junio, o antes si el mercado lo permite. (Reuters vía Business Day, domingo 29.)",
+      "por_que_importa": "Hay grietas: Emiratos Árabes Unidos ya salió del grupo e Irak amenaza con irse si no le suben la cuota. Rystad Energy proyecta para 2027 un exceso de oferta de 5 millones de barriles diarios, cerca de 5% de la demanda mundial.",
+      "para_conversar": "Si el petróleo baja en 2027, alivia transporte e inflación en Perú, justo lo que hoy aprieta al BCRP. Este año pasó de US$ 100 por la guerra con Irán.",
+      "fuente": "https://www.businessday.co.za/world/2026-11-29-opec-fails-to-agree-on-key-2027-decisions-as-rifts-emerge/"
+    }
+  ],
+  "flashcards": [
+    { "q": "¿A cuánto subió el BCRP su tasa de referencia en noviembre?", "a": "De 4.25% a 4.50%, su primera subida en casi cuatro años." },
+    { "q": "¿Qué es el diferencial de tasas Fed–BCRP?", "a": "Cuánto más rinde estar en soles que en dólares. Si la Fed sube el 9 de diciembre, quedaría en 0.25 puntos." },
+    { "q": "¿Cuál fue la inflación de octubre en Perú según el IPE?", "a": "5.3%, la más alta desde agosto de 2023." },
+    { "q": "¿Cuántas viviendas quiere impulsar el Fondo Mivivienda en el gobierno?", "a": "1,250,000. Para 2026 proyecta cerca de 70,000 operaciones." },
+    { "q": "¿Qué es una adenda en una concesión?", "a": "Un cambio a un contrato ya firmado. ProInversión ofreció 87 proyectos y 9 adendas por US$ 42,000 millones." },
+    { "q": "¿Qué reemplaza a Agent Builder de OpenAI?", "a": "El Agents SDK (código) o los agentes de espacio de trabajo en ChatGPT." },
+    { "q": "¿A cuánto bajó el MEF su proyección de crecimiento 2026?", "a": "De 3.4% a 3.1%." }
+  ],
+  "respuestas": [],
+  "curiosidades": []
+}

@@ -1,6 +1,13 @@
 {
   "ediciones": [
     {
+      "numero": "012",
+      "fecha_corta": "30 nov",
+      "dia": "lun",
+      "titular": "Si la Fed sube el 9 de diciembre, la distancia con el BCRP queda en apenas 0.25 puntos",
+      "archivo": "ediciones/012.json"
+    },
+    {
       "numero": "011",
       "fecha_corta": "29 nov",
       "dia": "dom",
