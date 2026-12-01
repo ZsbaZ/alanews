@@ -1,0 +1,90 @@
+{
+  "numero": "013",
+  "fecha": "2026-12-01",
+  "fecha_texto": "martes 1 dic 2026",
+  "fecha_corta": "1 dic",
+  "nota_edicion": "Sin newsletters de Gestión ni El Comercio en el correo. La nota de Algeciras es exclusiva para suscriptores de Gestión: vale la pena leerla completa allá.",
+  "portada": {
+    "tema": "fin",
+    "minutos": 4,
+    "titular": "Los precios en Lima subieron 1.08% en noviembre y ya acumulan 6.01% en el año",
+    "que_paso": "El INEI publicó hoy en El Peruano el IPC de noviembre. En Lima Metropolitana los precios subieron 1.08% en el mes, el salto más grande desde marzo (2.38%). A nivel nacional, 0.99%. En lo que va del año, Lima acumula 6.01% y el país 5.64%.",
+    "por_que_importa": "La meta del BCRP es entre 1% y 3% al año, y solo en once meses ya se pasó del doble del techo. Con la inflación así, el BCRP no tiene espacio para bajar su tasa (hoy 4.50%), y las hipotecarias y créditos de consumo siguen caros.",
+    "zoom": "Mes a mes en Lima: octubre 0.57%, noviembre 1.08%. La aceleración es clara. La publicación oficial no trae el desglose por rubros ni la tasa de 12 meses; eso sale en el boletín del INEI.",
+    "para_conversar": "Si la Fed sube el 9 de diciembre y la inflación local sigue así, la próxima reunión del BCRP se pone interesante. Para un comprador, la pregunta es si cerrar la tasa ahora o esperar.",
+    "fuente": "https://busquedas.elperuano.pe/dispositivo/NL/2579910-1"
+  },
+  "historias": [
+    {
+      "tema": "inmo",
+      "visual": "dots",
+      "titulo": "algeciras quiere una ciudad nueva en el sur chico",
+      "bajada": "Punta Pacífico: más de 2,550 viviendas junto a Puntamar.",
+      "que_paso": "Grupo Algeciras tiene factibilidad para más de 2,550 viviendas en Punta Pacífico, al lado de Boulevard Puntamar (km 42 de la Panamericana Sur). Es un espacio de 16 hectáreas que se activaría en 2027, del tamaño de un distrito como Barranco o Pueblo Libre. Habla Rafael Villanueva, gerente general. (Gestión, lunes 30.)",
+      "por_que_importa": "Es el modelo de 'ciudad completa': vivienda + comercio + colegio (con un fondo que pondrá más de US$ 5 millones) + Sodimac en 2028. Las ventas de Puntamar subieron 45% desde octubre frente a la temporada anterior.",
+      "para_conversar": "El sur chico deja de ser solo playa de verano. Si llega el colegio y el retail, la vivienda permanente tiene sentido. Buen caso para comparar con proyectos en Lima Norte y Este.",
+      "fuente": "https://gestion.pe/g-de-gestion/sur-de-lima-proyectan-una-nueva-ciudad-con-mas-de-2550-viviendas-noticia/"
+    },
+    {
+      "tema": "inmo",
+      "visual": "bars",
+      "titulo": "las chilenas siguen apostando por lima",
+      "bajada": "Echeverría Izquierdo pondrá US$ 180 millones en 2027.",
+      "que_paso": "Echeverría Izquierdo, que opera en Perú con la marca Senda, invertirá US$ 180 millones en nuevos proyectos en 2027. Lleva 12 años aquí y Perú ya es cerca de un tercio de los ingresos de su división inmobiliaria. Paz Corp, otra chilena, destina US$ 40 millones en 2026. (Gestión, lunes 30, con DF.)",
+      "por_que_importa": "El argumento de fondo: las ventas de viviendas nuevas en Lima y Callao crecieron 26% entre enero y septiembre. Paz escrituró (formalizó la venta ante notario) 575 unidades, 22.1% más; Besalco, 475, 23.4% más.",
+      "para_conversar": "Chile está frío y Perú vende. Más competencia extranjera presiona precios de terrenos en Lima Moderna, donde todos quieren estar.",
+      "fuente": "https://gestion.pe/economia/empresas/echeverria-izquierdo-invertira-us-180-millones-en-proyectos-inmobiliarios-en-peru-noticia/"
+    },
+    {
+      "tema": "ia",
+      "visual": "nodes",
+      "titulo": "amazon arma su propio office con agentes adentro",
+      "bajada": "Quick Docs, Sheets y Slides, presentados en re:Invent.",
+      "que_paso": "AWS lanzó en re:Invent (lunes 30) Quick Docs, Quick Sheets y Quick Slides: documentos, hojas de cálculo y presentaciones pensados para que personas y agentes de IA trabajen juntos. Docs entra en preview en diciembre; Sheets y Slides, en enero de 2027.",
+      "por_que_importa": "Quick Sheets soporta más de 500 funciones de hoja de cálculo y tablas dinámicas. La idea: si entra un nuevo trato en el CRM, el agente actualiza solo la proyección financiera, o te avisa si un dato nuevo afecta tu borrador.",
+      "para_conversar": "Eso es justo lo que se hace en asesoría inmobiliaria: modelos que cambian cuando cambia un supuesto. Microsoft, Google y ahora Amazon pelean por ser donde vive ese modelo. Aún no hay precios publicados.",
+      "fuente": "https://www.thestack.technology/re-invent-day-1-aws-wants-a-bite-of-microsoft-office-neptune-gives-agents-baby-graphs-and-more/"
+    },
+    {
+      "tema": "fin",
+      "visual": "curve",
+      "titulo": "wall street ya da por hecha la subida de la fed",
+      "bajada": "25 puntos básicos el 9 de diciembre, y quizás tres alzas más.",
+      "que_paso": "El mercado descuenta que la Fed subirá su tasa 25 puntos básicos (0.25 puntos) el 9 de diciembre, y cerca de tres alzas hasta mediados de 2027. El bono del Tesoro a dos años subió a 4.74%. Noviembre fue duro: el Nasdaq 100 perdió más de 5%, el oro cerca de 5.5% y el bitcoin más de 23%. (Bloomberg Línea, lunes 30.)",
+      "por_que_importa": "Tasas más altas en EE. UU. atraen capital hacia el dólar y le quitan margen al BCRP. Es la otra mitad de la portada de hoy.",
+      "para_conversar": "Aun así, Morgan Stanley proyecta el S&P 500 en 8,700 puntos al cierre de 2027, cerca de 20% sobre el cierre del viernes. Los optimistas no se han ido.",
+      "fuente": "https://www.bloomberglinea.com/mercados/sp-500-avanza-con-el-repunte-de-la-ia-y-la-atencion-del-mercado-puesta-en-la-fed/"
+    },
+    {
+      "tema": "peru",
+      "visual": "steps",
+      "titulo": "el reinfo vence en un mes y el congreso quiere estirarlo",
+      "bajada": "Hoy se debate ampliarlo hasta diciembre de 2028.",
+      "que_paso": "El Reinfo (registro temporal de mineros en formalización) vence el 31 de diciembre. Hoy la comisión de Energía y Minas debate un predictamen que lo amplía dos años, hasta diciembre de 2028. El ministro Guillermo Shinno dice que eso protege a la minería ilegal y pide aprobar la Ley MAPE antes de fin de año. (Infobae, lunes 30.)",
+      "por_que_importa": "Si no hay nuevo marco, desde el 1 de enero los mineros en formalización pasarían a la ilegalidad. La semana pasada 50 gremios, universidades y organizaciones pidieron no ampliarlo. Keiko Fujimori también está en contra.",
+      "para_conversar": "Es un pulso Gobierno vs. Congreso con marcha incluida frente al Congreso. Lo que salga define la imagen de Perú ante inversionistas mineros, y la minería mueve buena parte de la inversión privada.",
+      "fuente": "https://www.infobae.com/peru/2026/11/30/ministro-de-energia-propuesta-de-yenifer-paredes-de-extender-reinfo-hasta-2028-da-proteccion-legal-a-la-mineria-ilegal/"
+    },
+    {
+      "tema": "mundo",
+      "visual": "grid",
+      "titulo": "europa baja un poco la fiebre",
+      "bajada": "La inflación de la eurozona cayó a 3.7% en noviembre.",
+      "que_paso": "Según el dato preliminar de Eurostat (hoy), la inflación de la eurozona bajó a 3.7% en noviembre desde 4% en octubre. Los economistas esperaban 3.9%. La subyacente (sin energía ni alimentos) quedó en 2.4%. (Whistlebuzz, con datos de Eurostat, martes 1.)",
+      "por_que_importa": "Igual está lejos de la meta de 2% del BCE, que ya subió dos veces este año, de 2% a 2.5%, y el mercado espera otra subida en diciembre. El empuje viene de la energía por la guerra con Irán.",
+      "para_conversar": "Europa, EE. UU. y Perú están en el mismo modo: subir tasas por el petróleo. Dinero caro en todo el mundo significa menos apetito por invertir en mercados emergentes.",
+      "fuente": "https://whistlebuzz.com/economy/2026/12/01/eurozone-inflation-slows-from-three-year-high-as-interest-rate-hike-looms/"
+    }
+  ],
+  "flashcards": [
+    { "q": "¿Cuánto subieron los precios en Lima en noviembre 2026?", "a": "1.08% en el mes; 6.01% acumulado en el año (INEI)." },
+    { "q": "¿Cuál es el rango meta de inflación del BCRP?", "a": "Entre 1% y 3% anual. Hoy la acumulada de Lima ya pasa el doble del techo." },
+    { "q": "¿Qué es Punta Pacífico?", "a": "El proyecto de Grupo Algeciras junto a Puntamar (km 42): más de 2,550 viviendas en 16 hectáreas desde 2027." },
+    { "q": "¿Cuánto invertirá Echeverría Izquierdo en Perú en 2027?", "a": "US$ 180 millones, a través de su marca Senda." },
+    { "q": "¿Qué son Quick Docs, Sheets y Slides?", "a": "La suite de AWS con agentes de IA integrados. Docs en preview en diciembre; Sheets y Slides en enero 2027." },
+    { "q": "¿Qué es el Reinfo y cuándo vence?", "a": "El registro temporal de mineros en formalización. Vence el 31 de diciembre de 2026, salvo que el Congreso lo amplíe." },
+    { "q": "¿Cuánto fue la inflación de la eurozona en noviembre?", "a": "3.7%, desde 4% en octubre (dato preliminar de Eurostat)." }
+  ],
+  "respuestas": [],
+  "curiosidades": []
+}

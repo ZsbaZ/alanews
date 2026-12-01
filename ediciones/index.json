@@ -1,6 +1,13 @@
 {
   "ediciones": [
     {
+      "numero": "013",
+      "fecha_corta": "1 dic",
+      "dia": "mar",
+      "titular": "Los precios en Lima subieron 1.08% en noviembre y ya acumulan 6.01% en el año",
+      "archivo": "ediciones/013.json"
+    },
+    {
       "numero": "012",
       "fecha_corta": "30 nov",
       "dia": "lun",
