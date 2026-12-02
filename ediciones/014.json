@@ -1,0 +1,90 @@
+{
+  "numero": "014",
+  "fecha": "2026-12-02",
+  "fecha_texto": "miércoles 2 dic 2026",
+  "fecha_corta": "2 dic",
+  "nota_edicion": "Sin newsletters de Gestión ni El Comercio en el correo hoy. Todo sale de fuentes abiertas.",
+  "portada": {
+    "tema": "inmo",
+    "minutos": 4,
+    "titular": "Surquillo ya vende más viviendas que San Isidro, según CAPECO",
+    "que_paso": "CAPECO presentó su Informe Económico de la Construcción N.° 107 (tercer trimestre). Las ventas de vivienda Mivivienda subieron 26.2% frente al mismo periodo de 2025. Y en el ranking de distritos que más venden, Surquillo sacó a San Isidro del sexto lugar. Lince entró al top 10 en lugar de La Victoria.",
+    "por_que_importa": "El dinero se está moviendo a distritos de Lima Moderna con precios más alcanzables. En los últimos cuatro trimestres las ventas crecieron 64.6% en Surquillo, 50.9% en San Miguel, 41.4% en Magdalena y 35.2% en San Isidro. Para un estudio de mercado, el mapa de 'distritos calientes' está cambiando.",
+    "zoom": "Rango 4 de Mivivienda (los tramos de precio del crédito; a mayor rango, vivienda más cara): +36.8% y 40.6% de las unidades vendidas. Rango 5: 49.4% de las ventas, +19%. Los depas de 31 a 50 m² subieron 46% en ventas y ya son 24.5% de la oferta.",
+    "para_conversar": "Depas más chicos, distritos 'puente' y crédito Mivivienda: ese es el combo que está moviendo el mercado. ¿Cuánto aguanta si el BCRP sigue subiendo la tasa?",
+    "fuente": "https://www.revistaeconomia.com/mercado-inmobiliario-de-lima-mantiene-dinamismo-y-surquillo-supera-a-san-isidro-en-venta-de-viviendas/"
+  },
+  "historias": [
+    {
+      "tema": "inmo",
+      "visual": "dots",
+      "titulo": "besco quiere vender su strip center del rímac",
+      "bajada": "Y su comprador típico tiene 38 años.",
+      "que_paso": "En CADE Ejecutivos, Javier Salazar, presidente ejecutivo de Besco, dijo que esperan cerrar 2026 con US$ 120 millones en ventas, un año parecido al anterior. Proyectan vender Las Lomas Plaza, su strip center (centro comercial pequeño al aire libre) en el Rímac. Hoy está ocupado en dos tercios, con Metro y Smart Fit de anclas. (El Comercio, martes 1.)",
+      "por_que_importa": "Es la lógica de 'construir, estabilizar y vender': lo consideran estable con al menos 90% de ocupación y esperan llegar a 99% en 2027. Del lado vivienda, su comprador promedio tiene unos 38 años y más del 40% son solteros sin hijos.",
+      "para_conversar": "El comprador soltero explica por qué los depas se achican. Y el strip center es un activo que le interesa a fondos: buen ejemplo de cómo una inmobiliaria recicla capital.",
+      "fuente": "https://elcomercio.pe/economia/besco-inmobiliaria-proyecta-vender-su-strip-center-las-lomas-plaza-del-rimac-y-revela-el-nuevo-perfil-del-comprador-de-departamentos-cade-ejecutivos-2026-noticia/"
+    },
+    {
+      "tema": "inmo",
+      "visual": "bars",
+      "titulo": "dos o tres dormitorios: eso pide lima",
+      "bajada": "Juntos son 77% de la demanda, con datos de CODIP.",
+      "que_paso": "Madrid Inmobiliaria, con datos de CODIP, dice que la absorción mensual (qué porcentaje de la oferta se vende cada mes) pasó de 3.9% a 4.5%. Al cierre del tercer trimestre, 74.3% de las viviendas vendidas se concentró en diez distritos. Surquillo lidera con 15%; Magdalena y San Borja, 10% cada uno. (Diario UNO, martes 1.)",
+      "por_que_importa": "Por tipología: tres dormitorios 39% y dos dormitorios 38%. Y 68.4% de compradores considera indispensable la conectividad. Ojo: CAPECO mide crecimiento y CODIP mide participación, no son la misma cifra.",
+      "para_conversar": "Si te piden definir el producto de un proyecto en Lima Moderna, la respuesta segura hoy es 2-3 dormitorios con buen internet. Lo diferencial es todo lo demás.",
+      "fuente": "https://diariouno.pe/2026/12/01/ventas-de-viviendas-en-lima-aumentan-26-y-perfilan-un-mercado-mas-competitivo-en-el-2027/"
+    },
+    {
+      "tema": "ia",
+      "visual": "nodes",
+      "titulo": "amazon le pone reglas y presupuesto a los agentes",
+      "bajada": "Greenlight y Bedrock Gateway, presentados en re:Invent.",
+      "que_paso": "AWS anunció Greenlight (en preview), que convierte las políticas de una empresa en reglas fijas que los agentes de IA no pueden saltarse, y Bedrock Gateway (preview limitado), para poner presupuestos por usuario o equipo y ver cuánto cuesta cada agente. También lanzó Ergo, un modelo abierto a US$ 1 por millón de tokens de entrada y US$ 3 por millón de salida.",
+      "por_que_importa": "El freno para usar agentes en finanzas no es que no sepan hacer cosas: es el control. Ejemplo de AWS: un agente que puede aprobar devoluciones, pero solo hasta un límite. Lo mismo aplicaría a uno que toca un modelo de valorización.",
+      "para_conversar": "Primero fueron agentes que hacen tareas; ahora vienen los que tienen jefe, presupuesto y auditoría. Eso es lo que destraba su uso en una consultora.",
+      "fuente": "https://aws.amazon.com/blogs/aws/aws-builds-for-more-ambitious-agents/"
+    },
+    {
+      "tema": "fin",
+      "visual": "curve",
+      "titulo": "la inflación anual ya está en 6.27%",
+      "bajada": "Y el BCP ve otra subida de tasa en diciembre o enero.",
+      "que_paso": "Con el dato de noviembre, la inflación de los últimos 12 meses en Lima llegó a 6.27%, nivel no visto desde mediados de 2023. Los analistas ven el cierre de 2026 entre 6.4% (IPE) y 7% (Thorne & Associates). BBVA Research cree que pasará de 7% en el primer trimestre de 2027. (Gestión, miércoles 2.)",
+      "por_que_importa": "El BCP prevé que el BCRP vuelva a subir su tasa (hoy 4.50%) en diciembre o enero, sin descartar las dos reuniones. Dato a favor: sin alimentos, energía y transporte, la inflación es 2.0%. El golpe viene de papa, cebolla, limón y El Niño.",
+      "para_conversar": "La inflación 'núcleo' está tranquila; lo que sube es comida y clima. ¿Tiene sentido subir tasas por un choque de oferta? Ese es el debate.",
+      "fuente": "https://gestion.pe/economia/precios-al-alza-inflacion-alcanzo-su-nivel-mas-alto-en-tres-anos-que-esperar-al-cierre-del-2026-y-en-el-verano-noticia/"
+    },
+    {
+      "tema": "peru",
+      "visual": "steps",
+      "titulo": "cuba quiere que la inversión privada crezca a dos dígitos",
+      "bajada": "Cuatro reformas y cuatro comisiones presidenciales.",
+      "que_paso": "El ministro de Economía, Elmer Cuba, dijo en el seminario del CIES que la inversión privada hoy crece 15% y que podría mantenerse en dos dígitos si se quitan trabas. El Gobierno armó cuatro comisiones para cuatro reformas: formalización laboral, acceso al financiamiento, gestión de la inversión pública y cumplimiento tributario. (Andina, martes 1.)",
+      "por_que_importa": "El diagnóstico: demasiadas normas y poco personal en el Estado traban las obras. La laboral y la tributaria necesitan al Congreso. Aún no hay detalle de trámites ni plazos concretos.",
+      "para_conversar": "Para el sector inmobiliario, 'menos trámites' significa licencias más rápidas. La pregunta es si llega a municipalidades, que es donde se atora todo.",
+      "fuente": "https://andina.pe/agencia/noticia-mef-impulsara-reforma-para-acelerar-tramites-y-crecimiento-de-inversion-privada-1102188.aspx"
+    },
+    {
+      "tema": "mundo",
+      "visual": "curve",
+      "titulo": "el bono de eeuu a 10 años pasó el 5%",
+      "bajada": "Datos fuertes y petróleo caro empujan las tasas.",
+      "que_paso": "El rendimiento del bono del Tesoro a 10 años subió 11.5 puntos básicos el martes, a 5.066%, tras datos de manufactura (ISM) y vacantes laborales (JOLTS) más fuertes de lo esperado. El Brent iba hacia US$ 95.50 por nuevos ataques a infraestructura y buques en Medio Oriente.",
+      "por_que_importa": "El bono a 10 años es la tasa de referencia del mundo: cuando sube, el crédito se encarece en todas partes, Perú incluido. El mercado ya da casi por hecha una subida de la Fed de 25 puntos básicos en diciembre.",
+      "para_conversar": "Tasas largas arriba de 5% hacen que un inmueble con renta de 6-7% se vea menos atractivo. Así se transmite Wall Street a un fondo inmobiliario limeño.",
+      "fuente": "https://premarketdaily.com/2026/12/02/marvells-soft-outlook-and-95-oil-put-nasdaq-futures-on-the-defensive/"
+    }
+  ],
+  "flashcards": [
+    { "q": "¿Qué distrito sacó a San Isidro del sexto lugar en ventas de vivienda, según CAPECO?", "a": "Surquillo. Sus ventas crecieron 64.6% en los últimos cuatro trimestres." },
+    { "q": "¿Cuánto crecieron las ventas de vivienda Mivivienda en el tercer trimestre?", "a": "26.2% frente al mismo periodo de 2025 (CAPECO, IEC N.° 107)." },
+    { "q": "¿Qué es la absorción mensual?", "a": "El porcentaje de la oferta disponible que se vende en un mes. En Lima pasó de 3.9% a 4.5% (CODIP)." },
+    { "q": "¿Qué es un strip center?", "a": "Un centro comercial pequeño y abierto, con tiendas en fila y estacionamiento al frente. Besco quiere vender el suyo en el Rímac." },
+    { "q": "¿En cuánto está la inflación de 12 meses en Lima?", "a": "6.27% a noviembre. Sin alimentos, energía y transporte: 2.0%." },
+    { "q": "¿Qué hace AWS Greenlight?", "a": "Convierte las políticas de una empresa en reglas fijas que limitan lo que pueden hacer sus agentes de IA." },
+    { "q": "¿Por qué importa que el bono de EE.UU. a 10 años pase el 5%?", "a": "Es la tasa de referencia global: si sube, el crédito se encarece en todos lados." }
+  ],
+  "respuestas": [],
+  "curiosidades": []
+}

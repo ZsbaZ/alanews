@@ -1,6 +1,13 @@
 {
   "ediciones": [
     {
+      "numero": "014",
+      "fecha_corta": "2 dic",
+      "dia": "mié",
+      "titular": "Surquillo ya vende más viviendas que San Isidro, según CAPECO",
+      "archivo": "ediciones/014.json"
+    },
+    {
       "numero": "013",
       "fecha_corta": "1 dic",
       "dia": "mar",
