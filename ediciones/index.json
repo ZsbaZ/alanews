@@ -1,6 +1,13 @@
 {
   "ediciones": [
     {
+      "numero": "015",
+      "fecha_corta": "3 dic",
+      "dia": "jue",
+      "titular": "Barqueros compra en 'Linsidro': un terreno de US$ 2 millones a siete cuadras de San Isidro",
+      "archivo": "ediciones/015.json"
+    },
+    {
       "numero": "014",
       "fecha_corta": "2 dic",
       "dia": "mié",

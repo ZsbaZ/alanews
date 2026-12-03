@@ -1,0 +1,90 @@
+{
+  "numero": "015",
+  "fecha": "2026-12-03",
+  "fecha_texto": "jueves 3 dic 2026",
+  "fecha_corta": "3 dic",
+  "nota_edicion": "Sin newsletters de Gestión ni El Comercio en el correo; sí llegó el Rol Faro de APOYO sobre transporte.",
+  "portada": {
+    "tema": "inmo",
+    "minutos": 4,
+    "titular": "Barqueros compra en 'Linsidro': un terreno de US$ 2 millones a siete cuadras de San Isidro",
+    "que_paso": "Inmobiliaria Barqueros alista cuatro proyectos para 2027. Uno será en Lince, en la zona que el mercado ya llama 'Linsidro' (el borde de Lince pegado a San Isidro). Es un terreno de unos 600 m² que costaría cerca de US$ 2 millones (S/ 6.96 millones), con cierre previsto para el primer trimestre de 2027. Uso mixto: comercio abajo, vivienda arriba. (Gestión, miércoles 2.)",
+    "por_que_importa": "Es la misma lógica que viene empujando a Surquillo y Lince: el comprador quiere dirección 'casi San Isidro' a precio de Lima Moderna. Barqueros vende con ticket promedio de S/ 480,000 a S/ 525,000 y mitad de su cartera es VIS (Vivienda de Interés Social, la que entra a los bonos del Estado).",
+    "zoom": "Capex 2026: S/ 14 a 15 millones. En Jesús María tiene Allegra (43 depas, entrega junio 2027), Ímpetu (48 depas, abril 2028) y prepara uno de unas 189 unidades en 23 pisos. Para inversionistas evalúan depas en alquiler tradicional o Airbnb con retorno 'cercano al 10%'. Contexto: Lima Moderna vendió 9,575 viviendas de enero a setiembre, 32% más que en 2025.",
+    "para_conversar": "¿'Linsidro' es zona nueva o marketing? Si un terreno de 600 m² cuesta US$ 2 millones, son unos US$ 3,300 por m² de terreno: buen número para comparar con San Isidro. La nota completa está en Gestión (suscriptores).",
+    "fuente": "https://gestion.pe/economia/empresas/linsidro-como-nuevo-objetivo-inmobiliario-que-proyecto-desarrollara-y-cuanto-invertira-inmobiliaria-barqueros-noticia/"
+  },
+  "historias": [
+    {
+      "tema": "inmo",
+      "visual": "dots",
+      "titulo": "marina park renace como mall con cuatro torres encima",
+      "bajada": "Wong abrió ayer; la inauguración oficial es en 2027.",
+      "que_paso": "Marina City Center empezó su marcha blanca (apertura de prueba) en San Miguel, donde antes estaba Marina Park. Tiene 13,000 m² de área comercial arrendable en dos niveles. Wong abrió el miércoles 2; ya están Starbucks, Aruma y Dollarcity, y vienen Smart Fit, KFC e Inkafarma. (Infobae, miércoles 2.)",
+      "por_que_importa": "Es un proyecto de uso mixto: tres torres de vivienda y una cuarta con hotel y oficinas premium. A noviembre, la primera torre ya se entregó, la segunda va en 47% y la tercera en 38%. El mall le da valor a los depas: el residente compra tienda y súper en la puerta.",
+      "para_conversar": "San Miguel ya era de los distritos que más crecen en ventas. Un mall integrado al proyecto es el argumento comercial perfecto para las torres que faltan vender.",
+      "fuente": "https://www.infobae.com/peru/2026/12/03/nuevo-centro-comercial-abre-en-san-miguel-direccion-del-tambien-proyecto-inmobiliario-conformado-por-cuatro-torres-interconectadas/"
+    },
+    {
+      "tema": "inmo",
+      "visual": "curve",
+      "titulo": "el cemento sigue subiendo, pero más lento",
+      "bajada": "+7.86% en octubre, frente a +11.48% en el acumulado del año.",
+      "que_paso": "El INEI reportó que el consumo interno de cemento (el mejor termómetro rápido de la construcción) creció 7.86% en octubre frente al mismo mes de 2025. Lo empujaron la vivienda privada, la autoconstrucción y obras de infraestructura. En enero-octubre acumula 11.48%. (Andina vía Notiperú, martes 1.)",
+      "por_que_importa": "En el mismo informe, el crédito hipotecario llegó a S/ 76,496 millones, 8.55% más que hace un año. El consumo sube más rápido: S/ 92,951 millones, +18.15%. La gente se endeuda más para comprar cosas que para comprar casa.",
+      "para_conversar": "Octubre creció menos que el promedio del año. Con la tasa del BCRP subiendo, vale mirar si noviembre confirma la desaceleración.",
+      "fuente": "https://www.notiperu.com.pe/economia/noticia-peru-inei-consumo-interno-cemento-subio-786-decimo-mes-ano-20261201192945.html"
+    },
+    {
+      "tema": "ia",
+      "visual": "nodes",
+      "titulo": "cuatro agentes para decidir si renuevas la oficina",
+      "bajada": "Basking lanza un 'equipo' de IA para el inmobiliario corporativo.",
+      "que_paso": "Basking Automation abrió en acceso anticipado Basking Advisor: cuatro agentes de IA que leen contratos de alquiler, datos de ocupación y referencias de mercado. Uno define cuánto espacio necesitas, otro arma escenarios (renovar, achicar, consolidar o salir), otro prepara el memo para cada vencimiento y el último audita los cobros de mantenimiento contra el contrato. (Business Wire, miércoles 2.)",
+      "por_que_importa": "Es casi el trabajo de un asesor inmobiliario corporativo hecho en horas. Lo clave: cada número enlaza a la cláusula o dato de donde salió. En 2027 sumarían un agente para negociar.",
+      "para_conversar": "La parte que más se automatiza es la de leer contratos y armar escenarios. Lo que queda para el consultor: criterio, negociación y saber qué preguntar.",
+      "fuente": "https://www.financialcontent.com/article/bizwire-2026-12-2-basking-launches-agentic-ai-platform-for-corporate-real-estate-from-strategy-to-negotiations"
+    },
+    {
+      "tema": "fin",
+      "visual": "curve",
+      "titulo": "el dólar abrió en s/ 3.49",
+      "bajada": "Sube 3.52% en un año, pero sin sobresaltos.",
+      "que_paso": "El dólar abrió el miércoles 2 en S/ 3.49, 0.14% por encima del cierre previo de S/ 3.48. En la semana sube 0.44%. (Infobae con datos de Dow Jones.)",
+      "por_que_importa": "La volatilidad (cuánto se mueve el precio) está en 2.72%, frente a una referencia de 6.61%: mercado tranquilo. Para quien compra depa en dólares o tiene crédito en soles, un tipo de cambio estable reduce sustos.",
+      "para_conversar": "El tipo de cambio está quieto aunque la inflación y las tasas se mueven. ¿Cuánto dura esa calma si la Fed sube en diciembre?",
+      "fuente": "https://www.infobae.com/peru/2026/12/02/precio-del-dolar-hoy-en-peru-cotizacion-de-apertura-del-2-de-diciembre/"
+    },
+    {
+      "tema": "peru",
+      "visual": "steps",
+      "titulo": "la plata para transporte se dobla; las obras, no tanto",
+      "bajada": "Informe Rol Faro de APOYO Consultoría.",
+      "que_paso": "APOYO estima que la inversión en grandes proyectos de transporte pasaría de S/ 4,800 millones en 2025 a S/ 12,400 millones en 2030: 21% de crecimiento anual. La cartera incluye la Línea 2 del Metro, el Anillo Vial Periférico, la Nueva Carretera Central y aeropuertos regionales. (Newsletter de APOYO, jueves 3.)",
+      "por_que_importa": "Los beneficios llegan tarde. La Línea 2 se concesionó en 2014 para 2019 y operaría completa recién hacia 2030. El Anillo Vial arrancaría obras en 2028 y operaría hacia 2036; a julio solo tenía 609 de 2,479 predios disponibles (cerca de 25%). APOYO propone adelantar la compra de terrenos, usar APP (asociaciones público-privadas) y definir operador antes de terminar la obra.",
+      "para_conversar": "Para inmobiliario esto pesa: dónde y cuándo llega el transporte define qué distritos se valorizan. Ojo con vender 'cerca a la Línea 2' como si fuera mañana.",
+      "fuente": "https://www.linkedin.com/pulse/la-inversi%C3%B3n-en-transporte-crece-con-beneficios-mediano-4x4de"
+    },
+    {
+      "tema": "mundo",
+      "visual": "grid",
+      "titulo": "la alarma cuántica tumba al bitcoin",
+      "bajada": "Gigantes tech piden migrar ya a cifrado post-cuántico.",
+      "que_paso": "Una coalición de empresas tech de EE.UU. (entre ellas OpenAI, Anthropic, Cloudflare, Google, Microsoft y Apple) pidió adoptar 'lo antes posible' la criptografía post-cuántica: cifrado diseñado para resistir computadoras cuánticas. El bitcoin cayó más de 5%, a unos US$ 56,000, cerca de su mínimo de dos años; el ether bajó a US$ 1,568. (Reuters vía Dawn, jueves 3.)",
+      "por_que_importa": "La NSA dijo que hallazgos de empresas de IA son una amenaza importante para los sistemas de cifrado. Pero otro comunicado del gobierno, firmado con la Casa Blanca y CISA, dijo que hoy no hay una amenaza inmediata y generalizada. Mensajes mixtos = mercado nervioso.",
+      "para_conversar": "Todo lo digital, desde bancos hasta firmas de contratos, depende del cifrado. Si la IA acelera estos hallazgos, migrar sistemas se vuelve tema de directorio, no solo de TI.",
+      "fuente": "https://www.dawn.com/news/2048740/crypto-prices-sink-as-us-tech-companies-sound-quantum-security-alarm"
+    }
+  ],
+  "flashcards": [
+    { "q": "¿Qué es 'Linsidro'?", "a": "La zona de Lince pegada a San Isidro. Barqueros compraría ahí un terreno de ~600 m² por cerca de US$ 2 millones." },
+    { "q": "¿Cuánto vendió Lima Moderna de enero a setiembre 2026?", "a": "9,575 viviendas, 32% más que en el mismo periodo de 2025." },
+    { "q": "¿Cuánto creció el consumo interno de cemento en octubre?", "a": "7.86% interanual. En enero-octubre acumula 11.48%." },
+    { "q": "¿Cuánto suma el crédito hipotecario según el INEI?", "a": "S/ 76,496 millones, 8.55% más que hace un año." },
+    { "q": "¿Qué hace Basking Advisor?", "a": "Cuatro agentes de IA que analizan el portafolio de oficinas de una empresa y preparan decisiones de renovar, achicar o salir." },
+    { "q": "¿Cuánto crecería la inversión en grandes proyectos de transporte al 2030, según APOYO?", "a": "De S/ 4,800 millones (2025) a S/ 12,400 millones (2030): 21% anual." },
+    { "q": "¿Qué es la criptografía post-cuántica?", "a": "Cifrado diseñado para resistir ataques de computadoras cuánticas." }
+  ],
+  "respuestas": [],
+  "curiosidades": []
+}
