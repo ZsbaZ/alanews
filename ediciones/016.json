@@ -1,0 +1,90 @@
+{
+  "numero": "016",
+  "fecha": "2026-12-04",
+  "fecha_texto": "viernes 4 dic 2026",
+  "fecha_corta": "4 dic",
+  "nota_edicion": "Sin newsletters de Gestión ni El Comercio en el correo hoy; todo sale de fuentes abiertas.",
+  "portada": {
+    "tema": "fin",
+    "minutos": 4,
+    "titular": "Credicorp Capital ve otra subida del BCRP en diciembre o enero",
+    "que_paso": "Credicorp Capital cree que el BCRP volverá a subir su tasa de referencia (la tasa que guía cuánto cuesta prestarse en soles) en diciembre o en enero. Hoy está en 4.50%. Y no descarta que suba en los dos meses si la inflación no se corrige. (Infobae, jueves 3.)",
+    "por_que_importa": "La inflación de Lima llegó a 6.3% anual en noviembre, el nivel más alto en más de tres años y lejos del rango meta de 1% a 3%. Si el BCRP sube, los bancos suelen encarecer el crédito, y eso incluye las hipotecas que financian los depas que vende tu sector.",
+    "zoom": "Lo que empujó noviembre fue la comida: +10.1% en 12 meses (la zanahoria subió 66% en el mes). La inflación subyacente (sin alimentos ni energía) también subió: de 4.6% a 4.9%. Afuera, el mercado da por probable que la Fed también suba en diciembre, y un dólar más fuerte presiona a monedas como el sol.",
+    "para_conversar": "Ojo con el matiz: sin transporte, la subyacente está en 2.0%, dentro del rango meta. ¿Es un problema de comida y clima (El Niño) o algo más amplio? Esa es la pregunta que decide cuántas subidas vienen.",
+    "fuente": "https://www.infobae.com/peru/2026/12/04/credicorp-capital-preve-otra-suba-de-tasas-del-bcrp-hasta-cuando/"
+  },
+  "historias": [
+    {
+      "tema": "inmo",
+      "visual": "grid",
+      "titulo": "the square abre en surco con 94% ocupado",
+      "bajada": "Un 'community center' de más de S/ 100 millones en Primavera con Aldebarán.",
+      "que_paso": "The Square empezó su marcha blanca el jueves 3 y se inaugura oficialmente el 10 de diciembre. Lo desarrolló y lo opera Link Retail Real Estate: más de S/ 100 millones de inversión, terreno de 11,000 m² y más de 18,000 m² arrendables en tres niveles. Tiene cerca de 50 marcas; Wong, Smart Fit, Dollarcity y Casaideas ocupan casi la mitad. (Supermercado Al Día, con datos de Gestión.)",
+      "por_que_importa": "Un 'community center' es un mall chico de barrio: súper, gimnasio y servicios a los que vas caminando. Arranca con 94% ocupado y proyecta unos S/ 20 millones de ventas al mes con ticket promedio de S/ 100. Es la misma apuesta que Marina City Center: comercio de cercanía donde vive gente con plata.",
+      "para_conversar": "Esperan unas 300,000 visitas al mes al inicio y entre 400,000 y 500,000 en 3 a 5 años. ¿Le resta tráfico al Jockey o atiende a otro cliente?",
+      "fuente": "https://supermercadoaldia.cl/reportajes/the-square-el-nuevo-centro-comercial-de-surco-que-abre-este-jueves"
+    },
+    {
+      "tema": "inmo",
+      "visual": "dots",
+      "titulo": "besco quiere repetir la jugada del rímac en el cercado",
+      "bajada": "Evalúa un strip center dentro de Alameda Central, su proyecto de 2,500 depas.",
+      "que_paso": "Besco estudia poner comercio en los dos primeros pisos y vivienda arriba en Alameda Central (Cercado de Lima): tres hectáreas, 2,500 departamentos en ocho etapas y la parte residencial al 50%. Su gerente general, Mauricio Caballero, dice que aún no está confirmado; decidirían hacia fin de año o inicios de 2027. (Gestión, jueves 3; nota para suscriptores.)",
+      "por_que_importa": "Copian lo que hicieron con Las Lomas Plaza en el Rímac: 6,000 m² arrendables, más de 70% ocupado y la meta de 90% a mediados de 2027. La idea es llenarlo, estabilizar el flujo y venderlo en 2027. En San Juan de Lurigancho descartaron el mismo modelo porque Mall Aventura ya está cerca.",
+      "para_conversar": "La lógica: el mall vende los depas y luego el mall se vende como activo de renta. ¿Cuándo vale la pena el comercio en un proyecto de vivienda social y cuándo te come un mall vecino?",
+      "fuente": "https://gestion.pe/economia/empresas/besco-evalua-este-proyecto-para-sumar-centro-comercial-a-propuesta-de-departamentos-noticia/"
+    },
+    {
+      "tema": "ia",
+      "visual": "nodes",
+      "titulo": "£92 millones para que la ia administre contratos de alquiler",
+      "bajada": "Re-Leased levanta capital para sus agentes de gestión inmobiliaria comercial.",
+      "que_paso": "Re-Leased, software para administrar contratos, inquilinos y cobranzas de inmuebles comerciales, recibió £92 millones liderados por FTV Capital para su apuesta por la IA agéntica (agentes que hacen tareas, no solo responden). Atiende a casi 2,000 empresas inmobiliarias en más de 20 países, con más de 500,000 contratos. (IT Brief Asia, viernes 4.)",
+      "por_que_importa": "Su herramienta Credia lee documentos, extrae datos del portafolio y revisa registros. Ya la usa más del 80% de sus clientes grandes, y sus ingresos recurrentes por IA son casi cinco veces los de hace un año. Es justo el trabajo pesado de una asesoría: leer contratos y armar la base de datos.",
+      "para_conversar": "Prueba hoy: pásale a Claude un contrato de alquiler y pídele una tabla con plazo, renta, reajustes y penalidades. Es la versión casera de lo que vende Re-Leased.",
+      "fuente": "https://itbrief.asia/story/re-leased-lands-gbp-92-million-backing-for-ai-push"
+    },
+    {
+      "tema": "fin",
+      "visual": "curve",
+      "titulo": "wall street llega a la fed con el empleo flojo",
+      "bajada": "La Fed decide el miércoles 9; hoy sale el dato de empleo de EE.UU.",
+      "que_paso": "El ADP (reporte privado de empleo en EE.UU.) mostró 76,000 puestos nuevos en noviembre, menos que los 80,000 esperados. Para el dato oficial de este viernes se espera 90,000, frente a 165,000 el mes anterior, y desempleo de 4.1%. El bono a 10 años sigue por encima de 5%. (The Rio Times, jueves 3.)",
+      "por_que_importa": "Si el empleo se enfría, la Fed tiene menos razones para subir fuerte el 9 de diciembre. Lo que haga la Fed mueve el dólar y, por esa vía, lo que decida el BCRP con nuestras tasas.",
+      "para_conversar": "Un dato de empleo débil suele ser 'buena noticia' para los mercados porque baja la presión de tasas. ¿Raro? Así se lee cuando el problema es la inflación.",
+      "fuente": "https://www.riotimesonline.com/global-economy-briefing-december-3-2026/"
+    },
+    {
+      "tema": "peru",
+      "visual": "steps",
+      "titulo": "chancay pide permiso para crecer: us$ 49 millones",
+      "bajada": "Cosco quiere más grúas, más tipos de carga y un muelle reforzado.",
+      "que_paso": "Cosco Shipping Ports Chancay presentó a Senace (el que aprueba los estudios ambientales) un informe para invertir US$ 49.05 millones sin IGV en una nueva etapa del terminal. Suma dos grúas de muelle, cinco grúas de patio y tolvas para fertilizantes, y refuerza el Muelle 2. La obra tomaría cinco meses desde la aprobación. (Revista Economía; Gestión lo reportó el jueves 3.)",
+      "por_que_importa": "Los muelles ampliarán usos a carga general, vehículos (RoRo), contenedores, cruceros y carga peligrosa. Más carga en Chancay es más demanda por almacenes y terrenos logísticos al norte de Lima.",
+      "para_conversar": "¿Quién gana con Chancay? Buena pregunta para la oficina: ¿cómo cambia el valor del suelo industrial en el corredor Ancón–Chancay con cada ampliación?",
+      "fuente": "https://www.revistaeconomia.com/chancay-cosco-proyecta-invertir-us-49-millones-en-ampliaciones-y-cambios-operativos-del-terminal/"
+    },
+    {
+      "tema": "mundo",
+      "visual": "bars",
+      "titulo": "brasil se contrae por primera vez en cinco años",
+      "bajada": "-0.4% en el tercer trimestre, con la Selic en 13.75%.",
+      "que_paso": "El PBI de Brasil cayó 0.4% en el tercer trimestre frente al anterior, según el IBGE. Es la primera caída desde 2021. Además revisaron a la baja el segundo trimestre (de 0.5% a 0.3%). Cayeron la inversión, los servicios y el consumo de los hogares. (Diario Financiero, jueves 3.)",
+      "por_que_importa": "Brasil tiene la tasa alta (Selic, su tasa de referencia, en 13.75%) y ya se nota en la economía. Crece la presión para que su banco central baje tasas; el Copom se reúne el 8 y 9 de diciembre. Es el espejo de lo que pasa cuando subes tasas por mucho tiempo.",
+      "para_conversar": "Brasil bajó de 15% a 13.75% y aun así se frena; Perú está en 4.50% y podría subir más. Mismo instrumento, momentos distintos del ciclo.",
+      "fuente": "https://www.df.cl/internacional/economia/brasil-pone-fin-a-cinco-anos-de-crecimiento-y-aumenta-la-presion-sobre-el"
+    }
+  ],
+  "flashcards": [
+    { "q": "¿En cuánto está la tasa de referencia del BCRP?", "a": "4.50%. Credicorp Capital espera otra subida en diciembre o enero." },
+    { "q": "¿Cuánto fue la inflación anual de Lima en noviembre 2026?", "a": "6.3%, la más alta en más de tres años. El rango meta del BCRP es 1% a 3%." },
+    { "q": "¿Qué es un 'community center'?", "a": "Un mall chico de barrio con súper, gimnasio y servicios. Ejemplo: The Square en Surco, 18,000 m² arrendables." },
+    { "q": "¿Qué evalúa Besco en Alameda Central?", "a": "Un strip center en los dos primeros pisos, con vivienda arriba, en un proyecto de 2,500 depas en el Cercado." },
+    { "q": "¿Qué hace Credia, la IA de Re-Leased?", "a": "Lee documentos de inmuebles comerciales, extrae datos del portafolio y revisa registros." },
+    { "q": "¿Cuánto invertiría Cosco en la nueva etapa de Chancay?", "a": "US$ 49.05 millones sin IGV, con cinco meses de obra desde la aprobación." },
+    { "q": "¿Cuánto cayó el PBI de Brasil en el 3T 2026?", "a": "0.4% frente al trimestre anterior; primera caída desde 2021." }
+  ],
+  "respuestas": [],
+  "curiosidades": []
+}
