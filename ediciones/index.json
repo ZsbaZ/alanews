@@ -1,6 +1,13 @@
 {
   "ediciones": [
     {
+      "numero": "017",
+      "fecha_corta": "5 dic",
+      "dia": "sáb",
+      "titular": "BBVA ve la inflación pasando de 7% a inicios de 2027",
+      "archivo": "ediciones/017.json"
+    },
+    {
       "numero": "016",
       "fecha_corta": "4 dic",
       "dia": "vie",

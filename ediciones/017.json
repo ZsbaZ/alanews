@@ -1,0 +1,89 @@
+{
+  "numero": "017",
+  "fecha": "2026-12-05",
+  "fecha_texto": "sábado 5 dic 2026",
+  "fecha_corta": "5 dic",
+  "nota_edicion": "Otra vez sin newsletters de Gestión ni El Comercio en el correo; todo sale de fuentes abiertas.",
+  "portada": {
+    "tema": "fin",
+    "minutos": 4,
+    "titular": "BBVA ve la inflación pasando de 7% a inicios de 2027",
+    "que_paso": "BBVA Research publicó su reporte Situación Perú: la inflación cerraría 2026 en torno a 6.6% (en octubre esperaba 4.9%) y podría superar 7% en enero y febrero de 2027, antes de empezar a bajar desde marzo. El PBI crecería 2.9% este año y 2.9% el próximo, sin cambios. (Forbes Perú, viernes 4.)",
+    "por_que_importa": "Inflación más alta por más tiempo le da argumentos al BCRP para seguir subiendo su tasa. Y cuando la tasa de referencia sube, los bancos suelen encarecer el crédito, hipotecas incluidas. Para quien vende o evalúa proyectos de vivienda, eso pesa en el ritmo de ventas del verano.",
+    "zoom": "La subida viene sobre todo por comida: la inflación anual saltó de 4.5% en setiembre a 6.3% en noviembre. BBVA ve 2027 en dos tiempos: primer semestre frenado por El Niño (crecimiento de 1% a 1.5%) y rebote de 4% a 4.5% en el segundo. Para el dólar, espera un cierre de 2026 entre S/ 3.35 y S/ 3.45, más cerca del techo.",
+    "para_conversar": "Si el golpe es de alimentos y clima, ¿tiene sentido que el BCRP siga subiendo, o solo enfría el crédito sin bajar el precio de la zanahoria? Esa es la discusión de verano.",
+    "fuente": "https://forbes.pe/economia-y-finanzas/2026-12-04/bbva-research-estima-que-la-economia-peruana-crecera-29-en-2026-y-2027"
+  },
+  "historias": [
+    {
+      "tema": "inmo",
+      "visual": "dots",
+      "titulo": "madrid inmobiliaria ya cumplió su meta y va otra vez por surquillo",
+      "bajada": "Más de S/ 196 millones y 350 unidades vendidas en 2026.",
+      "que_paso": "Madrid Inmobiliaria dice que en noviembre llegó a su meta anual: superó los S/ 196 millones previstos y vendió 350 unidades, con dos lanzamientos este año (Alvia en San Borja y Linum en Surquillo). Para 2027 alista un proyecto de unos 135 depas en la av. Tomás Marsano, cerca del óvalo Higuereta, y quiere comprar tres terrenos más. (PressPeru, viernes 4.)",
+      "por_que_importa": "Surquillo sigue siendo el imán: según CODIP, se llevó 15% de las ventas de Lima a setiembre, seguido de Magdalena y San Borja (10% cada uno). Los depas de 3 y 2 dormitorios suman 77% de la demanda. La empresa espera un 2027 más competitivo, donde ya no basta la ubicación.",
+      "para_conversar": "Su propia encuesta dice que cerca de 70% de compradores investiga la reputación de la inmobiliaria antes de comprar. ¿La marca ya pesa tanto como el distrito?",
+      "fuente": "https://pressperu.com/2026/12/04/madrid-inmobiliaria-ventas-inmobiliarias-crecen-26-en-lima/"
+    },
+    {
+      "tema": "inmo",
+      "visual": "steps",
+      "titulo": "s/ 85 millones más para el bono de vivienda nueva",
+      "bajada": "Vivienda le transfiere la plata al Fondo MiVivienda.",
+      "que_paso": "El Ministerio de Vivienda autorizó transferir hasta S/ 85 millones al Fondo MiVivienda para el Bono Familiar Habitacional en la modalidad de compra de vivienda nueva. Salió con la Resolución Ministerial 443-2026-VIVIENDA en una edición extraordinaria de El Peruano, firmada por el ministro Mauricio Arnillas. (Andina vía NotiPerú, viernes 4.)",
+      "por_que_importa": "El Bono Familiar Habitacional es el subsidio que usa Techo Propio, el programa de vivienda social. Los constructores venían alertando que faltaba plata para entregar casas ya comprometidas este año. La norma dice que los fondos no pueden usarse para otra cosa y que MiVivienda debe reportar el avance.",
+      "para_conversar": "¿Alcanza para destrabar lo pendiente o es un parche de fin de año? Vale mirar qué dicen CAPECO y CODIP la próxima semana.",
+      "fuente": "https://www.notiperu.com.pe/economia/noticia-peru-mvcs-autoriza-transferencia-85-millones-fondo-mivivienda-20261205051326.html"
+    },
+    {
+      "tema": "ia",
+      "visual": "nodes",
+      "titulo": "flujos de trabajo inmobiliarios que se arman escribiendo",
+      "bajada": "Inside Real Estate lanza Streams: describes el proceso y la IA lo arma.",
+      "que_paso": "Inside Real Estate lanzó Streams, una plataforma donde los equipos describen un flujo de trabajo en lenguaje normal y se construye sin programar. Se conecta con CRMs como Follow Up Boss, BoomTown y HighLevel, y usa datos de propiedades de Cotality: valor estimado de la vivienda, señales de hipoteca, historial de dueños y tendencias del mercado local. (Wisevoter, jueves 3.)",
+      "por_que_importa": "Un CRM es el sistema donde guardas clientes y seguimientos. La idea es pasar de 'tengo datos' a 'tengo un agente que decide a quién llamar y cuándo'. Ojo: no publicaron precios ni métricas de resultados, solo testimonios de primeros usuarios.",
+      "para_conversar": "En asesoría inmobiliaria, ¿qué flujo armarías así? Por ejemplo: cruzar avance de ventas de un proyecto con datos de mercado del distrito y alertar cuando se desvía.",
+      "fuente": "https://wisevoter.com/world/2026/12/03/inside-real-estate-launches-streams-ai-platform"
+    },
+    {
+      "tema": "fin",
+      "visual": "curve",
+      "titulo": "el dólar volvió a subir: s/ 3.48",
+      "bajada": "Sube 3.34% en un año.",
+      "que_paso": "El viernes el dólar abrió en S/ 3.48 en promedio, 0.18% más que el cierre anterior (S/ 3.47). En la semana subió 0.26% y en doce meses acumula 3.34%. (Infobae, viernes 4.)",
+      "por_que_importa": "Muchos precios de vivienda en Lima Top se fijan en dólares, mientras los sueldos están en soles. Un dólar más caro hace que el mismo depa cueste más soles, y eso pega a quien compra con ingresos en moneda local.",
+      "para_conversar": "Con la Fed decidiendo el 9 de diciembre y el BCRP después, ¿el dólar sigue empujando o ya tocó techo?",
+      "fuente": "https://www.infobae.com/peru/2026/12/04/precio-del-dolar-hoy-en-peru-cotizacion-de-apertura-del-4-de-diciembre/"
+    },
+    {
+      "tema": "peru",
+      "visual": "grid",
+      "titulo": "más de us$ 10,000 millones en luz para vender afuera",
+      "bajada": "El MINEM mostró a inversionistas su cartera eléctrica hasta 2036.",
+      "que_paso": "El viceministro de Electricidad, Luis Santillán, presentó a empresarios del CEAPI una cartera de proyectos de generación y transmisión por más de US$ 10,000 millones. Incluye 33 centrales nuevas (5,128 MW y unos US$ 6,399 millones): 16 hidroeléctricas, 11 solares, 5 eólicas y 1 a gas. También 51 líneas y subestaciones. (Capital, viernes 4.)",
+      "por_que_importa": "Más energía y más líneas son la base para que crezcan ciudades, industrias y centros de datos. De esas 51 obras de transmisión, 18 (unos US$ 853 millones) aún esperan ser adjudicadas por ProInversión: ahí está la oportunidad para nuevos inversionistas.",
+      "para_conversar": "115 proyectos solares y eólicos ya tienen estudios aprobados por el COES, pero eso no es decisión de invertir. ¿Cuántos se construyen de verdad?",
+      "fuente": "https://capital.es/economia/mercados-e-inversion/peru-presenta-a-inversores-proyectos-electricos-por-mas-de-10-000-millones-de-dolares/240874/"
+    },
+    {
+      "tema": "mundo",
+      "visual": "bars",
+      "titulo": "eeuu perdió 6,000 empleos en noviembre",
+      "bajada": "Se esperaban +90,000. La Fed decide el miércoles 9.",
+      "que_paso": "Las nóminas no agrícolas de EE.UU. cayeron en 6,000 puestos en noviembre, contra +90,000 que esperaba la encuesta de Reuters. El desempleo bajó a 4%. Además, revisaron a la baja octubre (de 165,000 a 144,000) y setiembre (de 60,000 a 3,000): 78,000 empleos menos en total. (FINCHANNEL, viernes 4.)",
+      "por_que_importa": "Las nóminas son el conteo mensual de empleos fuera del agro, el dato que más mira la Fed. Un mercado laboral flojo complica una subida de tasas y mueve al dólar en todo el mundo, incluido el tipo de cambio en Perú.",
+      "para_conversar": "Los salarios igual subieron 3% en el año. ¿Empleo débil con sueldos subiendo es frenazo o solo menos contratación?",
+      "fuente": "https://finchannel.com/u-s-jobs-report-shows-payrolls-down-6000-as-unemployment-dips-to-4/144199/americas/2026/12/"
+    }
+  ],
+  "flashcards": [
+    { "q": "¿En cuánto cerraría la inflación de 2026 según BBVA Research?", "a": "Cerca de 6.6%, y podría pasar de 7% en enero y febrero de 2027." },
+    { "q": "¿Qué distrito concentró más ventas de vivienda en Lima a setiembre, según CODIP?", "a": "Surquillo, con 15%; luego Magdalena y San Borja con 10% cada uno." },
+    { "q": "¿Para qué es la transferencia de S/ 85 millones al Fondo MiVivienda?", "a": "Para el Bono Familiar Habitacional en compra de vivienda nueva (Techo Propio)." },
+    { "q": "¿Qué es un CRM?", "a": "El sistema donde una empresa registra a sus clientes, contactos y seguimientos." },
+    { "q": "¿Cuántos MW suman las 33 centrales nuevas de la cartera del MINEM?", "a": "5,128 MW, con una inversión estimada de US$ 6,399 millones." },
+    { "q": "¿Qué son las nóminas no agrícolas de EE.UU.?", "a": "El conteo mensual de empleos fuera del agro; en noviembre cayeron en 6,000." }
+  ],
+  "respuestas": [],
+  "curiosidades": []
+}
