@@ -1,6 +1,13 @@
 {
   "ediciones": [
     {
+      "numero": "018",
+      "fecha_corta": "6 dic",
+      "dia": "dom",
+      "titular": "El BCRP decide el jueves y el mercado apuesta por una pausa en 4.50%",
+      "archivo": "ediciones/018.json"
+    },
+    {
       "numero": "017",
       "fecha_corta": "5 dic",
       "dia": "sáb",

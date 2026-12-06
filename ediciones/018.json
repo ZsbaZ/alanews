@@ -1,0 +1,90 @@
+{
+  "numero": "018",
+  "fecha": "2026-12-06",
+  "fecha_texto": "domingo 6 dic 2026",
+  "fecha_corta": "6 dic",
+  "nota_edicion": "Domingo flojo de noticias: sin newsletters en el correo y con poca novedad inmobiliaria, así que un par de notas son del jueves y viernes.",
+  "portada": {
+    "tema": "fin",
+    "minutos": 4,
+    "titular": "El BCRP decide el jueves y el mercado apuesta por una pausa en 4.50%",
+    "que_paso": "En su agenda de la semana, Bloomberg Línea recoge que los analistas esperan que el BCRP mantenga su tasa de referencia en 4.50% en la reunión del jueves 10. No descartan más subidas en 2027. (Bloomberg Línea, domingo 6.)",
+    "por_que_importa": "La tasa de referencia es el precio al que el BCRP le presta a los bancos, y de ahí se contagian las tasas de hipotecas y créditos. Una pausa le daría un respiro al crédito hipotecario justo cuando las inmobiliarias temen un verano lento.",
+    "zoom": "El dato que mira el mercado: la tasa real (la tasa menos la inflación esperada) ronda 1.5%, por debajo del nivel neutral de 2%. En cristiano: la política del BCRP todavía no frena la economía, y por eso no se descarta otra subida. La misma semana, la Fed decidiría el miércoles 9 con una subida esperada de 25 puntos básicos. El martes 8 es feriado y la bolsa de Lima no opera.",
+    "para_conversar": "Si la Fed sube y el BCRP se queda quieto, la diferencia de tasas entre Perú y EE.UU. se achica. ¿Eso presiona al dólar y, de rebote, a los precios de depas que se cotizan en dólares?",
+    "fuente": "https://www.bloomberglinea.com/economia/agenda-de-la-semana-tasas-en-eeuu-brasil-y-peru-e-inflacion-en-cuatro-economias-de-latam/"
+  },
+  "historias": [
+    {
+      "tema": "inmo",
+      "visual": "steps",
+      "titulo": "piura se inunda y vivienda le dice a ica que se prepare para lo peor",
+      "bajada": "Las bombas sacan 2,000 litros por segundo; llovieron 5,000.",
+      "que_paso": "El ministro de Vivienda, Mauricio Arnillas, admitió que sus equipos no alcanzan para sacar el agua acumulada en Piura, donde las lluvias de fines de noviembre afectaron a más de 2,000 familias. Según él, los equipos evacúan 2,000 litros por segundo y llovió 5,000 litros por segundo durante casi 10 horas. Pidió a Ica prepararse mientras espera un modelamiento topográfico de la ciudad. La Cámara de Diputados rechazó citarlo: 47 a favor, 63 en contra. (La República, sábado 5.)",
+      "por_que_importa": "El Niño ya no es pronóstico: está pegando en ciudades con drenaje que no da abasto. Para el negocio inmobiliario, eso significa más plata pública desviada a emergencias y más atención al riesgo de zonas inundables a la hora de comprar terrenos.",
+      "para_conversar": "¿Cuánto debería pesar el mapa de riesgo de inundación en la evaluación de un proyecto?",
+      "fuente": "https://larepublica.pe/politica/2026/12/05/mauricio-arnillas-ante-inundaciones-de-lluvias-en-piura-ica-tambien-se-tiene-que-preparar-para-lo-peor-hnews-151395"
+    },
+    {
+      "tema": "inmo",
+      "visual": "bars",
+      "titulo": "en españa la vivienda sube 12.2% y el banco central dice que no es burbuja",
+      "bajada": "El problema allá no es la deuda, es poder comprar.",
+      "que_paso": "El Informe de Estabilidad Financiera del Banco de España dice que en el segundo trimestre de 2026 el precio de la vivienda subió 12.2% nominal y 8.7% descontando inflación. Las compraventas bajaron 5% (cerca de 715,000 operaciones entre setiembre de 2025 y agosto de 2026) y 38% de los municipios tuvo alzas reales de más de 10%. (Infobae España, jueves 4.)",
+      "por_que_importa": "Es un buen espejo: precios que suben mucho más rápido que los sueldos, pero con hipotecas contenidas (4% del PIB en junio, frente a 15.7% antes de la crisis de 2008). El banco concluye que el gran desequilibrio es el acceso a la vivienda, no el endeudamiento.",
+      "para_conversar": "Allá la vivienda protegida pasó de 11% a 17% de las obras iniciadas. ¿Le toca a Perú algo parecido con Techo Propio y MiVivienda, o el mercado solo resuelve?",
+      "fuente": "https://www.infobae.com/espana/2026/12/04/la-vivienda-sube-un-122-y-los-salarios-no-le-siguen-el-ritmo-mientras-se-enfrian-las-compraventas-y-el-riesgo-de-burbuja-se-desvanece/"
+    },
+    {
+      "tema": "ia",
+      "visual": "nodes",
+      "titulo": "un coach de ventas inmobiliarias que vive en el celular",
+      "bajada": "Ask Buffini cobra US$ 169 al mes por algo que antes costaba hasta US$ 1,500.",
+      "que_paso": "Buffini e Inside Real Estate lanzaron Ask Buffini, un coach de IA entrenado con más de tres millones de llamadas de coaching y más de 3,250 sesiones de eventos y podcasts. Registra llamadas, mensajes, correos y notas de voz, y antes de cada llamada sugiere cómo abrir la conversación. Ya está en iOS a US$ 169 al mes; Android llega pronto. (RISMedia, jueves 3.)",
+      "por_que_importa": "Según la nota, un coaching uno a uno suele costar entre US$ 500 y US$ 1,500 al mes. La idea útil para consultoría: un asistente que junta todo el historial de un cliente y te prepara antes de la reunión. Ojo: la nota se basa en el comunicado de las empresas, sin datos de resultados.",
+      "para_conversar": "¿Se puede armar algo parecido para preparar reuniones con desarrolladores, usando las notas del CRM y un asistente general? Probablemente sí, y sin pagar US$ 169.",
+      "fuente": "https://www.rismedia.com/2026/12/03/buffini-inside-re-launch-ask-buffini-moble-coaching-assistant/"
+    },
+    {
+      "tema": "fin",
+      "visual": "curve",
+      "titulo": "el mef sumó s/ 1,152 millones al presupuesto sin pasar por el congreso",
+      "bajada": "El Consejo Fiscal pide explicaciones.",
+      "que_paso": "Con dos decretos supremos publicados el 27 y 28 de noviembre, el MEF amplió el presupuesto 2026 en S/ 1,152 millones. El grueso (S/ 1,128 millones) va a siete entidades, como Interior, Defensa y Vivienda; más de S/ 450 millones son bonos por alto riesgo para policías y militares. Alonso Segura, presidente del Consejo Fiscal, cuestionó que no pasara por el Congreso. (La República, sábado 5.)",
+      "por_que_importa": "Un crédito suplementario es plata extra que se agrega al presupuesto ya aprobado. El ministro Elmer Cuba había dicho en CADE que no habría ninguno hasta diciembre. Casi 70% de lo que va a esas siete entidades es gasto corriente (sueldos y operación), no obras.",
+      "para_conversar": "El Consejo Fiscal también pide rastrear la plata para El Niño. Si el gasto de emergencia crece sin control, ¿qué pasa con el déficit y con la confianza de los inversionistas?",
+      "fuente": "https://larepublica.pe/economia/2026/12/05/mef-amplia-el-presupuesto-en-s1152-millones-y-el-consejo-fiscal-cuestiona-que-no-pase-por-el-congreso-hnews-123560"
+    },
+    {
+      "tema": "peru",
+      "visual": "dots",
+      "titulo": "us$ 42,000 millones en proyectos, ahora para italia",
+      "bajada": "87 proyectos y 9 adendas presentados en Roma.",
+      "que_paso": "En un seminario en Roma el 3 de diciembre, ProInversión presentó a empresas italianas una cartera de 87 proyectos y nueve adendas valorizada en unos US$ 42,000 millones para 2026-2030: trenes, energía, agua y saneamiento. También se presentó el régimen de Zonas Económicas Especiales Privadas. Asistieron, entre otros, ENEL, Intesa Sanpaolo y Cassa Depositi e Prestiti. (Infobae, sábado 5.)",
+      "por_que_importa": "Es la misma gira de 'vender Perú' de las últimas semanas, con otro público. Dato concreto: SACE, la aseguradora estatal italiana de exportaciones, tiene una exposición de unos 1,000 millones de euros en Perú. Si esos proyectos avanzan, mueven construcción, logística y demanda de oficinas.",
+      "para_conversar": "Mucha presentación de cartera, pero ¿cuántos de esos proyectos tienen fecha de adjudicación? Esa es la pregunta que cualquier inversionista hace primero.",
+      "fuente": "https://www.infobae.com/peru/2026/12/05/peru-presenta-a-empresas-italianas-una-cartera-de-inversiones-por-usd-42000-millones-para-el-periodo-2026-2030/"
+    },
+    {
+      "tema": "mundo",
+      "visual": "grid",
+      "titulo": "la ocde sube su pronóstico mundial a 3.2%, pero avisa que no hay colchón",
+      "bajada": "Crece más de lo esperado, con menos margen para el próximo golpe.",
+      "que_paso": "La OCDE elevó su proyección de crecimiento mundial para 2026 a 3.2% y espera 3.3% en 2027 y 2028. EE.UU. crecería 2.5% este año, la eurozona 1% y China 4.6%. La inflación del G20 subiría de 3.4% en 2025 a 3.9% en 2026. (OCDE, jueves 4.)",
+      "por_que_importa": "El secretario general, Mathias Cormann, advirtió que los colchones para absorber el próximo shock se están agotando. Su escenario de riesgo (energía cara, caída de bolsas y primas de riesgo más altas) le restaría unos 0.7 puntos al crecimiento de 2027.",
+      "para_conversar": "Más inflación global significa bancos centrales subiendo tasas en todos lados, incluida la Fed esta semana. ¿Perú puede quedarse quieto mucho tiempo con ese viento en contra?",
+      "fuente": "https://oecd.org/en/about/news/press-releases/2026/12/oecd-economic-outlook-growth-holds-but-buffers-are-wearing-thin.html"
+    }
+  ],
+  "flashcards": [
+    { "q": "¿En cuánto está la tasa de referencia del BCRP y cuándo es la próxima reunión?", "a": "4.50%. Decide el jueves 10 de diciembre; el mercado espera una pausa." },
+    { "q": "¿Qué es la tasa real y por qué importa hoy?", "a": "La tasa menos la inflación esperada. Ronda 1.5%, debajo del neutral de 2%: por eso no se descartan más subidas." },
+    { "q": "¿Qué es un crédito suplementario?", "a": "Plata extra que se agrega al presupuesto ya aprobado. El MEF sumó S/ 1,152 millones sin pasar por el Congreso." },
+    { "q": "¿Cuánto subió la vivienda en España en el segundo trimestre de 2026?", "a": "12.2% nominal y 8.7% real, según el Banco de España, que igual dice que no ve burbuja." },
+    { "q": "¿Cuánto vale la cartera que Perú presentó a empresas italianas?", "a": "Unos US$ 42,000 millones: 87 proyectos y 9 adendas para 2026-2030." },
+    { "q": "¿Cuánto crecería el mundo en 2026 según la OCDE?", "a": "3.2%, con 3.3% en 2027 y 2028." },
+    { "q": "¿Por qué Piura sigue inundada, según el ministro de Vivienda?", "a": "Sus bombas sacan 2,000 litros por segundo y llovieron 5,000 por segundo durante casi 10 horas." }
+  ],
+  "respuestas": [],
+  "curiosidades": []
+}
