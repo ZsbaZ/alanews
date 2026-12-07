@@ -1,6 +1,13 @@
 {
   "ediciones": [
     {
+      "numero": "019",
+      "fecha_corta": "7 dic",
+      "dia": "lun",
+      "titular": "Macroconsult: la venta con hipoteca bancaria crece más de 20%, pero la vivienda social cae 30% este año",
+      "archivo": "ediciones/019.json"
+    },
+    {
       "numero": "018",
       "fecha_corta": "6 dic",
       "dia": "dom",

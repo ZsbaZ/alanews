@@ -1,0 +1,89 @@
+{
+  "numero": "019",
+  "fecha": "2026-12-07",
+  "fecha_texto": "lunes 7 dic 2026",
+  "fecha_corta": "7 dic",
+  "nota_edicion": "Sin newsletters en el correo. Poca novedad inmobiliaria fresca: la nota de las inmobiliarias chilenas es del 23 de noviembre y la de AWS, del 30.",
+  "portada": {
+    "tema": "inmo",
+    "minutos": 4,
+    "titular": "Macroconsult: la venta con hipoteca bancaria crece más de 20%, pero la vivienda social cae 30% este año",
+    "que_paso": "Un informe de Macroconsult con datos al 6 de noviembre estima que la venta de viviendas nuevas en Perú cerrará 2026 con un alza de apenas 3%. El promedio esconde dos mercados: el canal tradicional (financiado con hipoteca de banco) sube más de 20% y la vivienda de interés social (VIS) se hunde cerca de 30%. (Gestión, lunes 7. Es nota para suscriptores: conviene leerla completa.)",
+    "por_que_importa": "La VIS depende de bonos del Estado como Techo Propio y MiVivienda, y según el informe sus partidas se recortaron cerca de 50% en el presupuesto 2026. Sin bono, ese comprador no cierra. Quien vende a sectores medios con crédito bancario está viviendo otro año, con tasas de largo plazo alrededor de 7.7%.",
+    "zoom": "Para 2027 el escenario base es +7.5% en ventas totales: +10% el canal tradicional y apenas +0.8% la VIS. Pero el ministro de Economía, Elmer Cuba, dijo que hay más de S/ 500 millones en el presupuesto 2027 para estos programas y que se duplicarían a S/ 1,000 millones a mitad de año. Con esa expansión, el mercado podría crecer hasta 21%. Las hipotecas VIS pasarían de unas 14,000 este año a 20,000 en 2027.",
+    "para_conversar": "El crecimiento de 2027 depende menos de la demanda que de una decisión del MEF a mitad de año. ¿Lanzarías hoy un proyecto VIS confiando en esa promesa o esperarías a ver la plata?",
+    "fuente": "https://gestion.pe/economia/sector-inmobiliario-en-peru-venta-tradicional-creceria-a-doble-digito-pero-vivienda-social-caeria-30-en-2026-que-pasara-en-2027-noticia/"
+  },
+  "historias": [
+    {
+      "tema": "inmo",
+      "visual": "bars",
+      "titulo": "dónde rinde más alquilar: lince, surquillo y magdalena",
+      "bajada": "Y dónde sube más el metro cuadrado: Jesús María, +12.1%.",
+      "que_paso": "El mismo informe de Macroconsult mide la rentabilidad bruta del alquiler en Lima: Lince lidera con 6.9% al año, seguido de Surquillo (6.8%) y Magdalena (6.5%). En precios por m², las mayores subidas anuales están en Jesús María (12.1%), San Miguel (9.3%), Magdalena (8.6%), Pueblo Libre (6.6%) y Surquillo (5.3%). (Gestión, lunes 7.)",
+      "por_que_importa": "Rentabilidad bruta = alquiler de un año dividido entre el precio del depa, antes de gastos e impuestos. Es el número que mira un inversionista que compra para alquilar. Magdalena aparece en las dos listas: renta bien y además se revaloriza.",
+      "para_conversar": "Con hipotecas cerca de 7.7%, un alquiler que rinde 6.9% bruto no paga solo la deuda. ¿Quién compra entonces para alquilar: el que paga al contado o el que apuesta a la revalorización?",
+      "fuente": "https://gestion.pe/economia/sector-inmobiliario-en-peru-venta-tradicional-creceria-a-doble-digito-pero-vivienda-social-caeria-30-en-2026-que-pasara-en-2027-noticia/"
+    },
+    {
+      "tema": "inmo",
+      "visual": "dots",
+      "titulo": "las inmobiliarias chilenas siguen apostando por lima",
+      "bajada": "Echeverría Izquierdo alista US$ 180 millones para 2027.",
+      "que_paso": "Echeverría Izquierdo, a través de su marca Senda, planea iniciar en 2027 proyectos en Perú por US$ 180 millones; Perú ya es cerca de un tercio de los ingresos de su área de vivienda. Paz Corp escrituró 575 departamentos entre enero y setiembre (+22.1%) y Besco, del grupo Besalco, 475 (+23.4%), con promesas de compra que subieron 42%. (Diario Financiero, 23 de noviembre.)",
+      "por_que_importa": "Escriturar es firmar la transferencia final del depa: es plata que ya entró, no solo una reserva. Que tres grupos chilenos crezcan a ese ritmo muestra que Lima les rinde más que su mercado local, y que la competencia por terrenos en Lima Top y Lima Moderna no va a bajar.",
+      "para_conversar": "Paz Corp espera que Perú sea cerca de 30% de su negocio a largo plazo. ¿Qué tiene Lima que no tiene Santiago hoy?",
+      "fuente": "https://www.df.cl/df-sud/inmobiliarias-chilenas-mantienen-su-apuesta-por-peru-y-aumentan-su"
+    },
+    {
+      "tema": "ia",
+      "visual": "nodes",
+      "titulo": "amazon arma su propio office, con un agente que edita a tu lado",
+      "bajada": "Quick Docs entra en preview este mes; Sheets y Slides, en enero.",
+      "que_paso": "AWS anunció documentos, hojas de cálculo y presentaciones dentro de AWS Quick, pensados para que personas y agentes de IA trabajen en el mismo archivo. El agente tiene su propio cursor y sus cambios aparecen como control de cambios, marcando si los hizo una persona o la IA. Quick Sheets trae más de 500 funciones, incluidas tablas dinámicas, y todo se importa y exporta a Word, Excel y PowerPoint. (GeekWire, 30 de noviembre.)",
+      "por_que_importa": "Para consultoría, lo útil es el control de cambios: puedes pedirle al agente que arme el borrador de un estudio de mercado o un cuadro de precios y revisar cada edición antes de aceptarla. Viene incluido en Quick, que arrancó en US$ 20 por usuario al mes (plan Professional) y US$ 40 (Enterprise).",
+      "para_conversar": "Microsoft y Google ya van por el mismo camino. Si todas las suites traen agente, la ventaja ya no es la herramienta: es saber qué pedirle y cómo revisar lo que entrega.",
+      "fuente": "https://www.geekwire.com/2026/11/30/amazon-takes-on-microsoft-365-and-google-docs-with-its-own-ai-native-docs-spreadsheets-and-slides/"
+    },
+    {
+      "tema": "fin",
+      "visual": "curve",
+      "titulo": "semana de fed: el miércoles se espera otra subida",
+      "bajada": "La tasa pasaría a 4.00%-4.25%.",
+      "que_paso": "El mercado espera que la Fed suba un cuarto de punto el miércoles 9, llevando su rango de 3.75%-4.00% a 4.00%-4.25%; después habla su presidente, Kevin Warsh. Para 2027 ya se descuentan dos subidas más, frente a tres que se esperaban antes. El jueves 10 sale la inflación de noviembre en EE.UU. (Regards of Wall Street, actualizado el domingo 6.)",
+      "por_que_importa": "La semana pasada el empleo de noviembre cayó en 6,000 puestos y el bono del Tesoro a 10 años tocó 5.08% el jueves 3. Ese bono es la referencia de las tasas largas del mundo: si sube, el crédito se encarece también aquí. Y el BCRP decide su tasa el mismo jueves 10.",
+      "para_conversar": "Una Fed que sube con el empleo cayendo es una Fed más preocupada por la inflación que por el crecimiento. ¿Qué le deja eso al BCRP?",
+      "fuente": "https://www.regardsofwallstreet.com/news/stock-market-week-ahead-december-7-2026"
+    },
+    {
+      "tema": "peru",
+      "visual": "dots",
+      "titulo": "segunda vuelta regional: somos perú adelante en 7 de 15 regiones",
+      "bajada": "En Tumbes, la diferencia es de 157 votos.",
+      "que_paso": "Quince regiones eligieron gobernador para 2027-2030. Con el conteo parcial publicado pasada la medianoche, Somos Perú iba adelante en siete y APP en tres. Hay finales de foto: en Piura, Reynaldo Hilbck (APP) sacaba 3,503 votos a Roddy La Torre (Podemos) con 58% de actas; en Tumbes la distancia era de 157 votos con 98.2%. En Arequipa, Florentino Zegarra (Fuerza Arequipeña) ganaba con holgura. La proclamación le toca al JNE. (DSN, lunes 7.)",
+      "por_que_importa": "Los gobiernos regionales manejan inversión en pistas, agua y defensa ribereña. En Piura, donde las lluvias ya desbordaron el drenaje, quien gane hereda la reconstrucción. Son resultados parciales: pueden moverse.",
+      "para_conversar": "Que un partido nacional como Somos Perú gane tantas regiones, ¿es fuerza propia o es que los candidatos locales buscan un logo que les sirva?",
+      "fuente": "https://dsn.pe/segunda-vuelta-regional-2026-asi-avanzan-los-resultados-en-las-15-regiones-del-peru-este-6-de-diciembre/"
+    },
+    {
+      "tema": "mundo",
+      "visual": "grid",
+      "titulo": "el brent se acerca a us$ 93 y el oro retrocede",
+      "bajada": "Los mercados esperan a la Fed con nervios.",
+      "que_paso": "En las primeras horas del lunes en Asia, el Brent subía 1.4% a US$ 92.95 por barril y el WTI, 1.4% a US$ 84.34. El oro bajaba 0.6% a US$ 3,773 la onza. Las bolsas asiáticas abrieron en rojo por dudas sobre la tecnología y la IA: Corea caía 1.4% y el Nikkei, 0.3%. Saudi Aramco bajó sus precios de enero para Asia. (Profile News, lunes 7.)",
+      "por_que_importa": "Brent es el petróleo de referencia mundial. Más caro significa combustible y transporte más caros, y eso empuja la inflación en Perú, que ya está alta. El oro, en cambio, es exportación peruana: cuando baja, entran menos dólares.",
+      "para_conversar": "Petróleo arriba y oro abajo es la peor combinación para Perú: pagamos más por lo que importamos y cobramos menos por lo que vendemos. ¿Se nota ya en el tipo de cambio?",
+      "fuente": "https://www.profilenews.com/en/gold-and-oil-prices-today-december-7-2026/"
+    }
+  ],
+  "flashcards": [
+    { "q": "Según Macroconsult, ¿cuánto crece la venta de viviendas en 2026 y cuánto cae la vivienda social?", "a": "Total, cerca de 3%. El canal bancario sube más de 20%; la VIS cae alrededor de 30%." },
+    { "q": "¿Por qué se cayó la vivienda social (VIS) este año?", "a": "Porque depende de bonos del Estado, y sus partidas se recortaron cerca de 50% en el presupuesto 2026." },
+    { "q": "¿Qué es la rentabilidad bruta de un alquiler?", "a": "Lo que cobras de alquiler en un año dividido entre el precio del depa, antes de gastos e impuestos. Lince lidera con 6.9%." },
+    { "q": "¿Qué significa 'escriturar' un departamento?", "a": "Firmar la transferencia final de la propiedad. Es venta cerrada, no solo una reserva o promesa." },
+    { "q": "¿Qué decide la Fed el miércoles 9 y qué se espera?", "a": "Su tasa. Se espera una subida de 0.25 puntos, al rango de 4.00%-4.25%." },
+    { "q": "¿Qué tiene de distinto el agente de AWS Quick?", "a": "Edita el mismo archivo que tú, con su propio cursor, y sus cambios quedan marcados como control de cambios." }
+  ],
+  "respuestas": [],
+  "curiosidades": []
+}
