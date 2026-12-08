@@ -1,0 +1,90 @@
+{
+  "numero": "020",
+  "fecha": "2026-12-08",
+  "fecha_texto": "martes 8 dic 2026",
+  "fecha_corta": "8 dic",
+  "nota_edicion": "Feriado y sin newsletters en el correo. Todo sale de fuentes abiertas del lunes 7 y la madrugada del martes 8.",
+  "portada": {
+    "tema": "fin",
+    "minutos": 4,
+    "titular": "Velarde: El Niño será \"fuertísimo\" y la inflación ya llegó a 6.3%",
+    "que_paso": "El presidente del BCRP, Julio Velarde, se presentó ante la Comisión de Economía del Senado y advirtió que este Niño puede golpear más de lo previsto. Por ahora el banco calcula que le quita 0.9 puntos al PBI de 2026 y 1.1 puntos al de 2027, pero dijo que probablemente corregirá esa cifra al alza. Las nuevas proyecciones salen el 18 de diciembre. (Infobae, lunes 7 en la noche.)",
+    "por_que_importa": "La inflación anual saltó de 5.3% en octubre a 6.3% en noviembre, empujada por comida: los alimentos suben 7.4% en lo que va del año. Para el crédito hipotecario, la clave es lo que haga el BCRP con su tasa, y Velarde admitió que \"la política monetaria puede hacer poco\" contra un choque de oferta. Choque de oferta = suben los precios porque falta producto (lluvias, pesca), no porque la gente compre más.",
+    "zoom": "El mar frente a Piura y Tumbes (zona Niño 1+2) estuvo 4.3 °C más caliente de lo normal en octubre, por encima de 1983 (3.8 °C) y 1997 (3.6 °C), los dos Niños extraordinarios de referencia. La pesca caería 30.7% este año. La zanahoria sube 115.8% y la papa 46.7% entre enero y noviembre. Lo que da algo de calma: sin alimentos ni energía, la inflación es apenas 2%, y las expectativas a 24 meses están en 2.5%, dentro de la meta.",
+    "para_conversar": "Si la inflación es de comida y no de demanda, subir la tasa encarece hipotecas sin bajar el precio de la papa. ¿El BCRP sube igual el jueves para cuidar las expectativas, o espera?",
+    "fuente": "https://www.infobae.com/peru/2026/12/08/ojala-dios-proteja-al-pais-julio-velarde-alerta-que-el-nino-golpeara-con-fuerza-extraordinaria-a-la-economia-peruana/"
+  },
+  "historias": [
+    {
+      "tema": "inmo",
+      "visual": "dots",
+      "titulo": "jesús maría, el distrito que más vende en lima moderna",
+      "bajada": "1,070 viviendas entre enero y abril; Pueblo Libre, 619.",
+      "que_paso": "Según datos de CODIP, Jesús María colocó 1,070 viviendas en el primer cuatrimestre de 2026, por encima de Pueblo Libre (619). Toda Lima Moderna vendió 9,575 viviendas entre enero y setiembre, 32% más que el año pasado. (Infobae, lunes 7.)",
+      "por_que_importa": "La nota da cuatro razones: conexión rápida con San Isidro, Magdalena y el Centro por Salaverry, Brasil y Pershing; parques grandes como el Campo de Marte; demanda de alquiler constante por universidades, clínicas y oficinas; y oferta de inmobiliarias con respaldo de banco promotor o fideicomiso. Banco promotor = el banco que financia la obra y vigila que el dinero de los compradores se use en el proyecto.",
+      "para_conversar": "Cuando un distrito ya es el que más vende, ¿todavía es oportunidad o ya llegó tarde el inversionista?",
+      "fuente": "https://www.infobae.com/peru/2026/12/07/jesus-maria-lidera-las-ventas-de-viviendas-en-lima-moderna-4-factores-que-explican-su-atractivo-inmobiliario/"
+    },
+    {
+      "tema": "inmo",
+      "visual": "curve",
+      "titulo": "las constructoras ven mal el verano, pero bien el 2027",
+      "bajada": "Expectativa a 3 meses: 43.3. A un año: 70, la más alta.",
+      "que_paso": "En la encuesta mensual del BCRP, el ánimo de las empresas de construcción para los próximos tres meses bajó de 47.5 a 43.3 en noviembre. Pero mirando a doce meses marcan 70, el puntaje más optimista de todos los sectores. Entre los analistas, la tasa esperada para 2027 subió de 4.25% a 4.50%. (La República, lunes 7.)",
+      "por_que_importa": "Estos índices van de 0 a 100: arriba de 50 es optimismo y abajo, pesimismo. Que construcción esté pesimista en el corto plazo y muy optimista a un año calza con lo que dicen las inmobiliarias: verano lento por tasas y lluvias, y rebote después. La expectativa de inversión a tres meses también bajó, de 54.8 a 52.6.",
+      "para_conversar": "Si casi todos esperan un 2027 fuerte, ¿quién compra terreno ahora, cuando está más barato y nadie quiere arriesgar?",
+      "fuente": "https://larepublica.pe/economia/2026/12/07/empresas-ven-con-pesimismo-la-economia-peruana-para-los-proximos-tres-meses-segun-el-bcrp-hnews-209398"
+    },
+    {
+      "tema": "ia",
+      "visual": "nodes",
+      "titulo": "confiamos en el agente, pero no le damos la tarjeta",
+      "bajada": "Menos de 1% de las compras del Black Friday las hizo un agente de IA.",
+      "que_paso": "En el foro Brainstorm AI de Fortune, Accenture Song contó que los agentes de IA hicieron menos de 1% de las compras del Black Friday y Cyber Monday en EE.UU.; Adyen midió menos de 0.5% de sus transacciones. Una encuesta de Accenture a 25,590 personas en 16 países encontró que 74% confiaría más en un agente que en su mejor amigo para elegir qué comprar, pero solo 9% lo dejaría comprar solo. (Fortune, lunes 7.)",
+      "por_que_importa": "El patrón sirve para consultoría inmobiliaria: la gente acepta que la IA busque, compare y recomiende, pero quiere un humano en la decisión final. Un agente que arma la comparación de proyectos o el benchmark de precios tiene adopción fácil; uno que firma o paga, todavía no. Accenture espera que el porcentaje llegue a cerca de 10% el próximo año.",
+      "para_conversar": "¿Qué parte de un estudio de mercado le darías a un agente sin revisar, y cuál nunca?",
+      "fuente": "https://fortune.com/2026/12/07/ai-shopping-agents-black-friday-accenture-song-oteh-arm-badani-brainstorm-ai/"
+    },
+    {
+      "tema": "fin",
+      "visual": "curve",
+      "titulo": "la fed sube mañana y el mercado ya mira enero",
+      "bajada": "94.6% de probabilidad de subida de 0.25 puntos.",
+      "que_paso": "Según CME FedWatch, el mercado da 94.6% de probabilidad a que la Fed suba un cuarto de punto este miércoles 9, y cerca de dos tercios a otra subida en enero. HSBC cree que la mediana de tasas que proyectan los miembros de la Fed para fines de 2027 podría pasar de 4.125% a 4.375%. El dólar se debilitó el lunes porque la subida ya está descontada. (FXBrokerTrust, martes 8.)",
+      "por_que_importa": "Descontada = el mercado ya la metió en los precios, así que lo que mueve es el mensaje del presidente Kevin Warsh sobre 2027. Si suena más duro, sube el costo del dinero en dólares y eso llega a Perú. El jueves salen la inflación de EE.UU. y la decisión del BCRP.",
+      "para_conversar": "Fed subiendo y BCRP con inflación de 6.3%: ¿alguien sigue esperando hipotecas más baratas en 2027?",
+      "fuente": "https://www.fxbrokertrust.com/insights/dec-8-market-wrap-gold-eases-off-twoweek-high-oil-falls-over-2-ahead-of-fed-hike"
+    },
+    {
+      "tema": "peru",
+      "visual": "dots",
+      "titulo": "tumbes se define por 121 votos",
+      "bajada": "La ONPE llegó al 100% en seis regiones.",
+      "que_paso": "Con el conteo al 100%, en Tumbes Somos Perú le gana a Fe en el Perú por 121 votos, con un acta observada. En Moquegua, Somos Perú va arriba por 220 votos con un acta pendiente. En Arequipa, Florentino Zegarra (Fuerza Arequipeña) ganó con 67.4%; en Puno, Ahora Nación con 57.1%; en Tacna, APP con 55.7%; y en Pasco, Frente de la Esperanza con 60.2%. (El Peruano, lunes 7.)",
+      "por_que_importa": "Con diferencias de 121 y 220 votos, el Jurado Electoral Especial (JEE) decide al resolver las actas observadas. Las regiones manejan obras de agua, pistas y prevención ante lluvias: llega gente nueva justo en medio de El Niño.",
+      "para_conversar": "Somos Perú gana en dos regiones por menos de 250 votos. ¿Ves un patrón de voto o solo suerte de conteo?",
+      "fuente": "https://elperuano.pe/noticia/310507-onpe-llega-al-100-de-actas-procesadas-en-tumbes-tacna-moquegua-arequipa-pasco-y-puno"
+    },
+    {
+      "tema": "mundo",
+      "visual": "bars",
+      "titulo": "wall street duda de la ia: nvidia y tesla arrastran a la bolsa",
+      "bajada": "Nasdaq -1.5%; Tesla cae cerca de 10%.",
+      "que_paso": "El lunes el S&P 500 cayó 1.0% a 7,222.54 puntos y el Nasdaq 1.5%, con Nvidia liderando la venta de acciones de IA. Tesla bajó cerca de 10% al no cerrar un acuerdo con SpaceX. El martes, la bolsa de Corea abrió con -2.1%. El petróleo WTI cayó 1.9% a menos de US$ 82 y el oro bajó a unos US$ 3,775. (Saxo, martes 8.)",
+      "por_que_importa": "Cuando las tecnológicas caen, los fondos globales recortan riesgo y salen de mercados emergentes, Perú incluido. El petróleo más barato sí es buena noticia: alivia algo la inflación de transporte.",
+      "para_conversar": "¿Es el inicio de una corrección de la IA o solo nervios antes de la Fed?",
+      "fuente": "https://www.home.saxo/en-sg/content/articles/macro/asia-market-quick-take-08-december-2026-08122026"
+    }
+  ],
+  "flashcards": [
+    { "q": "¿Cuánto fue la inflación anual de noviembre en Perú?", "a": "6.3%, frente a 5.3% en octubre. La empuja la comida." },
+    { "q": "¿Qué es un choque de oferta?", "a": "Suben los precios porque falta producto (por lluvias o pesca, por ejemplo), no porque la gente compre más." },
+    { "q": "¿Cuánto le resta El Niño al PBI según el BCRP?", "a": "0.9 puntos en 2026 y 1.1 en 2027. Velarde dijo que probablemente lo corrijan al alza." },
+    { "q": "¿Qué distrito vendió más viviendas en Lima Moderna en el primer cuatrimestre?", "a": "Jesús María: 1,070 unidades, según CODIP. Pueblo Libre, 619." },
+    { "q": "¿Cómo se leen los índices de expectativas del BCRP?", "a": "Van de 0 a 100. Arriba de 50 es optimismo y abajo, pesimismo." },
+    { "q": "¿Qué es un banco promotor?", "a": "El banco que financia la obra de un proyecto inmobiliario y vigila que el dinero de los compradores se use en él." },
+    { "q": "¿Qué parte de las compras del Black Friday hicieron agentes de IA?", "a": "Menos de 1%. La gente confía en su recomendación, pero solo 9% los dejaría comprar solos." }
+  ],
+  "respuestas": [],
+  "curiosidades": []
+}

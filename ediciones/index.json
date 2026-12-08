@@ -1,6 +1,13 @@
 {
   "ediciones": [
     {
+      "numero": "020",
+      "fecha_corta": "8 dic",
+      "dia": "mar",
+      "titular": "Velarde: El Niño será \"fuertísimo\" y la inflación ya llegó a 6.3%",
+      "archivo": "ediciones/020.json"
+    },
+    {
       "numero": "019",
       "fecha_corta": "7 dic",
       "dia": "lun",
