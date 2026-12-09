@@ -185,7 +185,9 @@ textarea { width: 100%; border: 2px solid var(--tinta); border-radius: 12px; pad
   .chips.t-hoy { display: none !important; }
   body[data-tab="hoy"] .chips.t-hoy { display: flex !important; }
 
-  .fila-portada { flex-direction: column; gap: 0; padding: 0; border-bottom: 0; }
+  .fila-portada { flex-direction: column; flex-wrap: nowrap; gap: 0; padding: 0; border-bottom: 0; }
+  .portada, .repaso { flex: none; width: 100%; max-width: 100%; }
+  html, body { overflow-x: hidden; }
   .portada { padding: 22px 0 26px; border-bottom: 2px solid var(--tinta); gap: 14px; }
   .portada h1 { font-size: 32px; letter-spacing: -0.8px; }
   .brevity { font-size: 16px; }
