@@ -1,6 +1,13 @@
 {
   "ediciones": [
     {
+      "numero": "021",
+      "fecha_corta": "9 dic",
+      "dia": "mié",
+      "titular": "Doble decisión: la Fed sube hoy y el BCRP decide mañana",
+      "archivo": "ediciones/021.json"
+    },
+    {
       "numero": "020",
       "fecha_corta": "8 dic",
       "dia": "mar",

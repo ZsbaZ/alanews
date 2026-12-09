@@ -1,0 +1,90 @@
+{
+  "numero": "021",
+  "fecha": "2026-12-09",
+  "fecha_texto": "miércoles 9 dic 2026",
+  "fecha_corta": "9 dic",
+  "nota_edicion": "Segundo día de feriado y sin newsletters en el correo. Todo sale de fuentes abiertas del 8 y la madrugada del 9.",
+  "portada": {
+    "tema": "fin",
+    "minutos": 4,
+    "titular": "Doble decisión: la Fed sube hoy y el BCRP decide mañana",
+    "que_paso": "La Reserva Federal de EE.UU. anuncia su tasa hoy miércoles a las 2 p.m. (misma hora en Lima). Hoy está en 3.75%-4.00% y el mercado da casi por hecha una subida de 0.25 puntos, a 4.00%-4.25%. Mañana jueves le toca al BCRP, que tiene su tasa en 4.50% desde noviembre. (Admirals, con datos de CME FedWatch al 4 de diciembre.)",
+    "por_que_importa": "Cuando la Fed sube, el dólar tiende a fortalecerse y a los bancos centrales de la región les cuesta más bajar tasas. Para hipotecas en Perú eso significa que no hay que esperar alivio pronto. Velarde dijo el lunes en el Senado que el BCRP \"seguirá observando\" inflación y actividad antes de mover la tasa.",
+    "zoom": "La apuesta por la subida de la Fed era 94.6%; por una de 0.50 puntos, 5.4%; por una pausa, 0%. Lo raro: en noviembre EE.UU. perdió 6,000 empleos y aun así se espera alza, porque la inflación subyacente (PCE, sin comida ni energía) está en 3.3%. Esa es la que mira la Fed.",
+    "para_conversar": "Si la Fed sube aunque se pierden empleos, ¿le da cobertura al BCRP para subir también mañana, con inflación de 6.3% en Perú?",
+    "fuente": "https://admiralmarkets.com/analytics/traders-blog/fed-rate-decision-december-2026-preview"
+  },
+  "historias": [
+    {
+      "tema": "inmo",
+      "visual": "steps",
+      "titulo": "los edificios ya pueden vender su luz solar a la red",
+      "bajada": "Nuevo reglamento: hasta 10 kW en casas, 50 kW en comercios, 200 kW en media tensión.",
+      "que_paso": "El Minem publicó el Decreto Supremo 031-2026-EM, que reglamenta la generación distribuida. Familias, comercios, edificios y pequeñas empresas con paneles solares podrán usar su energía e inyectar lo que sobra a la red. Ese excedente no se cobra en efectivo: se convierte en un crédito que se descuenta de recibos futuros. (Infobae, martes 8.)",
+      "por_que_importa": "Abre un argumento de venta para proyectos con paneles en azotea y para oficinas o locales comerciales. Ojo con la letra chica: el crédito solo reconoce el costo de producir la energía (no transmisión ni distribución), los costos de conexión los paga el usuario y Osinergmin tiene 180 días para aprobar las reglas de medición. Los créditos se pueden usar durante 10 años.",
+      "para_conversar": "¿Un edificio con paneles y medidor bidireccional se puede vender más caro, o el ahorro es muy chico para que el comprador lo pague?",
+      "fuente": "https://www.infobae.com/peru/2026/12/08/hogares-comercios-y-empresas-podran-aprovechar-la-ola-de-calor-para-bajar-sus-recibos-de-luz-en-invierno/"
+    },
+    {
+      "tema": "inmo",
+      "visual": "bars",
+      "titulo": "s/ 95 millones más para casas en terreno propio",
+      "bajada": "Vivienda transfiere fondos a Mivivienda para el Bono Familiar Habitacional.",
+      "que_paso": "El Ministerio de Vivienda autorizó transferir hasta S/ 95 millones al Fondo Mivivienda para el Bono Familiar Habitacional en la modalidad Construcción en Sitio Propio. Salió el martes 8 en una edición extraordinaria de El Peruano (Resolución Ministerial 447-2026-VIVIENDA). La nota no dice cuántas familias se beneficiarán.",
+      "por_que_importa": "Construcción en Sitio Propio = el Estado da un bono a familias que ya tienen terreno para que construyan su casa. Llega en un año en que la vivienda social cae, según Macroconsult (edición #019). Es plata para autoconstrucción, no para los proyectos de vivienda social nueva que venden las inmobiliarias.",
+      "para_conversar": "Si el Estado empuja más el sitio propio que la compra de vivienda nueva, ¿qué le queda a la inmobiliaria que vive del Techo Propio?",
+      "fuente": "https://www.notiperu.com.pe/economia/noticia-peru-autorizan-transferencia-95-millones-mivivienda-bono-familiar-habitacional-20261209030913.html"
+    },
+    {
+      "tema": "ia",
+      "visual": "nodes",
+      "titulo": "openai lanza un chatgpt para inmobiliarias",
+      "bajada": "Se conecta a Zillow, Docusign y CRMs. Sin precio ni fecha para Latinoamérica.",
+      "que_paso": "OpenAI presentó ChatGPT for Real Estate, con un plugin llamado \"Real Estate Agent\" que trae flujos de trabajo armados. Se conecta con herramientas como Zillow, Docusign y Follow Up Boss. Puede redactar descripciones de propiedades a partir de datos verificados, avisar de documentos y plazos pendientes, armar un informe semanal del mercado local y revisar el CRM para encontrar clientes sin respuesta. (IA en un minuto, miércoles 9.)",
+      "por_que_importa": "CRM = el sistema donde se registran clientes y seguimientos. Para una asesoría inmobiliaria, lo útil no es el plugin gringo en sí, sino la idea: un agente que cruza datos del mercado con la cartera de clientes cada semana. OpenAI dice que por defecto no entrena sus modelos con los datos de la empresa. No hay precio ni fecha para Latinoamérica.",
+      "para_conversar": "¿Qué parte de tu semana en APOYO se parece a ese \"informe semanal del mercado local\"? Ahí está tu primer agente.",
+      "fuente": "https://iaenunminuto.com/en/news/2026-12-09-openai-chatgpt-for-real-estate/"
+    },
+    {
+      "tema": "fin",
+      "visual": "bars",
+      "titulo": "la gratificación sube con el nuevo sueldo mínimo",
+      "bajada": "Quien gana el mínimo recibe S/ 1,340.70 con EsSalud. Plazo: 15 de diciembre.",
+      "que_paso": "Con la Remuneración Mínima Vital en S/ 1,230 (antes S/ 1,130), la gratificación de diciembre de quien gana el mínimo y trabajó todo el semestre es S/ 1,230, más una bonificación de 9% (S/ 110.70) si está en EsSalud: total S/ 1,340.70. Las empresas tienen hasta el 15 de diciembre para pagar. (Andina con EY Perú, miércoles 9.)",
+      "por_que_importa": "La gratificación es el dinero que más se usa a fin de año para la cuota inicial o para separar un depa. Para las inmobiliarias, diciembre y julio son meses de campaña por eso. Las multas por no pagar a tiempo van de S/ 8,635 a S/ 143,660, según el tamaño de la empresa.",
+      "para_conversar": "¿Las inmobiliarias deberían lanzar promociones para separar con la gratificación, o ya todos lo hacen y no se nota?",
+      "fuente": "https://andina.pe/agencia/noticia-nueva-sueldo-minimo-eleva-gratificacion-diciembre-cuanto-recibiran-los-trabajadores-1102946.aspx"
+    },
+    {
+      "tema": "peru",
+      "visual": "dots",
+      "titulo": "mineros informales en paro indefinido por el fin del reinfo",
+      "bajada": "La nueva Ley MAPE cierra el registro el 31 de diciembre. Ahora decide el Senado.",
+      "que_paso": "La Confemin, gremio de pequeños mineros y mineros artesanales, arrancó el martes 8 una movilización nacional indefinida. Protestan porque la Cámara de Diputados aprobó un dictamen de la Ley MAPE que pone fin al Reinfo el 31 de diciembre de 2026. Piden archivarlo, ampliar cuatro años la formalización y la censura del ministro de Energía y Minas, Guillermo Shinno. (La República, martes 8.)",
+      "por_que_importa": "Reinfo = registro temporal que permite a mineros informales trabajar mientras se formalizan; en la práctica se ha ampliado una y otra vez. Ahora el dictamen pasa al Senado, que puede cambiarlo. El gremio dice que el dictamen dejaría sin sustento a más de cuatro millones de peruanos; el ministro responde que en el fondo buscan protección legal.",
+      "para_conversar": "¿Cerrar el Reinfo formaliza a la minería o solo la empuja a la ilegalidad?",
+      "fuente": "https://larepublica.pe/economia/2026/12/08/mineros-informales-inician-hoy-movilizacion-nacional-indefinida-contra-el-cierre-del-reinfo-hnews-470928"
+    },
+    {
+      "tema": "mundo",
+      "visual": "curve",
+      "titulo": "china exporta más, pero ya no acelera",
+      "bajada": "Exportaciones +23.4% en noviembre (yuanes), frente a 28.7% en octubre.",
+      "que_paso": "Las exportaciones chinas crecieron 23.4% interanual en noviembre medidas en yuanes, menos que el 28.7% de octubre. Las importaciones subieron 34.3%. El superávit comercial de enero a noviembre llega a unos US$ 1.16 billones, cerca del récord de 2025. (Infobae con EFE, martes 8.)",
+      "por_que_importa": "China es el principal comprador del cobre peruano. Capital Economics dice que las importaciones subieron sobre todo por precios más altos, no porque China esté consumiendo más. Y desestacionalizadas, las exportaciones no crecen desde setiembre. Desestacionalizar = quitar el efecto de la época del año para comparar meses de verdad.",
+      "para_conversar": "Si China compra más caro pero no más cantidad, ¿al Perú le conviene igual por el precio del cobre?",
+      "fuente": "https://www.infobae.com/america/agencias/2026/12/08/las-exportaciones-chinas-frenan-al-234-en-noviembre-por-chips-o-equipos-informaticos/"
+    }
+  ],
+  "flashcards": [
+    { "q": "¿Cuánto espera el mercado que suba hoy la Fed?", "a": "0.25 puntos, de 3.75%-4.00% a 4.00%-4.25%. La probabilidad era 94.6%." },
+    { "q": "¿En cuánto está la tasa del BCRP antes de la decisión del jueves?", "a": "4.50%, desde la subida de noviembre." },
+    { "q": "¿Qué es la generación distribuida?", "a": "Producir tu propia electricidad (por ejemplo, con paneles) e inyectar el excedente a la red a cambio de un crédito en tus recibos." },
+    { "q": "¿Qué es el Bono Familiar Habitacional en Sitio Propio?", "a": "Un bono del Estado para familias que ya tienen terreno y quieren construir su casa." },
+    { "q": "¿Cuánto es la gratificación de diciembre para quien gana el mínimo y está en EsSalud?", "a": "S/ 1,340.70: S/ 1,230 más la bonificación de 9%. Se paga hasta el 15 de diciembre." },
+    { "q": "¿Qué es el Reinfo?", "a": "El registro temporal que deja trabajar a mineros informales mientras se formalizan. El dictamen de la Ley MAPE lo cierra el 31 de diciembre." },
+    { "q": "¿Qué significa desestacionalizar un dato?", "a": "Quitarle el efecto de la época del año para comparar meses de forma justa." }
+  ],
+  "respuestas": [],
+  "curiosidades": []
+}
