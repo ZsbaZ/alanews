@@ -1,0 +1,107 @@
+{
+  "numero": "022",
+  "fecha": "2026-12-10",
+  "fecha_texto": "jueves 10 dic 2026",
+  "fecha_corta": "10 dic",
+  "nota_edicion": "Vuelta del feriado y otra vez sin newsletters en el correo. Todo sale de fuentes abiertas del 8 al 10.",
+  "portada": {
+    "tema": "fin",
+    "minutos": 4,
+    "titular": "Hoy decide el BCRP: los economistas esperan otra subida, a 4.75%",
+    "que_paso": "El directorio del BCRP se reúne hoy jueves para definir su tasa de referencia, que está en 4.50% desde noviembre (antes 4.25%). Hugo Perea, economista jefe de BBVA Research, espera que suba a 4.75%. Llega un día después de que la Fed también subiera su tasa en EE.UU. (Correo, jueves 10.)",
+    "por_que_importa": "La inflación de Lima Metropolitana a noviembre fue 6.27% en doce meses, más del doble del techo de la meta (3%). Con El Niño empujando precios de comida, el BCRP tiene poco espacio para esperar. Una tasa más alta se termina pasando a hipotecas y créditos a constructoras.",
+    "zoom": "Tasa de referencia = la tasa a la que el BCRP presta a los bancos por un día; es el piso de todas las demás. Velarde ya avisó en el Senado que el impacto de El Niño será mayor de lo esperado. David Tuesta, exministro de Economía: \"El BCR actuará en función de su mandato, no de la política\".",
+    "para_conversar": "Si el BCRP sube a 4.75%, ¿las inmobiliarias lo sienten ya en las ventas de verano o recién en marzo?",
+    "fuente": "https://diariocorreo.pe/economia/el-nino-presiona-la-inflacion-y-el-bcr-subiria-su-tasa-de-interes-noticia/"
+  },
+  "historias": [
+    {
+      "tema": "inmo",
+      "visual": "bars",
+      "titulo": "surquillo ya vende más casas que san isidro",
+      "bajada": "CAPECO: Surquillo creció 64.6% en un año y pasó al sexto lugar de Lima.",
+      "que_paso": "El Informe Económico de la Construcción N° 107 de CAPECO (tercer trimestre) muestra que Surquillo superó a San Isidro y es el sexto distrito con más viviendas vendidas en Lima. En los últimos cuatro trimestres Surquillo creció 64.6%, San Miguel 50.9%, Magdalena 41.4% y San Isidro 35.2%. Lince entró al top 10 y salió La Victoria. (Construnoticias, martes 8.)",
+      "por_que_importa": "Las ventas del segmento Mivivienda subieron 26.2% frente al mismo periodo de 2025. Los depas de 31 a 50 m² crecieron 46% y ya son 24.5% de la oferta. El comprador va a distritos más baratos y unidades más chicas: eso define dónde y qué conviene desarrollar.",
+      "para_conversar": "¿Surquillo sube porque es 'el nuevo Miraflores' o solo porque es lo que la gente puede pagar con Mivivienda?",
+      "fuente": "https://construnoticias.com/2026/12/08/mercado-inmobiliario-de-lima-mantiene-dinamismo-y-surquillo-supera-a-san-isidro-en-venta-de-viviendas/"
+    },
+    {
+      "tema": "inmo",
+      "visual": "curve",
+      "titulo": "en eeuu las tasas altas ya frenan la venta de casas",
+      "bajada": "Venta de viviendas usadas: -6.2% en noviembre y -14.7% en un año.",
+      "que_paso": "La venta de viviendas usadas en EE.UU. cayó 6.2% en noviembre frente a octubre y 14.7% frente a un año antes. El bono del Tesoro a 10 años, que marca las hipotecas allá, está cerca de 4.98%. (Latin Times, jueves 10.)",
+      "por_que_importa": "Es el espejo de lo que puede pasar acá: cuando la tasa sube, la cuota mensual sube y el comprador se frena. En Lima las ventas siguen creciendo, pero el BCRP ya subió una vez y hoy podría subir otra.",
+      "para_conversar": "¿Cuánto tendría que subir la tasa hipotecaria en Perú para que el boom de Lima se frene como en EE.UU.?",
+      "fuente": "https://www.latintimes.com/fed-raises-rates-signals-more-hikes-through-2027-602494"
+    },
+    {
+      "tema": "ia",
+      "visual": "nodes",
+      "titulo": "google le da correo propio a sus agentes",
+      "bajada": "Gemini Agent sale a todo el mundo, con \"minis\" y modelos de Claude adentro.",
+      "que_paso": "Google abrió su Gemini Agent a empresas de todo el mundo dentro de Workspace. Trae \"minis\": agentes para una tarea fija. Los minis de equipo tienen su propia cuenta y correo, Drive y calendario, y arrancan sin acceso a nada hasta que alguien les comparte una carpeta o los menciona en un Doc. Los administradores pueden activar Claude Opus 5.5 y Sonnet 5.5 desde ya; los modelos de OpenAI llegan en preview la próxima semana. (i10X, miércoles 9.)",
+      "por_que_importa": "Se conecta a Microsoft 365, Salesforce y Slack, y desde Gmail puede llevar datos de un correo a Sheets o dejar tareas programadas corriendo con la laptop cerrada. Para consultoría: un mini que reciba los reportes de mercado y actualice la base de proyectos cada semana. No hay precio publicado de los planes nuevos ni se habla de español.",
+      "para_conversar": "¿Le darías a un agente su propio correo en APOYO, o eso es demasiado para un cliente que paga por criterio humano?",
+      "fuente": "https://i10x.ai/news/gemini-agent-global-rollout-minis-claude-openai-models-workspace"
+    },
+    {
+      "tema": "fin",
+      "visual": "curve",
+      "titulo": "la fed subió a 4%-4.25% y no le hizo caso a trump",
+      "bajada": "Votación 12-0. Segunda subida del año. Canadá también subió.",
+      "que_paso": "La Reserva Federal subió su tasa 0.25 puntos, a 4.00%-4.25%. Fue la segunda subida del año (la anterior, en setiembre) y la votación fue unánime, 12-0. El mismo día el Banco de Canadá subió a 2.75%. (Al Jazeera, miércoles 9.)",
+      "por_que_importa": "Trump pidió en redes un recorte \"gigante\". El presidente de la Fed, Kevin Warsh (reemplazó a Powell en mayo), respondió que la Fed sería independiente. EE.UU. perdió 6,000 empleos en noviembre y aun así subieron: la inflación pesa más. Dólar más fuerte = más presión para que el BCRP no baje la guardia.",
+      "para_conversar": "Si la Fed sube pese a la presión de la Casa Blanca, ¿eso le da más credibilidad o más riesgo político?",
+      "fuente": "https://www.aljazeera.com/economy/2026/12/9/us-federal-reserve-raises-interest-rates-in-final-meeting-of-the-year"
+    },
+    {
+      "tema": "peru",
+      "visual": "curve",
+      "titulo": "la ocde ve al perú creciendo 3.1% este año",
+      "bajada": "Luego 2.9% en 2027 por El Niño, y 3.3% en 2028 con la minería.",
+      "que_paso": "En su informe de Perspectivas Económicas, la OCDE proyecta que el PBI peruano crecerá 3.1% en 2026, 2.9% en 2027 y 3.3% en 2028. El motor: inversión privada fuerte y buenos precios de exportación. (El Peruano, jueves 10.)",
+      "por_que_importa": "El Niño golpearía pesca, agro e infraestructura entre fines de 2026 e inicios de 2027. La OCDE espera que la inflación vuelva a la meta recién a mediados de 2028 y dice que más subidas de tasa \"estarían justificadas\" si los precios siguen contagiándose. También pide al Gobierno contener el gasto permanente.",
+      "para_conversar": "Si 2027 crece menos por El Niño, ¿la reconstrucción puede terminar siendo buena para la construcción?",
+      "fuente": "https://elperuano.pe/noticia/310694-politica-contraciclica-sostendra-la-demanda"
+    },
+    {
+      "tema": "mundo",
+      "visual": "bars",
+      "titulo": "tsmc vende 63.5% más que hace un año",
+      "bajada": "El fabricante de chips de la IA facturó unos US$ 17,000 millones en noviembre.",
+      "que_paso": "TSMC, la empresa taiwanesa que fabrica los chips de Nvidia y Apple, reportó ingresos de 561,910 millones de dólares taiwaneses en noviembre (unos US$ 17,000 millones). Es 63.5% más que un año antes y 4.3% menos que octubre. (Bolsamanía, jueves 10.)",
+      "por_que_importa": "Es el termómetro más directo de la fiebre por la IA: si TSMC vende, es porque alguien sigue comprando chips. La caída frente a octubre es chica.",
+      "para_conversar": "¿La IA es una burbuja si el que fabrica los chips sigue vendiendo 63% más?",
+      "fuente": "https://www.bolsamania.com/noticias/economia/cinco-noticias-mas-importantes-hoy-jueves-10-diciembre--24432106.html"
+    }
+  ],
+  "flashcards": [
+    {
+      "q": "¿En cuánto está la tasa del BCRP antes de la decisión de hoy?",
+      "a": "4.50%, desde noviembre. BBVA Research espera que suba a 4.75%."
+    },
+    {
+      "q": "¿Cuánto fue la inflación de Lima a noviembre?",
+      "a": "6.27% en doce meses, más del doble del techo de la meta (3%)."
+    },
+    {
+      "q": "¿Qué distrito superó a San Isidro en venta de viviendas según CAPECO?",
+      "a": "Surquillo: creció 64.6% en un año y es sexto en Lima."
+    },
+    {
+      "q": "¿A cuánto subió la Fed su tasa ayer?",
+      "a": "A 4.00%-4.25%, con votación 12-0. Segunda subida del año."
+    },
+    {
+      "q": "¿Qué es un \"mini\" de Gemini Agent?",
+      "a": "Un agente de Google para una tarea fija; los de equipo tienen su propio correo y solo ven lo que les compartes."
+    },
+    {
+      "q": "¿Cuánto proyecta la OCDE que crecerá el Perú?",
+      "a": "3.1% en 2026, 2.9% en 2027 y 3.3% en 2028."
+    }
+  ],
+  "respuestas": [],
+  "curiosidades": []
+}

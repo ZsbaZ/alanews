@@ -1,6 +1,13 @@
 {
   "ediciones": [
     {
+      "numero": "022",
+      "fecha_corta": "10 dic",
+      "dia": "jue",
+      "titular": "Hoy decide el BCRP: los economistas esperan otra subida, a 4.75%",
+      "archivo": "ediciones/022.json"
+    },
+    {
       "numero": "021",
       "fecha_corta": "9 dic",
       "dia": "mié",
