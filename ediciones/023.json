@@ -1,0 +1,90 @@
+{
+  "numero": "023",
+  "fecha": "2026-12-11",
+  "fecha_texto": "viernes 11 dic 2026",
+  "fecha_corta": "11 dic",
+  "nota_edicion": "Sin newsletters en el correo otra vez. Todo sale de fuentes abiertas del 10 y 11 de diciembre.",
+  "portada": {
+    "tema": "fin",
+    "minutos": 4,
+    "titular": "Sorpresa: el BCRP no subió la tasa y la deja en 4.50%",
+    "que_paso": "Ayer jueves el directorio del BCRP mantuvo la tasa de referencia en 4.50%, en su última reunión del año. Muchos esperaban otra subida: en una encuesta de Bloomberg, 8 de 13 analistas apostaban por 4.75%. La próxima decisión será en enero de 2027. (RPP y Forbes Perú, jueves 10.)",
+    "por_que_importa": "La inflación de Lima llegó a 6.27% en doce meses, la más alta desde junio de 2023, y solo en noviembre los precios subieron 1.08%. Pero el BCRP lee que el golpe viene de la oferta (papa, choclo, pescado, por El Niño), no de que la gente gaste de más. Las expectativas de inflación a 12 meses quedaron en 3.1%, apenas encima de la meta. Para inmobiliario: una pausa en la tasa es aire para el crédito hipotecario, al menos hasta enero.",
+    "zoom": "Choque de oferta = los precios suben porque falta producto (una mala cosecha), no porque sobre demanda. Subir la tasa no hace crecer más papa, por eso el BCRP prefirió esperar. Ojo: dijo que seguirá evaluando 'si son necesarios ajustes adicionales'. BBVA Research igual cree que la tasa podría llegar a 5% a inicios de 2027.",
+    "para_conversar": "¿Fue prudencia o el BCRP se quedó corto? Si en enero la inflación pasa de 7%, ¿sube de golpe medio punto?",
+    "fuente": "https://rpp.pe/economia/economia/bcrp-mantiene-tasa-de-interes-en-450-pese-al-repunte-de-la-inflacion-en-noviembre-noticia-1722222"
+  },
+  "historias": [
+    {
+      "tema": "inmo",
+      "visual": "steps",
+      "titulo": "la cuota inicial es solo el primer escalón",
+      "bajada": "Un depa de 2 dormitorios en Lima cuesta unos S/318,300. Lo que viene después de la inicial también suma.",
+      "que_paso": "Infobae armó la lista de gastos que el comprador suele olvidar. Según In Urban, un depa de 1 dormitorio en Lima ronda los S/255,000 y uno de 2, los S/318,300. Con 10% de inicial como referencia, eso es S/25,500 o S/31,830; el Nuevo Crédito Mivivienda pide desde 7.5%. Encima van notaría, registro en Sunarp, tasación, estudio de títulos, seguros, mudanza y, cada mes, mantenimiento y arbitrios. (Infobae, jueves 10.)",
+      "por_que_importa": "En las ferias, muchos bancos asumen la notaría y el registro: es una palanca comercial que las inmobiliarias usan para cerrar ventas. Para un análisis de demanda, el 'ticket real' del comprador es más alto que el precio de lista, y eso filtra a quién califica.",
+      "para_conversar": "Si la inmobiliaria paga notaría y registro, ¿es un descuento real o solo una forma de no bajar el precio por m²?",
+      "fuente": "https://www.infobae.com/peru/2026/12/10/comprar-un-departamento-en-lima-exige-mas-que-la-cuota-inicial-estos-son-los-gastos-que-debes-incluir-en-tu-presupuesto/"
+    },
+    {
+      "tema": "inmo",
+      "visual": "bars",
+      "titulo": "la ia ya mueve el precio de las casas",
+      "bajada": "Zillow: San Francisco subió 17.2% en un año, la ciudad que más subió en EE.UU.",
+      "que_paso": "Zillow publicó sus mercados más populares de 2026 y el top 10 es casi todo del área de la Bahía de San Francisco. Vacaville es primero; San Francisco, tercero. La casa típica en San Francisco vale US$1.48 millones, subió 17.2% en un año y se vende (pasa a 'pending') en 13 días. En el top 10, el promedio es 16 días contra 31 a nivel nacional. (RISMedia, jueves 10.)",
+      "por_que_importa": "Kara Ng, economista de Zillow, dice que el boom de la IA trae empleo y riqueza y está 'partiendo el mercado en dos'. Es un caso de libro: un sector que paga bien empuja la demanda de vivienda alrededor de sus oficinas, y los compradores se van a ciudades vecinas más baratas. Pasa lo mismo, a escala, con un polo minero o un nuevo corredor de oficinas en Lima.",
+      "para_conversar": "¿Qué sector en Lima hace hoy lo que la IA en San Francisco: subir precios en los distritos de alrededor?",
+      "fuente": "https://www.rismedia.com/2026/12/10/ai-boom-bay-area-zillows-most-popular-markets-2026/"
+    },
+    {
+      "tema": "ia",
+      "visual": "nodes",
+      "titulo": "chatgpt ahora tiene versión para inmobiliarias",
+      "bajada": "OpenAI lanzó un plugin para corredores, conectado a CRM, Canva y Docusign.",
+      "que_paso": "OpenAI lanzó esta semana ChatGPT for Real Estate, armado sobre un plugin para agentes inmobiliarios que viene con apps y skills ya cargadas. Escribe descripciones de anuncios, arma contenido de marketing, redacta seguimientos a leads, controla plazos de cada operación y hace home staging virtual. Se conecta con Cloze, BoldTrail, Follow Up Boss, Lofty, Canva y Docusign. (Real Estate News, jueves 10.)",
+      "por_que_importa": "OpenAI dice que no reemplaza las herramientas del corredor: las junta dentro del chat. El uso para consultoría: pedirle a un agente que revise contratos pendientes de firma o qué documentos faltan en una operación. No se publicó precio ni si llega fuera de EE.UU.; algunas integraciones piden suscripción paga.",
+      "para_conversar": "¿Qué tarea repetitiva de Asesoría Inmobiliaria le darías primero a un agente así: fichas de proyectos, seguimiento o revisión de documentos?",
+      "fuente": "https://www.realestatenews.com/2026/12/10/chatgpt-for-real-estate-launches-with-popular-agent-tools"
+    },
+    {
+      "tema": "fin",
+      "visual": "curve",
+      "titulo": "wall street se cae casi 3% tras la fed",
+      "bajada": "La Fed subió a 4.00%-4.25% y avisó que vendrían unas dos subidas más.",
+      "que_paso": "La Fed subió su tasa 25 puntos básicos, al rango de 4.00%-4.25%, por 12 votos a 0. Sus proyecciones ponen la tasa cerca de 4.6% a fines de 2027. El jueves el S&P 500 cayó 2.91% y el Nasdaq 3.03%; el VIX, el 'índice del miedo', saltó 26.5%. La tasa hipotecaria a 30 años en EE.UU. está en 7.23%. (Rio Times, viernes 11.)",
+      "por_que_importa": "Mientras la Fed sube, el BCRP se queda quieto: la brecha de tasas entre EE.UU. y Perú se achica, y eso suele presionar al dólar hacia arriba. Un dólar más caro encarece lo que se importa para construir y los depas que se venden en dólares.",
+      "para_conversar": "Con la Fed subiendo y el BCRP en pausa, ¿cuánto aguanta el sol sin que el BCRP tenga que moverse?",
+      "fuente": "https://www.riotimesonline.com/global-economy-briefing-december-11-2026"
+    },
+    {
+      "tema": "peru",
+      "visual": "steps",
+      "titulo": "el niño: bonos, créditos y trabajo remoto",
+      "bajada": "El Peruano juntó todas las medidas vigentes: bono de S/200, S/1,500 para pescadores y garantías para mypes.",
+      "que_paso": "El diario oficial resumió lo que ya rige: un bono de S/200 para personas en pobreza en distritos en emergencia (con hasta S/300 millones), un bono de S/1,500 para pescadores artesanales formales en dos pagos (15 de diciembre y 15 de febrero) y hasta S/2,000 millones en garantías del Fondo CRECER para créditos a mypes. También permite teletrabajo, tolerancia de ingreso y turnos ajustados donde haya emergencia. (El Peruano, jueves 10.)",
+      "por_que_importa": "Las medidas a mypes son garantías, no regalo de plata: el Estado respalda el crédito para que los bancos sigan prestando. Para el sector, la otra cara es la reconstrucción: más obra pública en zonas afectadas y familias que gastan en reparar en vez de comprar vivienda.",
+      "para_conversar": "¿Qué ayuda más a la economía en una emergencia: bonos directos o garantías de crédito?",
+      "fuente": "https://elperuano.pe/noticia/310722-bonos-creditos-y-facilidades-laborales-que-medidas-rigen-ante-el-fenomeno-el-nino"
+    },
+    {
+      "tema": "mundo",
+      "visual": "grid",
+      "titulo": "el año no se acaba: bancos centrales y g20",
+      "bajada": "Reuters: el BCE subiría por tercera vez y el G20 se reúne en Miami.",
+      "que_paso": "Reuters repasa la última semana fuerte del año. Se espera que el Banco Central Europeo suba su tasa por tercera vez en 2026, que el Banco de Inglaterra también suba y que el Banco de Japón haga un alza de un cuarto de punto. El lunes y martes Trump recibe la cumbre del G20 en Florida, con comercio e IA en la agenda. (Reuters vía Investing.com, viernes 11.)",
+      "por_que_importa": "Casi todo el mundo está subiendo tasas a la vez. El crédito caro en todas partes enfría la demanda global, y eso termina pegando al precio del cobre, que es lo que más exporta el Perú.",
+      "para_conversar": "Si todos los bancos centrales suben y el BCRP no, ¿es una apuesta valiente o un riesgo?",
+      "fuente": "https://www.investing.com/news/economy-news/take-five-2026s-last-act-5081251"
+    }
+  ],
+  "flashcards": [
+    { "q": "¿En cuánto dejó el BCRP su tasa de referencia en diciembre?", "a": "En 4.50%. No la subió, aunque 8 de 13 analistas (Bloomberg) esperaban 4.75%." },
+    { "q": "¿Cuánto fue la inflación de Lima a noviembre en doce meses?", "a": "6.27%, la más alta desde junio de 2023." },
+    { "q": "¿Qué es un choque de oferta?", "a": "Suben los precios porque falta producto (por ejemplo, por El Niño), no porque sobre demanda." },
+    { "q": "¿Cuál es la inicial mínima del Nuevo Crédito Mivivienda?", "a": "7.5% del valor de la vivienda." },
+    { "q": "¿En qué rango quedó la tasa de la Fed?", "a": "4.00%-4.25%, tras subir 25 puntos básicos." },
+    { "q": "¿Cuánto subió el valor de la casa típica en San Francisco en un año?", "a": "17.2%, a US$1.48 millones. Zillow lo atribuye a la riqueza del boom de la IA." },
+    { "q": "¿Cuánto da en garantías el Fondo CRECER para mypes por El Niño?", "a": "Hasta S/2,000 millones. Son garantías de crédito, no subsidios directos." }
+  ],
+  "respuestas": [],
+  "curiosidades": []
+}

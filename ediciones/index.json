@@ -1,6 +1,13 @@
 {
   "ediciones": [
     {
+      "numero": "023",
+      "fecha_corta": "11 dic",
+      "dia": "vie",
+      "titular": "Sorpresa: el BCRP no subió la tasa y la deja en 4.50%",
+      "archivo": "ediciones/023.json"
+    },
+    {
       "numero": "022",
       "fecha_corta": "10 dic",
       "dia": "jue",
