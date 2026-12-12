@@ -1,0 +1,90 @@
+{
+  "numero": "024",
+  "fecha": "2026-12-12",
+  "fecha_texto": "sábado 12 dic 2026",
+  "fecha_corta": "12 dic",
+  "nota_edicion": "Sin newsletters de Gestión ni El Comercio en el correo. Todo sale de fuentes abiertas del 10 y 11 de diciembre.",
+  "portada": {
+    "tema": "fin",
+    "minutos": 4,
+    "titular": "El BCRP avisa: El Niño pega más fuerte de lo que pensaba y la comida seguirá subiendo",
+    "que_paso": "Al presentar su Programa Monetario, el BCRP dijo que el golpe de El Niño en los precios ya supera lo que calculó en septiembre. Alimentos y bebidas subieron 7.4% en noviembre en Lima y, según Adrián Armas (gerente de Estudios Económicos), seguirán subiendo en diciembre. (Infobae, viernes 11.)",
+    "por_que_importa": "La inflación de Lima está en 6.27% anual y la meta es de 1% a 3%. El BCRP ya no ve el regreso a la meta pronto: lo pone 'durante el 2027'. Eso significa tasas que no bajan pronto, y crédito hipotecario sin alivio en el corto plazo.",
+    "zoom": "El daño no es solo en precios. De enero a septiembre la pesca cayó 29.4%, y el agro perdió 15 mil puestos de trabajo solo en octubre. El BCRP estimaba que El Niño le quitaba 2 puntos a la economía, y esa cifra la va a subir en su próximo Reporte de Inflación.",
+    "para_conversar": "Si la inflación es de oferta y la tasa no la arregla, ¿qué herramienta le queda al Estado? ¿Y cómo cambia eso el pronóstico de ventas inmobiliarias para el primer semestre de 2027?",
+    "fuente": "https://www.infobae.com/peru/2026/12/11/fenomeno-el-nino-golpea-el-bolsillo-alimentos-ya-subieron-74-y-bcrp-advierte-que-seguiran-encareciendose/"
+  },
+  "historias": [
+    {
+      "tema": "inmo",
+      "visual": "dots",
+      "titulo": "indecopi remata 14 inmuebles, desde un clóset hasta 42 hectáreas",
+      "bajada": "El lunes 14 sale a subasta un terreno de 421,387 m² en Cieneguilla con precio base de S/177 millones.",
+      "que_paso": "Indecopi va a rematar 14 inmuebles embargados a personas y empresas que no pagaron sus multas. Hay de todo: un almacén de 1,187 m² en Ate (desde S/3.5 millones), un local de 293 m² en La Victoria, depas en Chorrillos y Los Olivos, estacionamientos en Surco y hasta un clóset en Miraflores (base S/10,543). La subasta es el lunes 14 en su sede de San Borja. (Infobae, viernes 11.)",
+      "por_que_importa": "Un remate es una subasta pública: el precio base suele ir por debajo de la tasación (el valor que calcula un perito). En Cieneguilla, la tasación es de S/312.6 millones y la base, S/177.2 millones. Ojo: varios lotes son solo un porcentaje de acciones y derechos, no el inmueble completo.",
+      "para_conversar": "¿Comprarías el 10% de una casa en San Miguel? ¿Qué pasa con el otro 90% y con quién lo administras?",
+      "fuente": "https://www.infobae.com/peru/2026/12/11/remataran-terrenos-en-lima-desde-s27656-incluido-uno-de-mas-de-421000-m-en-cieneguilla/"
+    },
+    {
+      "tema": "inmo",
+      "visual": "bars",
+      "titulo": "la plata inmobiliaria global volvió, pero elige mucho",
+      "bajada": "La inversión directa en inmuebles llegó a US$235 mil millones en el tercer trimestre, 7% más que hace un año (JLL).",
+      "que_paso": "Un reporte semanal de inmobiliario global junta los últimos datos: según JLL, en lo que va del año la inversión sube 19%, con las Américas en +21%. En Europa, Savills calcula que 2026 cierra en unos €222 mil millones (-4%) y espera que 2027 suba 8%. El dinero va sobre todo a data centers, logística y vivienda en alquiler. (Intelligence Original, viernes 11.)",
+      "por_que_importa": "El ejemplo del reporte explica el miedo: un edificio que renta €5 millones netos al año vale €100 millones si el mercado le pide 5% (cap rate). Si le pide 6%, vale €83.3 millones. Con tasas altas, el cap rate sube y los precios bajan sin que cambie el edificio.",
+      "para_conversar": "Cap rate = renta neta anual / precio. Si la tasa del BCRP no baja en 2027, ¿qué cap rate le pedirías a una oficina en San Isidro?",
+      "fuente": "https://intelligenceoriginal.com/2026/12/11/global-real-estate-intelligence-report-december-11-2026/"
+    },
+    {
+      "tema": "ia",
+      "visual": "nodes",
+      "titulo": "databricks arma agentes para bancos con datos de moody's",
+      "bajada": "Genie for Financial Services trae agentes para riesgo de crédito, tesorería e investigación de inversiones.",
+      "que_paso": "Databricks lanzó agentes de IA especializados para finanzas: riesgo de crédito, tesorería, antilavado, seguros e investigación de inversiones. Trabajan sobre los datos y permisos de cada institución, y vienen con datos licenciados de Moody's, Morningstar y Nasdaq. Planean más versiones por industria en enero de 2027. (The Neuron, jueves 11.)",
+      "por_que_importa": "Un agente que ya trae datos de mercado y respeta quién puede ver qué es justo lo que frena a un banco para usar IA. En consultoría, la pregunta deja de ser '¿la IA puede hacer el análisis?' y pasa a ser '¿con qué datos y quién lo revisa?'.",
+      "para_conversar": "Si un banco ya tiene un agente que evalúa crédito con datos de Moody's, ¿qué le queda por pedirle a una consultora como APOYO?",
+      "fuente": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-11-2026/"
+    },
+    {
+      "tema": "fin",
+      "visual": "curve",
+      "titulo": "la fed sube y el dólar en perú baja: ¿cómo?",
+      "bajada": "El BCRP dice que su tasa responde a la inflación local, no a la Fed.",
+      "que_paso": "La Fed subió 25 puntos básicos, pero el BCRP no la siguió y dejó su tasa en 4.50%. Adrián Armas explicó que la relación con la Fed es baja. Sobre el dólar, que viene bajando, dijo que pesan su debilidad en el mundo y que en diciembre la gente y las empresas necesitan más soles para gratificaciones e impuestos. (La República, viernes 11.)",
+      "por_que_importa": "Punto básico = 0.01%; 25 pb es un cuarto de punto. El economista Mario Vergara advierte que igual hay presión sobre el crédito en dólares y sobre el costo de prestarse en soles. Para quien compra depa en dólares, mirar el tipo de cambio de diciembre importa.",
+      "para_conversar": "Si en enero ya no hay gratificaciones que pagar, ¿el dólar vuelve a subir?",
+      "fuente": "https://larepublica.pe/economia/2026/12/11/bcrp-mantiene-su-tasa-en-450-pese-al-repunte-de-la-inflacion-y-al-alza-de-la-fed-hnews-1072907"
+    },
+    {
+      "tema": "peru",
+      "visual": "steps",
+      "titulo": "lima a 36 °c: el calor se vuelve argumento de venta",
+      "bajada": "El Senamhi proyecta hasta 36 °C en febrero de 2027, con sensación térmica de 38 °C.",
+      "que_paso": "Con El Niño encima, el Senamhi prevé un febrero de hasta 36 °C en Lima. Un gerente de proyectos de Grupo Santa María da cuatro ideas para el depa: bloquear el sol entre las 10:00 y las 15:00, ventilar cruzado temprano o después de las 18:00, bajar el calor de adentro y usar balcones y terrazas como colchón térmico. (Infobae, viernes 11.)",
+      "por_que_importa": "Ventilación cruzada = ventanas en lados opuestos para que el aire atraviese el depa. Si los veranos así se repiten, la orientación, los balcones y la ventilación dejan de ser detalle y pasan a pesar en el precio y en la velocidad de venta.",
+      "para_conversar": "¿Un depa con ventilación cruzada debería venderse más caro por m² que uno interior del mismo edificio?",
+      "fuente": "https://www.infobae.com/peru/2026/12/11/como-preparar-tu-departamento-en-lima-para-el-verano-mas-caluroso-que-se-proyecta-en-anos/"
+    },
+    {
+      "tema": "mundo",
+      "visual": "grid",
+      "titulo": "israel cambia de primer ministro: sale netanyahu, entra eisenkot",
+      "bajada": "El Parlamento aprobó el nuevo gobierno por 58 votos contra 50, con 11 abstenciones.",
+      "que_paso": "Gadi Eisenkot, exjefe del ejército de 66 años, asumió como primer ministro el jueves 10 tras ganar la votación en el Parlamento de 120 escaños. Su coalición junta partidos de derecha, centro, izquierda y religiosos, y depende del apoyo de partidos árabes. Netanyahu, el primer ministro que más tiempo gobernó Israel, pasa a la oposición y prometió pelear contra el nuevo gobierno. (Reuters vía Geo News, jueves 11.)",
+      "por_que_importa": "Es un gobierno frágil: si un aliado se retira, puede caer. Eisenkot prometió una investigación sobre el ataque del 7 de octubre y apoyar el plan de Trump para Gaza. Para mercados, Medio Oriente sigue siendo una fuente de riesgo para el petróleo.",
+      "para_conversar": "¿Cuánto dura un gobierno que depende de partidos que piensan tan distinto?",
+      "fuente": "https://www.geo.tv/latest/694638-eisenkot-ousts-netanyahu-as-israels-pm-in-parliamentary-vote"
+    }
+  ],
+  "flashcards": [
+    { "q": "¿Cuánto subieron alimentos y bebidas en Lima en noviembre?", "a": "7.4%, según el BCRP. Y advierte que seguirán subiendo en diciembre." },
+    { "q": "¿Cuándo espera el BCRP que la inflación vuelva a la meta de 1% a 3%?", "a": "Durante el 2027. Hoy está en 6.27% anual." },
+    { "q": "¿Qué es el cap rate?", "a": "Renta neta anual dividida entre el precio del inmueble. Si sube, el inmueble vale menos." },
+    { "q": "¿Por qué el precio base de un remate es menor que la tasación?", "a": "Es el punto de partida de la subasta. En Cieneguilla: tasación S/312.6 millones, base S/177.2 millones." },
+    { "q": "¿Cuántos puntos básicos subió la Fed y cuánto es eso?", "a": "25 pb, o sea 0.25 puntos porcentuales." },
+    { "q": "¿Por qué baja el dólar en Perú en diciembre, según el BCRP?", "a": "Debilidad del dólar en el mundo y más demanda de soles por gratificaciones e impuestos." },
+    { "q": "¿Con qué datos vienen los agentes financieros de Databricks?", "a": "Datos licenciados de Moody's, Morningstar y Nasdaq, sobre los datos y permisos de cada banco." }
+  ],
+  "respuestas": [],
+  "curiosidades": []
+}

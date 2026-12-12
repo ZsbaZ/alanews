@@ -1,6 +1,13 @@
 {
   "ediciones": [
     {
+      "numero": "024",
+      "fecha_corta": "12 dic",
+      "dia": "sáb",
+      "titular": "El BCRP avisa: El Niño pega más fuerte de lo que pensaba y la comida seguirá subiendo",
+      "archivo": "ediciones/024.json"
+    },
+    {
       "numero": "023",
       "fecha_corta": "11 dic",
       "dia": "vie",
