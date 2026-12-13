@@ -1,6 +1,13 @@
 {
   "ediciones": [
     {
+      "numero": "025",
+      "fecha_corta": "13 dic",
+      "dia": "dom",
+      "titular": "La inflación todavía no tocó techo: el IPE la ve en 7.2% en enero",
+      "archivo": "ediciones/025.json"
+    },
+    {
       "numero": "024",
       "fecha_corta": "12 dic",
       "dia": "sáb",

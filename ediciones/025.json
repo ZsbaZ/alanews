@@ -1,0 +1,90 @@
+{
+  "numero": "025",
+  "fecha": "2026-12-13",
+  "fecha_texto": "domingo 13 dic 2026",
+  "fecha_corta": "13 dic",
+  "nota_edicion": "Sin newsletters de Gestión ni El Comercio en el correo. Todo sale de fuentes abiertas del 11 y 12 de diciembre.",
+  "portada": {
+    "tema": "fin",
+    "minutos": 4,
+    "titular": "La inflación todavía no tocó techo: el IPE la ve en 7.2% en enero",
+    "que_paso": "El Instituto Peruano de Economía (IPE) proyecta que la inflación cerrará diciembre cerca de 6.9% anual, la más alta desde mayo de 2023. El pico llegaría en enero de 2027, con 7.2%, y recién bajaría a 5.8% en marzo. Lo dijo Martín Valencia, jefe de Estudios Económicos del IPE. (La República, viernes 11.)",
+    "por_que_importa": "La meta del BCRP es de 1% a 3%, y el IPE no ve el regreso a ese rango hasta noviembre o diciembre de 2027. Un año entero fuera de la meta hace muy difícil que la tasa de referencia baje pronto. Traducido: hipotecas caras por más tiempo.",
+    "zoom": "El empujón viene de la comida y El Niño. El IPE calcula que en diciembre el pollo sube cerca de 10% y la papa unos 13%, con yungay y canchán por encima de 50%. En Piura, entre el 12 de noviembre y el 12 de diciembre el tomate mayorista pasó de S/3.30 a S/7.36 el kilo (+123%), según Infobae. Lo único que alivia: los combustibles bajaron cerca de 7% en diciembre.",
+    "para_conversar": "Esta inflación es de oferta (falta comida), no de demanda (gente gastando de más). Si subir la tasa no hace crecer más papa, ¿le conviene al BCRP seguir quieto en 4.50%?",
+    "fuente": "https://larepublica.pe/economia/2026/12/11/inflacion-alcanzaria-un-pico-de-72-en-enero-de-2027-y-alimentos-seguirian-subiendo-durante-el-verano-hnews-819555"
+  },
+  "historias": [
+    {
+      "tema": "inmo",
+      "visual": "dots",
+      "titulo": "casa 18 apuesta us$46 millones a miraflores para 2027",
+      "bajada": "Seis proyectos, una marca nueva y un ticket promedio de US$300 mil.",
+      "que_paso": "La inmobiliaria Casa 18 prepara seis proyectos para 2027 por unos US$45.9 millones. Hay vivienda en Miraflores (Casa Suárez, 52 depas, ventas desde enero), un edificio de 44 oficinas en Bolívar, un mixto con depas y oficinas, uno premium en San Isidro y Casa Salaverry (65 depas en Magdalena) con su nueva marca Casa Moderna. Lo contó su fundador, Juan José Lavaud. (El Comercio, viernes 11.)",
+      "por_que_importa": "Sus ventas pasarían de unos US$4.9 millones en 2025 a US$9.46 millones en 2026 y casi US$29.8 millones en 2027. El 85% de sus compradores compra para vivir, sobre todo profesionales solteros y parejas de 35 a 45 años. Es el perfil de demanda que hoy sostiene Miraflores.",
+      "para_conversar": "Una inmobiliaria chica que triplica ventas en un año de inflación alta: ¿optimismo bien calculado o riesgo de sobreoferta en Miraflores?",
+      "fuente": "https://elcomercio.pe/economia/dia-1/casa-18-alista-seis-proyectos-por-casi-us46-millones-para-2027-noticia/"
+    },
+    {
+      "tema": "inmo",
+      "visual": "steps",
+      "titulo": "¿en planos o lista para mudarse? cinco cosas antes de firmar",
+      "bajada": "Indecopi puso 269 sanciones al sector inmobiliario y de construcción en el primer semestre.",
+      "que_paso": "Andina juntó una guía para elegir entre preventa (comprar en planos) y entrega inmediata, con Annie Lazo, gerenta de operaciones de Ciudaris. El contexto: de enero a junio Indecopi sancionó 269 veces al sector, con multas por 592.84 UIT. Lo que más se castigó: no cumplir lo ofrecido y dar información insuficiente. (Andina, sábado 12.)",
+      "por_que_importa": "Los cinco filtros: plan de pagos y financiamiento, fecha de entrega vs. cuándo necesitas mudarte, poder ver o visitar la unidad, si es para vivir o invertir, y la trayectoria del desarrollador y el contrato. Para un depa listo, además revisar la partida en Registros Públicos e inspeccionar antes de recibir.",
+      "para_conversar": "UIT = Unidad Impositiva Tributaria, la medida que usa el Estado para multas. Si el problema número uno es 'no cumplir lo ofrecido', ¿qué debería exigir un comprador por escrito en una preventa?",
+      "fuente": "https://andina.pe/agencia/noticia-preventa-o-entrega-inmediata-5-aspectos-debes-evaluar-antes-comprar-una-vivienda-1103531.aspx"
+    },
+    {
+      "tema": "ia",
+      "visual": "nodes",
+      "titulo": "google abre su agente de trabajo a claude y openai",
+      "bajada": "Los 'minis' son agentes que tú creas, y los de equipo tienen su propio correo y calendario.",
+      "que_paso": "Google Cloud lleva su agente Gemini a empresas de todo el mundo. Funciona sobre Workspace, Microsoft 365, Salesforce, Slack y otras apps sin mudar datos, y puede leer bases como BigQuery o Snowflake sin copiarlas. Los administradores ya pueden usar Claude Opus 5.5 y Sonnet 5.5, y los modelos de OpenAI llegan en preview. (Daily Tribune, viernes 11.)",
+      "por_que_importa": "La novedad son los 'minis': agentes que se crean pidiéndolos en lenguaje normal. Los personales automatizan tu flujo; los de equipo tienen cuenta propia de correo, calendario y Drive, un dueño humano y piden aprobación para lo sensible. Por ahora están en preview y llegan por fases.",
+      "para_conversar": "Si un mini de equipo pudiera armar cada lunes el reporte de precios por distrito con los Excel del área, ¿qué paso del trabajo dejarías que haga solo y cuál revisarías siempre tú?",
+      "fuente": "https://tribune.net.ph/2026/12/11/google-gemini-to-support-openai-anthropic-models"
+    },
+    {
+      "tema": "fin",
+      "visual": "curve",
+      "titulo": "el gas de cálidda subiría, pero todavía no hay tarifa",
+      "bajada": "Una casa que paga S/27.58 al mes pasaría a S/28.43: unos 85 céntimos más.",
+      "que_paso": "En su interpelación en la Cámara de Diputados, el ministro de Energía y Minas, Guillermo Shinno, admitió que el alza de 2% a 3% del gas para hogares de Lima y Callao aún no tiene un estudio tarifario aprobado por Osinergmin. Está ligada a ampliar la concesión de Cálidda a siete regiones y extenderla 10 años, hasta 2043. (La República, sábado 12.)",
+      "por_que_importa": "Osinergmin es el regulador que fija cuánto se puede cobrar por la energía. Mientras no apruebe, la cifra es una proyección para 2026-2030, no un cobro. El monto por hogar es chico, pero en plena inflación cualquier tarifa regulada que sube se vuelve tema político.",
+      "para_conversar": "Llevar gas a más regiones lo terminan pagando en parte los usuarios de Lima. ¿Es justo ese subsidio cruzado o debería salir del presupuesto público?",
+      "fuente": "https://larepublica.pe/economia/2026/12/12/shinno-precisa-que-alza-de-2-a-3-del-gas-aun-no-tiene-aprobacion-de-osinergmin-hnews-158352"
+    },
+    {
+      "tema": "peru",
+      "visual": "steps",
+      "titulo": "el reinfo cierra, pero la formalización minera gana un año más",
+      "bajada": "El Senado aprobó la Ley MAPE con 40 votos a favor, 13 en contra y 2 abstenciones.",
+      "que_paso": "La Ley MAPE (pequeña minería y minería artesanal) cierra el Reinfo, el registro de mineros en proceso de formalización, el 31 de diciembre de 2026. Pero da plazo hasta el 31 de diciembre de 2027 a quienes califiquen para terminar de adecuarse. En el registro quedan unos 31 mil mineros, según la senadora Katherine Ampuero. Ahora pasa a promulgación. (La República, sábado 12.)",
+      "por_que_importa": "Críticos de varias bancadas dicen que es repetir la misma receta: otro plazo sin resolver por qué casi nadie se formaliza. Ampuero duda de que un año alcance y advierte protestas y bloqueos cuando venza. Para la inversión minera y la recaudación, es más incertidumbre.",
+      "para_conversar": "Si en varios años de Reinfo no se formalizó la mayoría, ¿qué tendría que cambiar para que el plazo de 2027 sea distinto?",
+      "fuente": "https://larepublica.pe/economia/2026/12/12/ley-mape-senado-aprueba-texto-que-cierra-el-reinfo-y-extiende-la-formalizacion-hasta-diciembre-de-2027-hnews-540348"
+    },
+    {
+      "tema": "mundo",
+      "visual": "grid",
+      "titulo": "trump y xi cenan en el g20 con la tregua por vencer",
+      "bajada": "La tregua comercial entre EE.UU. y China termina el 10 de enero.",
+      "que_paso": "La cumbre de líderes del G20 es el 14 y 15 de diciembre en el resort de Trump en Doral, Miami. Trump invitará a Xi Jinping a una cena chica el martes. La Casa Blanca dice que no espera anuncios; un funcionario la describió como un repaso del acuerdo vigente. EE.UU. quiere extender la tregua. (Anadolu vía A News, sábado 12.)",
+      "por_que_importa": "China es el primer comprador de los minerales peruanos. Si la tregua se cae y vuelven los aranceles, el golpe llega por el precio del cobre y la demanda china. Washington ve señales buenas: China compra más productos agrícolas de EE.UU. y mantiene el flujo de minerales críticos.",
+      "para_conversar": "Para Perú, ¿es mejor un acuerdo largo entre EE.UU. y China, o una pelea que obligue a ambos a buscar más proveedores como nosotros?",
+      "fuente": "https://www.anews.com.tr/world/2026/12/12/trump-to-host-xi-for-dinner-at-g20-summit-us-hopes-to-extend-trade-truce-with-china"
+    }
+  ],
+  "flashcards": [
+    { "q": "¿Dónde ve el IPE el pico de inflación y cuándo?", "a": "7.2% en enero de 2027. Volvería al rango meta recién a fines de 2027." },
+    { "q": "¿Qué es inflación de oferta?", "a": "Precios que suben porque falta producto (por ejemplo, por El Niño), no porque la gente gaste de más." },
+    { "q": "¿Cuál es el ticket promedio de Casa 18 y quién compra?", "a": "Unos US$300 mil. El 85% compra para vivir, sobre todo de 35 a 45 años." },
+    { "q": "¿Cuántas sanciones puso Indecopi al sector inmobiliario de enero a junio?", "a": "269, con multas por 592.84 UIT." },
+    { "q": "¿Qué es un 'mini' en el agente de Google?", "a": "Un agente que creas pidiéndolo en lenguaje normal; los de equipo tienen su propio correo, calendario y Drive." },
+    { "q": "¿Qué hace Osinergmin?", "a": "Regula y aprueba las tarifas de energía, incluido el gas natural." },
+    { "q": "¿Cuándo cierra el Reinfo y hasta cuándo se amplía la formalización?", "a": "Cierra el 31 de diciembre de 2026; la adecuación va hasta el 31 de diciembre de 2027." }
+  ],
+  "respuestas": [],
+  "curiosidades": []
+}
