@@ -1,6 +1,13 @@
 {
   "ediciones": [
     {
+      "numero": "026",
+      "fecha_corta": "14 dic",
+      "dia": "lun",
+      "titular": "Echeverría Izquierdo pone US$180 millones en tres proyectos de vivienda en Perú para 2027",
+      "archivo": "ediciones/026.json"
+    },
+    {
       "numero": "025",
       "fecha_corta": "13 dic",
       "dia": "dom",

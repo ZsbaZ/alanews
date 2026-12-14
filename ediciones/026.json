@@ -1,0 +1,90 @@
+{
+  "numero": "026",
+  "fecha": "2026-12-14",
+  "fecha_texto": "lunes 14 dic 2026",
+  "fecha_corta": "14 dic",
+  "nota_edicion": "Sin newsletters de Gestión ni El Comercio en el correo. Todo sale de fuentes abiertas del 11 al 14 de diciembre.",
+  "portada": {
+    "tema": "inmo",
+    "minutos": 4,
+    "titular": "Echeverría Izquierdo pone US$180 millones en tres proyectos de vivienda en Perú para 2027",
+    "que_paso": "El brazo inmobiliario de la constructora chilena Echeverría Izquierdo arrancará 8 proyectos en 2027 con un costo total de US$300 millones. Cinco van en Chile (US$120 millones) y tres en Perú (US$180 millones). En 2026 solo inició uno. Lo contó su CEO, Sebastián Echeverría, a La Tercera (lunes 14).",
+    "por_que_importa": "Perú se lleva el 60% de la plata con solo 3 de los 8 proyectos. Hoy Perú es cerca de un tercio de sus ventas inmobiliarias y la meta es llegar a 40-45% en 2030. La razón que da: el mercado chileno sigue dependiendo de estímulos del gobierno, mientras el peruano aguantó mejor.",
+    "zoom": "Sus ventas de viviendas escrituradas (ya firmadas ante notario) pasarían de unos US$60 millones en 2025 a unos US$100 millones en 2026, sumando Chile y Perú. Quieren pasar de unos 10 a unos 40 proyectos activos y duplicar ventas en tres años. Llevaban 5 años sin comprar terrenos.",
+    "para_conversar": "Cuando un desarrollador extranjero dice 'Perú es más resiliente' y le pone más del doble de plata por proyecto que a su propio país, ¿qué está viendo en Lima que nosotros damos por sentado?",
+    "fuente": "https://www.latercera.com/pulso/noticia/negocio-inmobiliario-de-echeverria-izquierdo-iniciara-8-proyectos-por-us300-millones-en-2027-en-chile-y-peru/"
+  },
+  "historias": [
+    {
+      "tema": "inmo",
+      "visual": "dots",
+      "titulo": "jesús maría, el distrito que manda en lima moderna",
+      "bajada": "1,070 depas vendidos en el primer cuatrimestre, casi el doble que Pueblo Libre.",
+      "que_paso": "Según CODIP (la confederación de desarrolladores inmobiliarios), Lima Moderna vendió 9,575 viviendas entre enero y setiembre, 32% más que en 2025. Jesús María lideró los primeros cuatro meses con 1,070 unidades; Pueblo Libre fue segundo con 619. (La República, domingo 13.)",
+      "por_que_importa": "Las cuatro razones que da la nota: ubicación central con avenidas como Salaverry, Brasil y Pershing; áreas verdes como Campo de Marte; demanda de alquiler estable por colegios, clínicas y oficinas cerca; y oferta para distintas etapas de vida, del inversionista joven a la familia.",
+      "para_conversar": "Raúl Gutiérrez (Inmobiliaria Barqueros) recomienda revisar tres cosas: trayectoria del desarrollador en la zona, respaldo financiero (fideicomiso o banco promotor) y si la distribución sirve para vivir o alquilar. ¿Cuál de las tres pesa más para un inversionista?",
+      "fuente": "https://larepublica.pe/economia/2026/12/13/jesus-maria-lidera-la-demanda-en-lima-moderna-las-4-claves-que-explican-el-atractivo-inmobiliario-del-distrito-805922"
+    },
+    {
+      "tema": "inmo",
+      "visual": "steps",
+      "titulo": "s/500 al mes por dos años si el niño te dejó sin casa",
+      "bajada": "Vivienda busca más fondos para el bono de arrendamiento de emergencia.",
+      "que_paso": "El Ministerio de Vivienda está consiguiendo más plata para el Bono de Arrendamiento de Vivienda para Emergencias (BAE). Empezó con S/30 millones de varias fuentes. Paga S/500 al mes durante dos años a quien tenga su casa colapsada o inhabitable, mientras la reconstruye. Lo dijo el vocero Luis Venero. (Andina, domingo 13.)",
+      "por_que_importa": "El proceso: el municipio empadrona con Defensa Civil, califica los casos y el ministerio verifica antes de pagar. Hoy el foco está en el norte por las inundaciones. Los primeros pagos llegarían antes de fin de mes. El jueves ya se había autorizado pasar hasta S/20 millones al Fondo Mivivienda para este bono.",
+      "para_conversar": "Un bono de alquiler sube la demanda de cuartos y casas en las zonas afectadas justo cuando hay menos oferta. ¿Qué le pasa al precio del alquiler en Piura o Tumbes en los próximos meses?",
+      "fuente": "https://andina.pe/agencia/noticia-gobierno-gestiona-mas-fondos-para-bono-arrendamiento-vivienda-para-emergencias-1103577.aspx"
+    },
+    {
+      "tema": "ia",
+      "visual": "nodes",
+      "titulo": "chatgpt ya tiene un plugin para corredores inmobiliarios",
+      "bajada": "23 apps conectadas: CRM, firma digital y staging virtual en un solo chat.",
+      "que_paso": "OpenAI lanzó ChatGPT for Real Estate con un plugin 'Real Estate Agent' para agentes y brokers. Arma webs personalizadas para compradores, escribe descripciones de anuncios, hace flyers y posts, redacta seguimientos a leads, controla plazos de cierre y amuebla virtualmente cuartos vacíos. Se conecta a CRMs como Follow Up Boss y Lofty, y a Docusign. (Inman y HousingWire, jueves 11.)",
+      "por_que_importa": "No es magia nueva: conecta herramientas que ya existían usando MCP (un estándar para que la IA hable con otras apps). Un ejecutivo de una MLS gringa dijo que es 'más marketing que sustancia'. El acceso depende de tu plan de ChatGPT y algunas conexiones piden aprobación del administrador. No hay precio publicado.",
+      "para_conversar": "Según la encuesta de tecnología 2026 de la NAR, el 75% de los agentes que usan IA la usa para escribir descripciones de anuncios. ¿Qué tarea de asesoría inmobiliaria es la que menos se puede automatizar así?",
+      "fuente": "https://www.housingwire.com/articles/chatgpt-real-estate-agent-plugin/"
+    },
+    {
+      "tema": "fin",
+      "visual": "curve",
+      "titulo": "el crédito de consumo acelera: 13.8% en octubre",
+      "bajada": "Y el superávit comercial de 12 meses llegó a US$46 mil millones.",
+      "que_paso": "Datos del BCRP: el crédito de consumo creció 13.8% anual en octubre, más que el 13.2% de setiembre. El vehicular subió 15.4% y el de tarjetas 12%. En comercio exterior, el superávit (exportar más de lo que se importa) de los últimos 12 meses llegó a US$46,028 millones. (Infobae, domingo 13.)",
+      "por_que_importa": "Las exportaciones crecieron 5% en octubre solo por precios (+20.7%, cobre y zinc); el volumen cayó 13% por El Niño. Las importaciones subieron 28%. Y la gente se endeuda más para consumir justo cuando la inflación está alta: más presión para que el BCRP no baje la tasa.",
+      "para_conversar": "Si el país gana por precio y no por volumen, ¿qué pasa con los dólares que entran (y con el tipo de cambio) el día que el cobre baje?",
+      "fuente": "https://www.infobae.com/peru/2026/12/13/la-brecha-entre-lo-que-peru-compra-y-vende-al-mundo-se-ensancha-segun-el-bcrp-llego-a-usd-46-mil-millones/"
+    },
+    {
+      "tema": "peru",
+      "visual": "bars",
+      "titulo": "la pesca tendría su peor año en 54 años",
+      "bajada": "El IPE ve una caída de cerca de 40% en 2026, la peor desde 1972.",
+      "que_paso": "El Niño costero tumbó las dos temporadas de anchoveta en la zona norte-centro. Hasta octubre se desembarcaron unas 846 mil toneladas para harina y aceite, 73% menos que en el mismo periodo de 2025. Imarpe encontró 79% de juveniles. El sector cayó 29.4% de enero a octubre. (Gestión con datos del IPE, lunes 14; nota para suscriptores, vale leerla completa ahí.)",
+      "por_que_importa": "Pesca y derivados le restarían 0.5 puntos al crecimiento del PBI, la mitad del golpe total de El Niño (1 punto). Además el bonito subió 24.1% en noviembre: después de la zanahoria, fue lo que más empujó la inflación de Lima.",
+      "para_conversar": "Tres Niños costeros en una década (2017, 2023, 2026). ¿Debería la tasación de un proyecto en la costa norte incluir el riesgo climático como algo normal y no excepcional?",
+      "fuente": "https://gestion.pe/economia/pesca-tendria-en-el-2026-su-mayor-caida-en-54-anos-actividad-en-peru-podria-recuperarse-en-2027-noticia/"
+    },
+    {
+      "tema": "mundo",
+      "visual": "grid",
+      "titulo": "arranca el g20 de miami con la tregua china en juego",
+      "bajada": "La tregua comercial vence el 10 de enero; Trump dice que la extenderá.",
+      "que_paso": "Hoy empieza en Doral, Miami, la cumbre de líderes del G20, que dura dos días. Trump cenará con Xi Jinping el martes, su cuarta reunión del año. La Casa Blanca dice que no espera anuncios. Quedan fuera Sudáfrica, Zelenski, el secretario general de la ONU y los jefes del FMI y el Banco Mundial; Rusia va con su canciller Lavrov. (The National, domingo 13.)",
+      "por_que_importa": "El jueves Trump dijo que extenderán la tregua y que China comprará 'muchas más' soyas. Pekín no lo confirmó. Siguen los roces por los controles a chips y las tierras raras. Para Perú, que vende cobre a China, la calma entre los dos grandes sostiene los precios.",
+      "para_conversar": "Si la tregua se cae en enero, ¿lo primero que se mueve en Lima es el precio del cobre, el dólar o las tasas?",
+      "fuente": "https://www.thenationalnews.com/news/us/2026/12/13/trumps-g20-summit-to-focus-on-pageantry-china-ties-and-iran/"
+    }
+  ],
+  "flashcards": [
+    { "q": "¿Cuánto invertirá Echeverría Izquierdo en sus 3 proyectos de Perú para 2027?", "a": "US$180 millones, de un total de US$300 millones en 8 proyectos." },
+    { "q": "¿Qué distrito lideró las ventas de Lima Moderna en el primer cuatrimestre de 2026?", "a": "Jesús María, con 1,070 unidades (Pueblo Libre fue segundo con 619)." },
+    { "q": "¿Cuánto paga el Bono de Arrendamiento para Emergencias y por cuánto tiempo?", "a": "S/500 al mes durante dos años, si tu casa quedó colapsada o inhabitable." },
+    { "q": "¿Qué es MCP?", "a": "Un estándar para que una IA se conecte con otras apps (CRM, firma digital, etc.) y use sus funciones." },
+    { "q": "¿Cuánto creció el crédito de consumo en octubre según el BCRP?", "a": "13.8% anual, más que el 13.2% de setiembre." },
+    { "q": "¿Por qué crecieron las exportaciones en octubre si el volumen cayó 13%?", "a": "Por precios: subieron 20.7%, sobre todo cobre y zinc." },
+    { "q": "¿Cuánto le restaría la pesca al PBI de 2026 según el IPE?", "a": "0.5 puntos, la mitad del impacto total estimado de El Niño." }
+  ],
+  "respuestas": [],
+  "curiosidades": []
+}
