@@ -1,6 +1,13 @@
 {
   "ediciones": [
     {
+      "numero": "027",
+      "fecha_corta": "15 dic",
+      "dia": "mar",
+      "titular": "El crédito hipotecario crece 7.8% y ya casi todo es en soles",
+      "archivo": "ediciones/027.json"
+    },
+    {
       "numero": "026",
       "fecha_corta": "14 dic",
       "dia": "lun",

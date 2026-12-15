@@ -1,0 +1,90 @@
+{
+  "numero": "027",
+  "fecha": "2026-12-15",
+  "fecha_texto": "martes 15 dic 2026",
+  "fecha_corta": "15 dic",
+  "nota_edicion": "Sin newsletters de Gestión ni El Comercio en el correo. Todo sale de notas publicadas en la web el 14 y 15 de diciembre.",
+  "portada": {
+    "tema": "fin",
+    "minutos": 4,
+    "titular": "El crédito hipotecario crece 7.8% y ya casi todo es en soles",
+    "que_paso": "El saldo de créditos hipotecarios llegó a S/79,649 millones en octubre, 7.8% más que hace un año, según el BCRP. Solo en el mes avanzó 0.8%. (La Cámara, lunes 14.)",
+    "por_que_importa": "El crédito es lo que convierte a un interesado en comprador. Que siga creciendo ayuda a entender por qué las ventas de vivienda en Lima vienen fuertes este año. Ojo: es un dato de octubre, así que todavía no muestra qué pasó en noviembre y diciembre.",
+    "zoom": "Los préstamos en soles suben 8.4% y los de dólares caen 2.1%. La dolarización (la parte de la deuda que está en dólares) bajó a 5.1%. O sea, cerca de 95 de cada 100 soles prestados para vivienda están en moneda local: si el dólar salta, la cuota de la mayoría no se mueve.",
+    "para_conversar": "Las familias se endeudan en soles, pero muchos terrenos y depas se siguen cotizando en dólares. ¿Quién carga con el riesgo del tipo de cambio: el comprador, el desarrollador o el banco?",
+    "fuente": "https://lacamara.pe/bcrp-credito-hipotecario-crece-78-en-octubre-y-supera-los-s-79-600-millones/"
+  },
+  "historias": [
+    {
+      "tema": "inmo",
+      "visual": "dots",
+      "titulo": "grupo santa maría busca tres terrenos, y uno podría ser para oficinas",
+      "bajada": "Lince, Jesús María y San Isidro están en su mapa para 2027.",
+      "que_paso": "La inmobiliaria (antes Grupo Octagon) quiere comprar al menos tres lotes en 2027, con unos US$10 millones solo en suelo. En 2026 vendió 159 unidades por US$26.7 millones, 62% más que en 2025. Para 2027 apunta a 240 unidades y US$34.2 millones. (Gestión, lunes 14; nota para suscriptores, vale leerla completa ahí.)",
+      "por_que_importa": "Evalúa un proyecto solo de oficinas o uno de uso mixto (vivienda y oficinas juntas) en Lima Moderna, pensado para clínicas dentales y estéticas. Descarta el multifamily (edificios enteros para alquilar). También construye para terceros: quiere 5 a 7 contratos por al menos US$50 millones en 2027.",
+      "para_conversar": "Divide ventas entre unidades: el ticket promedio sale en unos US$168 mil en 2026 y unos US$143 mil en la meta 2027 (cálculo mío). ¿Está apostando por depas más chicos, por otros distritos o por las dos cosas?",
+      "fuente": "https://gestion.pe/economia/empresas/grupo-santa-maria-busca-suelo-en-lima-moderna-con-un-pie-en-oficinas-en-que-distritos-noticia/"
+    },
+    {
+      "tema": "inmo",
+      "visual": "bars",
+      "titulo": "en eeuu se venden tan pocas casas como en 2010",
+      "bajada": "Con hipotecas a 7.23%, los constructores ya bajan precios.",
+      "que_paso": "Las ventas de casas usadas cayeron 14.7% en noviembre frente a hace un año, a un ritmo de 3.49 millones anuales, el más bajo desde julio de 2010. El 46% de los constructores encuestados recortó precios, 6% en promedio, y el 68% ofreció incentivos. (MarketSpeaker, lunes 14.)",
+      "por_que_importa": "La hipoteca a 30 años está en 7.23%, contra 6.22% hace un año. En un préstamo de US$400 mil son unos US$270 más al mes. Es el reverso de nuestra portada: allá la tasa frena al comprador, acá el crédito todavía crece.",
+      "para_conversar": "Un constructor puede bajar el precio o regalar incentivos (pagar parte de la tasa, gastos de cierre). ¿Por qué muchos prefieren lo segundo antes que tocar el precio de lista?",
+      "fuente": "https://marketspeaker.com/us-housing-slump-homebuilder-discounts/"
+    },
+    {
+      "tema": "ia",
+      "visual": "nodes",
+      "titulo": "la ia arma el modelo en excel, pero todavía no firma",
+      "bajada": "El mejor agente aprueba solo 29.3% de los intentos en tareas de banca.",
+      "que_paso": "Artificial Analysis y Handshake AI probaron 17 modelos con 100 tareas de banca de inversión: armar modelos financieros en Excel a partir de un encargo. Ganó GPT-6.3 Astra con 29.3%. Siguen Claude Fable 5.2 (24.7%) y Claude Opus 5.5 (24.0%), tan cerca que el propio estudio no da por segura la ventaja. (Lunes 14.)",
+      "por_que_importa": "El mejor cumple en promedio 73.6% de lo que pide cada tarea: avanza mucho, pero falla en algo clave. El 84% de los intentos fallidos se equivoca en tres o más puntos críticos. Un ejemplo: un modelo aplicó una sola vez un pago que era recurrente e infló el flujo operativo de Amazon a US$178.4 mil millones; lo correcto era US$120.9 mil millones.",
+      "para_conversar": "Si un agente te arma el flujo de caja de un proyecto inmobiliario, ¿qué tres celdas revisarías primero antes de mandárselo a tu jefe?",
+      "fuente": "https://artificialanalysis.ai/articles/atlas-finance-aa"
+    },
+    {
+      "tema": "fin",
+      "visual": "curve",
+      "titulo": "wall street cae 1.5% y tres bancos centrales deciden esta semana",
+      "bajada": "Europa, Reino Unido y Japón podrían subir sus tasas.",
+      "que_paso": "El S&P 500 (el índice de 500 grandes empresas de EEUU) bajó 1.47% el lunes, a 6,988 puntos. Pesaron las dudas sobre el gasto en IA y las acciones de chips. El oro cayó 1.83% y el dólar se fortaleció frente a las principales monedas. (Babypips, lunes 14.)",
+      "por_que_importa": "Esta semana deciden el Banco Central Europeo, el Banco de Inglaterra y el de Japón, y los tres podrían subir. Si el mundo paga más por prestar, financiar proyectos en dólares se encarece también aquí. En Lima el dólar cerró el lunes en S/3.4770; el viernes fue S/3.4660, según El Comercio.",
+      "para_conversar": "El BCRP dejó su tasa quieta en 4.50% mientras afuera suben. ¿Cuánto tiempo puede sostenerlo sin que el sol lo sienta?",
+      "fuente": "https://www.babypips.com/news/daily-financial-forex-market-recap-2026-12-14"
+    },
+    {
+      "tema": "peru",
+      "visual": "bars",
+      "titulo": "el perú compra más y exporta menos",
+      "bajada": "En octubre, el volumen importado subió 8% y el exportado cayó 9.8%.",
+      "que_paso": "Son datos del INEI y miden volumen, sin el efecto de los precios. Los envíos mineros bajaron 17.2% y los pesqueros 74.3%, su noveno mes seguido en rojo. Del otro lado, la importación de autos armados subió 65.9%. (Andina, lunes 14.)",
+      "por_que_importa": "La importación de materiales de construcción creció 13%: una pista de que las obras siguen pidiendo insumos. La señal floja está en el cobre, que cayó 22.3% en valor real. China compra 74.9% de ese cobre y pidió 11.4% menos.",
+      "para_conversar": "Si suben los materiales importados pero los bienes de capital para la industria bajan (-2.8%, según Forbes Perú), ¿el país está construyendo más de lo que se está equipando para producir?",
+      "fuente": "https://andina.pe/agencia/noticia-inei-volumen-importaciones-crecio-8-y-exportaciones-cayo-98-octubre-1103703.aspx"
+    },
+    {
+      "tema": "mundo",
+      "visual": "grid",
+      "titulo": "trump cierra tratos con india y vietnam; con china, todavía no",
+      "bajada": "El G20 termina hoy y la tregua comercial vence el 10 de enero.",
+      "que_paso": "En el primer día del G20 en Florida, Trump firmó acuerdos comerciales con India y Vietnam; la nota no da los términos. Hoy, último día, el foco es su conversación comercial con Xi Jinping. Es la cuarta reunión de ambos este año. (Reuters vía Yahoo, martes 15.)",
+      "por_que_importa": "Trump predice que la tregua se extenderá, pero la Casa Blanca baja las expectativas de un gran anuncio. La tregua cubre aranceles y exportación de minerales críticos. Para Perú importa porque China es el gran comprador de su cobre.",
+      "para_conversar": "Josh Lipsky, del Atlantic Council, se pregunta si esto es un G20 o un G2. Si las reglas las ponen solo dos, ¿qué margen le queda a un país como Perú, que comercia fuerte con ambos?",
+      "fuente": "https://www.yahoo.com/news/articles/trump-xi-centre-stage-g20-070528771.html"
+    }
+  ],
+  "flashcards": [
+    { "q": "¿Cuánto creció el crédito hipotecario en Perú en octubre?", "a": "7.8% anual, hasta un saldo de S/79,649 millones (BCRP)." },
+    { "q": "¿Qué es la dolarización del crédito y en cuánto está en hipotecas?", "a": "La parte de la deuda que está en dólares. En hipotecas es apenas 5.1%." },
+    { "q": "¿Qué distritos mira Grupo Santa María para 2027?", "a": "Lince, Jesús María y San Isidro, con unos US$10 millones para terrenos." },
+    { "q": "¿Qué es un proyecto de uso mixto?", "a": "Uno que junta usos distintos en el mismo desarrollo, por ejemplo vivienda y oficinas." },
+    { "q": "¿En cuánto está la hipoteca a 30 años en EEUU?", "a": "7.23%, contra 6.22% hace un año." },
+    { "q": "¿Qué porcentaje de intentos aprobó el mejor agente de IA en modelos de banca?", "a": "29.3%, aunque en promedio cumplió 73.6% de lo pedido." },
+    { "q": "¿Qué pasó con el volumen de exportaciones e importaciones de Perú en octubre?", "a": "Exportaciones -9.8%, importaciones +8% (INEI)." }
+  ],
+  "respuestas": [],
+  "curiosidades": []
+}
