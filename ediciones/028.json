@@ -1,0 +1,90 @@
+{
+  "numero": "028",
+  "fecha": "2026-12-16",
+  "fecha_texto": "miércoles 16 dic 2026",
+  "fecha_corta": "16 dic",
+  "nota_edicion": "Sin newsletters de Gestión ni El Comercio en el correo. Todo sale de notas publicadas en la web entre el 14 y el 16 de diciembre.",
+  "portada": {
+    "tema": "inmo",
+    "minutos": 4,
+    "titular": "La construcción crece 9% mientras la economía se enfría a 1.58%",
+    "que_paso": "El PBI (todo lo que produce el país) creció 1.58% en octubre frente a hace un año, según el INEI. En septiembre había sido 2.43%, recuerda Infobae. La construcción fue por otro carril: subió 8.99%. (Forbes Perú, martes 15.)",
+    "por_que_importa": "Tu sector está jalando cuando otros frenan: la minería e hidrocarburos cayó 7.66%, el agro 9.66% y la pesca 28.71%. Ojo: es un dato de octubre y mide obra en marcha, no ventas de depas. Una cosa puede enfriarse antes que la otra.",
+    "zoom": "El 8.99% tiene dos motores. El consumo interno de cemento subió 7.86% y el avance físico de obras públicas, 11.89%. En lo privado, Forbes menciona multifamiliares, remodelación de oficinas, centros médicos y locales comerciales. En 12 meses, la economía completa crece 2.99%.",
+    "para_conversar": "La obra pública avanza más rápido que el cemento. Si el Estado gasta menos en 2027, ¿la vivienda privada alcanza para sostener el ritmo de la construcción?",
+    "fuente": "https://forbes.pe/economia-y-finanzas/2026-12-15/inei-economia-crecio-158-en-octubre-impulsada-por-la-construccion-y-el-comercio"
+  },
+  "historias": [
+    {
+      "tema": "inmo",
+      "visual": "bars",
+      "titulo": "7 de cada 10 constructoras ya usan bim, sobre todo para diseñar",
+      "bajada": "Capeco midió por primera vez cuánto se usa en el Perú.",
+      "que_paso": "BIM es trabajar el edificio en un modelo digital único que comparten arquitectos, ingenieros y obra. El 71.3% de las organizaciones encuestadas dice usarlo. Lo emplean sobre todo en planificación y diseño (84.7%) y mucho menos en operación y mantenimiento (36.1%). (Gestión, miércoles 16; nota para suscriptores, vale leerla completa ahí.)",
+      "por_que_importa": "El valor se pierde a mitad de camino: el modelo sirve para diseñar, pero pocos lo usan para administrar el edificio ya construido. Además es reciente: 43.5% empezó hace dos años o menos. Cuidado con generalizar: son 103 organizaciones y ellas mismas reportan sus datos.",
+      "para_conversar": "La razón más citada para adoptarlo es ganar más (63.9%), no que lo exija el Estado (36.1%). ¿Cómo le probarías con números a un desarrollador chico que BIM se paga solo?",
+      "fuente": "https://gestion.pe/economia/bim-tecnologia-clave-en-peru-conquista-a-7-de-cada-10-empresas-de-la-construccion-pero-su-uso-aun-tiene-4-desafios-noticia/"
+    },
+    {
+      "tema": "inmo",
+      "visual": "dots",
+      "titulo": "ya salió la plata para el bono de alquiler: alcanza para 1,666 familias",
+      "bajada": "Seguimos la historia del domingo: ahora hay monto y norma.",
+      "que_paso": "El Ministerio de Vivienda transfirió S/20 millones al Fondo Mivivienda para el bono de arrendamiento de emergencia. Son S/500 al mes, hasta por dos años, para familias que perdieron su casa por desastres, incluido El Niño. (Andina, martes 15.)",
+      "por_que_importa": "Haz la cuenta: 1,666 bonos x S/500 x 24 meses da casi justo los S/20 millones (cálculo mío). O sea, esta partida tiene tope. Si los damnificados son más, hará falta otra fuente de plata.",
+      "para_conversar": "S/500 al mes durante 24 meses son S/12,000 por familia. ¿Conviene más pagar alquiler o usar esa misma plata para un módulo temporal en su terreno?",
+      "fuente": "https://andina.pe/agencia/noticia-ministerio-vivienda-destina-s-20-millones-para-bono-arrendamiento-emergencia-1103946.aspx"
+    },
+    {
+      "tema": "ia",
+      "visual": "nodes",
+      "titulo": "cushman & wakefield mete ia en su asesoría inmobiliaria",
+      "bajada": "La usará para revisar edificios antes de que el cliente compre.",
+      "que_paso": "La consultora eligió Optiml, una plataforma que junta los datos del edificio, las metas financieras y las restricciones reales para comparar decisiones. La aplicará en asesoría ambiental y en due diligence técnica (la revisión a fondo antes de comprar). (PropTech Connect, lunes 14.)",
+      "por_que_importa": "Es un trabajo muy parecido al tuyo. La idea es estimar qué reformas necesita un inmueble y cuánto capital piden, y usar eso para negociar el precio. Ojo: la nota sale de un comunicado y no trae cifras de resultados.",
+      "para_conversar": "Si la herramienta arma los escenarios, el consultor vale por las preguntas y los supuestos. ¿Qué dato de un edificio en Lima sería el más difícil de conseguir para alimentarla?",
+      "fuente": "https://proptechconnect.com/cushman-wakefield-selects-optiml-to-support-real-estate-advisory/"
+    },
+    {
+      "tema": "fin",
+      "visual": "curve",
+      "titulo": "chile sube su tasa a 4.75% y toma por sorpresa al mercado",
+      "bajada": "Es su primera alza desde 2022. Perú sigue en 4.50%.",
+      "que_paso": "El Banco Central de Chile subió su tasa un cuarto de punto. De 22 economistas encuestados por Bloomberg, 18 esperaban que no la moviera. La inflación chilena llegó a 4.8% en noviembre, lejos de su meta de 3%. (Bloomberg Línea, martes 15.)",
+      "por_que_importa": "Pesaron un peso débil, combustibles más caros y el alza de la Fed. Chile subió aunque su economía está floja. El BCRP hizo lo contrario la semana pasada: se quedó quieto en 4.50%, con una inflación de 6.3% (La República).",
+      "para_conversar": "Perú tiene más inflación que Chile y una tasa más baja. ¿Paciencia bien calculada, porque el golpe viene de El Niño, o el BCRP se está quedando atrás?",
+      "fuente": "https://www.bloomberglinea.com/latinoamerica/chile/chile-sube-su-tasa-de-interes-al-475-por-primera-vez-desde-2022-ante-riesgos-inflacionarios/"
+    },
+    {
+      "tema": "peru",
+      "visual": "steps",
+      "titulo": "el gobierno quiere mover feriados para armar fines de semana largos",
+      "bajada": "Aún es proyecto: le toca al Congreso.",
+      "que_paso": "El Consejo de Ministros aprobó un proyecto de ley para correr algunos feriados, sin quitar ni agregar ninguno. No se tocarían Semana Santa, Fiestas Patrias, Navidad ni Año Nuevo. En una lista preliminar para 2027, el 8 de diciembre pasaría al viernes 10. (Infobae, martes 15.)",
+      "por_que_importa": "El ministro de Trabajo, Juan Sheput, dice que los 16 feriados al año dañan la actividad (La República). Juntarlos evita cortar la semana en dos, algo que se siente en obras y oficinas. Mientras el Congreso no vote, todo sigue igual.",
+      "para_conversar": "Un feriado pegado al fin de semana ayuda al turismo, pero quizá vacía los negocios de la ciudad. ¿Quién gana más: un hotel en Paracas o un restaurante en San Isidro?",
+      "fuente": "https://www.infobae.com/peru/2026/12/15/traslado-de-feriados-en-camino-al-congreso-pcm-aprobo-proyecto-de-ley-para-optimizar-jornadas-laborales/"
+    },
+    {
+      "tema": "mundo",
+      "visual": "grid",
+      "titulo": "trump y xi cenaron dos horas y media, y la tregua sigue sin firma",
+      "bajada": "Buen tono, pero el reloj corre hasta el 10 de enero.",
+      "que_paso": "Hablaron de chips, tierras raras y compras agrícolas al cierre del G20 en Florida. Según la agencia china Xinhua, acordaron cooperar en semiconductores. Fuentes citadas por Bloomberg describen como positivas las conversaciones para alargar la tregua. (Demócrata, miércoles 16.)",
+      "por_que_importa": "Lo del acuerdo en chips viene del lado chino, y de la extensión todavía no hay anuncio formal. Si la tregua se cae, podrían volver los aranceles altos entre los dos gigantes, y China es el gran comprador del cobre peruano.",
+      "para_conversar": "Cuando cada país cuenta la reunión a su manera, ¿en qué te fijarías para saber si hubo acuerdo de verdad: los comunicados, los mercados o los barcos?",
+      "fuente": "https://www.democrata.es/en/international/expansion-trump-and-xi-agree-to-cooperate-on-semiconductors-and-study-expanding-the-commercial-truce/"
+    }
+  ],
+  "flashcards": [
+    { "q": "¿Cuánto crecieron el PBI y la construcción en octubre?", "a": "PBI 1.58% y construcción 8.99%, frente a octubre de 2025 (INEI)." },
+    { "q": "¿Qué dos indicadores explican el avance de la construcción?", "a": "Consumo interno de cemento (+7.86%) y avance físico de obras públicas (+11.89%)." },
+    { "q": "¿Qué es BIM?", "a": "Trabajar un edificio en un modelo digital único que comparten todos los que lo diseñan y construyen." },
+    { "q": "¿En qué etapa se usa más BIM en el Perú y en cuál menos?", "a": "Más en planificación y diseño (84.7%); menos en operación y mantenimiento (36.1%)." },
+    { "q": "¿Qué es un due diligence técnico?", "a": "La revisión a fondo del estado de un inmueble antes de comprarlo. Sirve para negociar el precio." },
+    { "q": "¿En cuánto quedaron las tasas de Chile y Perú?", "a": "Chile en 4.75%, tras subir por sorpresa; Perú en 4.50%." },
+    { "q": "¿Cuándo vence la tregua comercial entre EEUU y China?", "a": "El 10 de enero. Todavía no hay extensión firmada." }
+  ],
+  "respuestas": [],
+  "curiosidades": []
+}

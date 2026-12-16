@@ -1,6 +1,13 @@
 {
   "ediciones": [
     {
+      "numero": "028",
+      "fecha_corta": "16 dic",
+      "dia": "mié",
+      "titular": "La construcción crece 9% mientras la economía se enfría a 1.58%",
+      "archivo": "ediciones/028.json"
+    },
+    {
       "numero": "027",
       "fecha_corta": "15 dic",
       "dia": "mar",
