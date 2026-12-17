@@ -1,6 +1,13 @@
 {
   "ediciones": [
     {
+      "numero": "029",
+      "fecha_corta": "17 dic",
+      "dia": "jue",
+      "titular": "La construcción caería a inicios de 2027 y la venta de viviendas ya crece más lento",
+      "archivo": "ediciones/029.json"
+    },
+    {
       "numero": "028",
       "fecha_corta": "16 dic",
       "dia": "mié",

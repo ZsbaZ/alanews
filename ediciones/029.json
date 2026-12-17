@@ -1,0 +1,90 @@
+{
+  "numero": "029",
+  "fecha": "2026-12-17",
+  "fecha_texto": "jueves 17 dic 2026",
+  "fecha_corta": "17 dic",
+  "nota_edicion": "Sin newsletters de Gestión ni El Comercio en el correo. Todo sale de notas publicadas en la web entre el 15 y el 17 de diciembre.",
+  "portada": {
+    "tema": "inmo",
+    "minutos": 4,
+    "titular": "La construcción caería a inicios de 2027 y la venta de viviendas ya crece más lento",
+    "que_paso": "Capeco ve bastante probable que la construcción se contraiga entre enero y marzo por las lluvias de El Niño costero, sobre todo en la costa norte. Codip, el gremio de las inmobiliarias, espera una desaceleración moderada y temporal de las ventas en el primer semestre. (El Comercio, miércoles 16.)",
+    "por_que_importa": "Ayer vimos que el sector jalaba fuerte; hoy toca mirar la curva que viene. Entre enero y octubre se vendieron 25,987 viviendas nuevas en Lima y Callao, 25% más que en 2025. Pero solo en octubre fueron 2,321, apenas 7.4% más que un año antes. Un mes no hace tendencia, pero es una señal para seguir.",
+    "zoom": "Hay antecedentes: la construcción cayó 5.3% en el primer trimestre de 2017 (El Niño costero) y 11.5% en el de 2023 (ciclón Yaku). El golpe a las ventas vendría por la demanda: familias que postergan la firma y bancos más cautos con independientes expuestos a El Niño. Aun así, para todo 2027 Capeco considera razonable el 4.5% que proyecta el BCR.",
+    "para_conversar": "Si un cliente lanza preventa en febrero, ¿le dirías que espere, que baje su meta de ventas o que cambie la oferta? ¿Qué dato mirarías primero: visitas, separaciones o firmas?",
+    "fuente": "https://elcomercio.pe/economia/la-construccion-podria-caer-en-el-primer-trimestre-de-2027-por-el-nino-costero-noticia/"
+  },
+  "historias": [
+    {
+      "tema": "inmo",
+      "visual": "bars",
+      "titulo": "los edificios solo para alquilar crecerían 44% en 2027",
+      "bajada": "Pero llenarlos, y que la renta pague la deuda, toma tiempo.",
+      "que_paso": "Multifamily es un edificio entero con un solo dueño que alquila los depas. Binswanger estima que Lima pasaría de 741 a 1,064 unidades si abre MF Pardo, en Miraflores. Los cuatro edificios que ya operan están ocupados cerca del 70%. (El Comercio, miércoles 16; nota para suscriptores, vale leerla completa ahí.)",
+      "por_que_importa": "Casi todos son nuevos, así que ese 70% todavía está madurando. El riesgo está en la deuda: en dos edificios Nomad, los gastos financieros superaron al ingreso operativo neto (lo que deja el alquiler después de operar), según Moody's Local al cierre de setiembre.",
+      "para_conversar": "En Sky V (Lince), un loft de 36 m² se alquila en promedio a S/2,000 y uno de dos dormitorios y 53 m² a S/2,950. Por metro cuadrado es casi lo mismo, unos S/56 (cálculo mío). ¿Qué tamaño construirías tú?",
+      "fuente": "https://elcomercio.pe/economia/dia-1/de-miraflores-a-lima-norte-la-oferta-de-multifamily-los-edificios-construidos-para-alquilar-crece-en-la-capital-que-proyectos-vienen-noticia/"
+    },
+    {
+      "tema": "inmo",
+      "visual": "dots",
+      "titulo": "después de 20 años de espera, santa rosa tendrá agua y desagüe",
+      "bajada": "S/370 millones para más de 23,000 vecinos del norte de Lima.",
+      "que_paso": "El Ministerio de Vivienda puso la primera piedra del proyecto en la asociación Profam: 5,922 conexiones nuevas de agua y alcantarillado, más una planta de tratamiento. Solo la primera sección cuesta S/222 millones y tiene un plazo de 600 días. (Andina, miércoles 16.)",
+      "por_que_importa": "El agua cambia lo que vale y lo que se puede hacer con un terreno. Además, Cofopri entregaría títulos a 1,800 familias de la zona. Ojo: una primera piedra no es una obra terminada, y la nota no da fecha final para todo el proyecto.",
+      "para_conversar": "Sale a unos S/62,000 por conexión, contando la planta (cálculo mío). ¿Es más barato llevar servicios a donde la gente ya vive o construir vivienda donde los servicios ya existen?",
+      "fuente": "https://andina.pe/agencia/noticia-ministerio-vivienda-inicia-obra-agua-y-alcantarillado-para-mas-23000-personas-1104047.aspx"
+    },
+    {
+      "tema": "ia",
+      "visual": "nodes",
+      "titulo": "nueva york quiere que avises si la foto del depa la retocó una ia",
+      "bajada": "Multas desde US$525 por maquillar el anuncio.",
+      "que_paso": "La ciudad propuso que todo anuncio con fotos o videos alterados con IA o software incluya un enlace o QR a las imágenes originales. Cuenta cambiar la luz, la pintura, los muebles o los electrodomésticos. La tercera falta costaría US$3,500. (Inman, jueves 17.)",
+      "por_que_importa": "No es un caso raro: la BBC analizó 5,000 anuncios de StreetEasy y al menos 29% tenía fotos con marcas de agua invisibles de IA. Todavía es una propuesta, del 9 de diciembre, con audiencia el 8 de enero. Si usas IA para amoblar un depa vacío, guardar la foto original ya es buena práctica.",
+      "para_conversar": "Un render de preventa también muestra algo que no existe. ¿Dónde pondrías la línea entre ayudar a imaginar y engañar?",
+      "fuente": "https://www.inman.com/2026/12/17/nyc-wants-agents-to-flag-ai-listing-photos-rewire/"
+    },
+    {
+      "tema": "fin",
+      "visual": "curve",
+      "titulo": "hoy europa e inglaterra deciden tasas, y mañana japón",
+      "bajada": "El mercado espera que los tres suban un cuarto de punto.",
+      "que_paso": "El Banco Central Europeo pasaría de 2.50% a 2.75%, el de Inglaterra de 4.00% a 4.25% y el de Japón de 1.25% a 1.50%. Inglaterra es el más dudoso: su inflación de noviembre salió en 3.6%, menor a la esperada. (XTB, miércoles 16.)",
+      "por_que_importa": "Son expectativas: al cierre de esta edición aún no había decisión. El motivo de fondo es la energía cara. Si el mundo paga más, el dinero barato se aleja también para los países emergentes. La Fed ya está en 4.00%-4.25% y el BCRP sigue en 4.50%.",
+      "para_conversar": "Subir la tasa no abarata el petróleo. Entonces, ¿para qué la suben los bancos centrales cuando la inflación viene de la energía?",
+      "fuente": "https://www.xtb.com/lat/analisis-y-noticias/analisis-de-mercado/bce-banco-de-inglaterra-y-banco-de-japon-se-preparan-para-subir-sus-tasas-al-cierre-de-2026"
+    },
+    {
+      "tema": "peru",
+      "visual": "bars",
+      "titulo": "el desempleo en lima baja a 3.9%, pero el sueldo no le gana a los precios",
+      "bajada": "Hay 388,100 personas más trabajando que hace un año.",
+      "que_paso": "Es el dato del INEI para setiembre-noviembre; hace un año era 5.9%. Construcción sumó 25,200 ocupados (+5.7%). El ingreso promedio subió 3.8%, a S/2,328.4 al mes. (El Comercio, martes 15.)",
+      "por_que_importa": "Más gente con trabajo ayuda a vender viviendas, pero la capacidad de pago manda: la inflación anual llegó a 6.3% en noviembre (BBVA Research), por encima de esa subida del ingreso. Y la mayor parte del empleo nuevo, 325,300 puestos, está en negocios de 1 a 10 trabajadores.",
+      "para_conversar": "Si el empleo crece sobre todo en negocios chicos, ¿cuántas de esas personas podrían sustentar ingresos ante un banco para un hipotecario?",
+      "fuente": "https://elcomercio.pe/economia/peru/poblacion-ocupada-aumento-67-en-lima-metropolitana-entre-los-meses-de-septiembre-a-noviembre-de-2026-l-ultimas-noticia/"
+    },
+    {
+      "tema": "mundo",
+      "visual": "grid",
+      "titulo": "nueve barcos atacados en cuatro días y el petróleo salta 3.6%",
+      "bajada": "Vuelve la tensión en el estrecho de Ormuz.",
+      "que_paso": "Entre el 13 y el 16 de diciembre atacaron al menos nueve barcos en Ormuz y alrededores, según el Financial Times. Se apunta a Irán. El Brent, el precio de referencia del petróleo, cerró el miércoles en US$86.18. (Seoul Economic Daily, jueves 17.)",
+      "por_que_importa": "Por Ormuz sale buena parte del crudo del Golfo. Si la energía se queda cara, sube el transporte y se complica bajar la inflación, también en Perú. Es la misma historia que mueve las tasas de hoy.",
+      "para_conversar": "¿Qué costo de una obra en Lima sentiría primero un petróleo más caro: el flete, el acero o los acabados importados?",
+      "fuente": "https://en.sedaily.com/world/2026/12/17/iran-steps-up-hormuz-attacks-hitting-at-least-9-ships-in"
+    }
+  ],
+  "flashcards": [
+    { "q": "¿Cuánto cayó la construcción en los primeros trimestres de 2017 y 2023?", "a": "5.3% en 2017 (El Niño costero) y 11.5% en 2023 (ciclón Yaku)." },
+    { "q": "¿Qué señal de enfriamiento dio la venta de viviendas en octubre?", "a": "Creció 7.4% anual, contra 25% en el acumulado de enero a octubre (Codip)." },
+    { "q": "¿Qué es multifamily?", "a": "Un edificio entero con un solo dueño, hecho para alquilar los depas y no para venderlos." },
+    { "q": "¿Qué es el ingreso operativo neto?", "a": "Lo que deja el alquiler después de los gastos de operar el edificio, antes de pagar la deuda." },
+    { "q": "¿Qué propone Nueva York para fotos retocadas con IA?", "a": "Que el anuncio enlace a las originales. Multas de US$525 hasta US$3,500 por la tercera falta." },
+    { "q": "¿Cuánto es el desempleo en Lima y cuánto subió el ingreso?", "a": "3.9% en setiembre-noviembre; el ingreso promedio subió 3.8%, menos que la inflación de 6.3%." },
+    { "q": "¿En cuánto cerró el Brent el 16 de diciembre y por qué subió?", "a": "US$86.18, 3.6% más, por los ataques a barcos en torno al estrecho de Ormuz." }
+  ],
+  "respuestas": [],
+  "curiosidades": []
+}
