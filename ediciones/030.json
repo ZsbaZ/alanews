@@ -1,0 +1,89 @@
+{
+  "numero": "030",
+  "fecha": "2026-12-18",
+  "fecha_texto": "viernes 18 dic 2026",
+  "fecha_corta": "18 dic",
+  "nota_edicion": "Sin newsletters de Gestión ni El Comercio en el correo. Todo sale de notas web del 16 y 17 de diciembre; varias de Gestión son para suscriptores y vale leerlas completas allí.",
+  "portada": {
+    "tema": "inmo",
+    "minutos": 4,
+    "titular": "Construir un multifamiliar en Lima cuesta 6.5% más cada año, y no solo por los materiales",
+    "que_paso": "Cosapi Inmobiliaria calcula que el costo por m² de un edificio de vivienda en Lima subió a un ritmo de 6.5% anual en los últimos cinco años. Los materiales están entre 20% y 22% más caros que antes de la pandemia, y el ladrillo subió 24% solo entre enero y septiembre de 2026. (Gestión, jueves 17; nota para suscriptores.)",
+    "por_que_importa": "Es la base de cualquier estudio de factibilidad. 6.5% anual durante cinco años es como 37% acumulado (cálculo mío). Y el golpe no empieza en la obra: Colliers dice que falta suelo con servicios y condiciones urbanas para vivienda formal, y Ciudaris cuenta que la etapa antes de construir (preparación y preventa) toma entre 12 y 16 meses.",
+    "zoom": "El tiempo también cuesta: cada mes de retraso suma entre 0.5% y 1.2% del presupuesto en costos variables. La construcción pesa alrededor de 50% del precio de venta en Lima Moderna, cerca de 45% en Lima Top y aproximadamente 60% en vivienda económica. El terreno, entre 15% y 24% según la zona. Por eso los depas se achican: es la forma de que el precio final siga entrando en el bolsillo del comprador.",
+    "para_conversar": "Si la construcción es 60% del precio en vivienda económica y sube 6.5% al año, ¿quién absorbe el alza: el comprador, el margen del promotor o el metraje? ¿Qué le recomendarías a un cliente que recién compra terreno?",
+    "fuente": "https://gestion.pe/tu-dinero/inmobiliarias/construir-un-multifamiliar-en-lima-se-encarece-65-al-ano-que-lo-explica-noticia/"
+  },
+  "historias": [
+    {
+      "tema": "inmo",
+      "visual": "dots",
+      "titulo": "megaplaza tendrá departamentos en alquiler encima del mall",
+      "bajada": "Parque Arauco prueba el primer multifamily pegado a un centro comercial en Perú.",
+      "que_paso": "Parque Arauco, dueña de MegaPlaza, alista su segundo multifamily en el país: 504 departamentos y 29,000 m² arrendables en MegaPlaza Independencia, con apertura prevista para 2029. Hoy en Perú solo opera LiveSpace La Mar, en Miraflores, con 141 depas. (Gestión, jueves 17.)",
+      "por_que_importa": "Es la idea de usar suelo que el mall ya tiene para meter vivienda, con tiendas y transporte a la mano. Ayer vimos que el multifamily en Lima todavía está madurando; esto lo lleva a Lima Norte, fuera del eje Miraflores-San Isidro. La empresa espera que LiveSpace La Mar cierre 2026 con ocupación por encima de 90%.",
+      "para_conversar": "Con estos proyectos, Perú y Colombia pasarían de 61% a 52% de su oferta residencial y Chile de 39% a 48%. ¿Qué tiene que ofrecer un depa en alquiler en Independencia para competir con comprar uno con Mivivienda?",
+      "fuente": "https://gestion.pe/economia/empresas/duena-de-megaplaza-llevara-departamentos-en-alquiler-a-un-mall-el-plan-para-lima-norte-noticia/"
+    },
+    {
+      "tema": "inmo",
+      "visual": "bars",
+      "titulo": "grupo santa maría vende 62% más y ahora mira las oficinas",
+      "bajada": "Comprará tres terrenos en 2027 y no quiere dos proyectos en el mismo distrito.",
+      "que_paso": "La inmobiliaria (antes Grupo Octagon) vendió 159 unidades en seis proyectos en 2026, por unos US$26.7 millones: 62% más que en 2025. Para 2027 busca al menos tres terrenos, unos US$10 millones solo en suelo, en Lince, Jesús María y San Isidro. (Gestión, miércoles 16; nota para suscriptores.)",
+      "por_que_importa": "Dos señales para el sector. Evalúa volver a oficinas porque su ocupación regresó a 80%-90%, y descarta el multifamily. Además, apunta a 240 unidades en 2027 por US$34.2 millones: el ticket promedio bajaría de unos US$168,000 a unos US$142,500 (cálculo mío), en línea con su primer proyecto de vivienda social en Chorrillos.",
+      "para_conversar": "Su regla es no tener más de un proyecto por distrito. ¿Es buena gestión de riesgo o deja plata sobre la mesa en zonas que venden bien?",
+      "fuente": "https://gestion.pe/economia/empresas/grupo-santa-maria-busca-suelo-en-lima-moderna-con-un-pie-en-oficinas-en-que-distritos-noticia/"
+    },
+    {
+      "tema": "ia",
+      "visual": "nodes",
+      "titulo": "jpmorgan le da 25 agentes de ia a cada uno de sus asesores",
+      "bajada": "Uno revisa portafolios, otro arma créditos, otro ve impuestos. Y un jefe los reparte.",
+      "que_paso": "JPMorgan desplegó para sus 10,893 asesores de gestión patrimonial una plataforma con más de 25 agentes especializados: suscripción de préstamos, revisión de portafolios, fideicomisos y planificación fiscal. Un agente es una IA que ejecuta tareas, no solo responde preguntas. (Briefs, jueves 17.)",
+      "por_que_importa": "El truco está en el coordinador: decide qué agente usar y manda lo difícil a modelos potentes y lo simple a modelos ligeros, que son más baratos. Ese esquema sirve igual en consultoría inmobiliaria: un agente para comparables, otro para flujo de caja, otro para normativa. El banco dice que busca amplificar a los asesores, no reemplazarlos.",
+      "para_conversar": "Si armaras tu propio equipo de agentes para un estudio de mercado, ¿cuáles serían los tres primeros y qué revisarías tú siempre a mano?",
+      "fuente": "https://www.briefs.co/news/jpmorgan-rolls-out-ai-platform-with-25-agents-for-nearly-11/"
+    },
+    {
+      "tema": "fin",
+      "visual": "curve",
+      "titulo": "la fed ya subió dos veces y el mercado apuesta por dos más",
+      "bajada": "El bono a 10 años de EE.UU. ronda 4.94%. Eso llega a tu crédito.",
+      "que_paso": "La Reserva Federal aprobó por unanimidad su segunda alza de tasas del año, y el mercado descuenta al menos dos subidas más de 25 puntos básicos (0.25 puntos porcentuales) hacia junio. Aun así, el jueves el S&P 500 ganó 1.37% y el Nasdaq 1.92%, empujados por Nvidia. (Bloomberg Línea, jueves 17.)",
+      "por_que_importa": "Cuando EE.UU. paga más por su deuda, el dinero sale de mercados emergentes y el financiamiento en dólares se encarece. El bono a 10 años en 4.94% es una referencia para muchos créditos. Pese al rebote, el S&P 500 va camino a su cuarto mes seguido de pérdidas por las dudas sobre tasas y sobre la rentabilidad de la IA.",
+      "para_conversar": "El BCRP dejó su tasa en 4.50% la semana pasada mientras la Fed sube. ¿Cuánto aguanta esa distancia antes de presionar al sol?",
+      "fuente": "https://www.bloomberglinea.com/mercados/sp-500-extiende-su-recuperacion-de-la-mano-de-nvidia-y-a-la-espera-de-los-resultados-de-micron/"
+    },
+    {
+      "tema": "peru",
+      "visual": "steps",
+      "titulo": "las mypes golpeadas por el niño podrán reprogramar sus créditos hasta abril",
+      "bajada": "Hasta 9 meses más de plazo, o 12 en el agro y la pesca.",
+      "que_paso": "El MEF publicó la RM 560-2026-EF/52, que abre una nueva reprogramación de los créditos de Impulso MYPErú (préstamos con garantía del Estado) para mypes en zonas en emergencia por El Niño. El plazo se puede alargar hasta nueve meses, o 12 en agro, pesca y acuicultura. Hay hasta tres meses de gracia parcial, pero se pagan intereses. (Infobae, jueves 17.)",
+      "por_que_importa": "El programa es grande: hasta noviembre de 2024 se habían asignado S/13,200 millones en garantías a más de 231,000 empresarios. Reprogramar evita moras hoy, pero alarga la deuda. La nota advierte que no hay datos públicos consolidados de mora del programa. La empresa lo pide a su banco, caja o cooperativa, y el cronograma nuevo vence el 30 de abril de 2027.",
+      "para_conversar": "Si eres caja municipal en Piura, ¿esto te alivia o solo pateas el problema? ¿Qué dato pedirías para saberlo?",
+      "fuente": "https://www.infobae.com/peru/2026/12/17/impulso-myperu-empresas-con-creditos-garantizados-podran-reprogramar-pagos-hasta-abril-de-2027/"
+    },
+    {
+      "tema": "mundo",
+      "visual": "grid",
+      "titulo": "moody's le pone perspectiva negativa a colombia",
+      "bajada": "Sigue en grado de inversión, pero al borde.",
+      "que_paso": "Moody's mantuvo a Colombia en Baa3, el último escalón del grado de inversión, pero cambió la perspectiva de estable a negativa. Cree que el ajuste fiscal no alcanza: el déficit bajaría de 7.1% del PIB en 2026 a 4.2% en 2030, pero la deuda subiría de cerca de 63% a 68% del PIB. (Bloomberg Línea, jueves 17.)",
+      "por_que_importa": "Perspectiva negativa es un aviso: la próxima movida podría ser una rebaja. Lo que más pesa es el costo de la deuda: los intereses se comerían 14% de los ingresos del Estado en 2026 y 16.5% en 2027, frente a 11% en 2025. Perder el grado de inversión encarece todo el crédito del país, desde bonos hasta hipotecas.",
+      "para_conversar": "Cerca de 85% del gasto colombiano es obligatorio o casi obligatorio. ¿Qué tan parecido está Perú, con un Congreso que también aprueba gasto?",
+      "fuente": "https://www.bloomberglinea.com/latinoamerica/colombia/moodys-rebaja-perspectiva-de-colombia-a-negativa-y-advierte-que-ajuste-fiscal-seria-insuficiente/"
+    }
+  ],
+  "flashcards": [
+    { "q": "¿A qué ritmo anual subió el costo por m² de un multifamiliar en Lima en los últimos cinco años?", "a": "6.5% al año, según Cosapi Inmobiliaria." },
+    { "q": "¿Cuánto pesa la construcción en el precio de venta de un depa en Lima Moderna?", "a": "Alrededor de 50%. En vivienda económica, cerca de 60%." },
+    { "q": "¿Cuántos depas tendrá el multifamily de Parque Arauco en MegaPlaza Independencia y cuándo abre?", "a": "504 departamentos, con apertura prevista para 2029." },
+    { "q": "¿Qué hace el 'coordinador' en la plataforma de agentes de JPMorgan?", "a": "Elige qué agente usar y manda lo difícil a modelos potentes y lo simple a modelos ligeros." },
+    { "q": "¿Qué significa que Moody's ponga perspectiva negativa a un país?", "a": "Que mantiene la nota pero avisa que la próxima movida podría ser una rebaja." },
+    { "q": "¿Hasta cuándo pueden las mypes formalizar la reprogramación de Impulso MYPErú?", "a": "Hasta el 30 de abril de 2027." }
+  ],
+  "respuestas": [],
+  "curiosidades": []
+}

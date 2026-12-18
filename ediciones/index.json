@@ -1,6 +1,13 @@
 {
   "ediciones": [
     {
+      "numero": "030",
+      "fecha_corta": "18 dic",
+      "dia": "vie",
+      "titular": "Construir un multifamiliar en Lima cuesta 6.5% más cada año, y no solo por los materiales",
+      "archivo": "ediciones/030.json"
+    },
+    {
       "numero": "029",
       "fecha_corta": "17 dic",
       "dia": "jue",
