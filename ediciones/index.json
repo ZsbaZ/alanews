@@ -1,6 +1,13 @@
 {
   "ediciones": [
     {
+      "numero": "031",
+      "fecha_corta": "19 dic",
+      "dia": "sáb",
+      "titular": "El BCRP baja su apuesta de crecimiento a 3% y ve la inflación de 2026 en 6.8%",
+      "archivo": "ediciones/031.json"
+    },
+    {
       "numero": "030",
       "fecha_corta": "18 dic",
       "dia": "vie",

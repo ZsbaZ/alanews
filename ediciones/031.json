@@ -1,0 +1,111 @@
+{
+  "numero": "031",
+  "fecha": "2026-12-19",
+  "fecha_texto": "sábado 19 dic 2026",
+  "fecha_corta": "19 dic",
+  "nota_edicion": "Sin newsletters de Gestión ni El Comercio en el correo. La portada sale del Reporte de Inflación que el BCRP presentó el viernes 18; casi no hubo noticias inmobiliarias peruanas nuevas, así que una de las dos de inmo es de EE.UU.",
+  "portada": {
+    "tema": "fin",
+    "minutos": 4,
+    "titular": "El BCRP baja su apuesta de crecimiento a 3% y ve la inflación de 2026 en 6.8%",
+    "que_paso": "En su Reporte de Inflación de diciembre, el BCRP recortó el crecimiento esperado del PBI para 2026 de 3.2% a 3.0% y dejó 2027 en 3.0%. Ve la inflación cerrando 2026 en 6.8%, lejos de su meta de 1% a 3%, y volviendo a 2% en 2027. La tasa de referencia sigue en 4.50%, tras la subida de noviembre. (Forbes Perú e Infobae, viernes 18.)",
+    "por_que_importa": "La tasa de referencia es el precio al que el BCRP presta a los bancos, y de ahí cuelgan las tasas de los hipotecarios. Con inflación de 6.8%, no hay espacio para bajarla pronto. Forbes cuenta que el BCRP espera que la inflación empiece a ceder en marzo de 2027 y vuelva al rango meta hacia junio o julio. Hasta entonces, el crédito para comprar depa no se abarata.",
+    "zoom": "La culpa principal es El Niño Costero: según Infobae, le resta 1.1 puntos al PBI de 2026. Los sectores primarios caerían 3.1% (pesca, -35.7%), mientras los no primarios, donde está la construcción, crecerían 4.6%. La inversión privada se mantiene en 14% para 2026 y 8.5% para 2027. Velarde le dijo a La República que subir tasas no arregla precios de alimentos golpeados por la oferta.",
+    "para_conversar": "Si la inversión privada crece 14% pero el crédito hipotecario no baja hasta mediados de 2027, ¿conviene a un promotor lanzar preventa en el verano o esperar a marzo?",
+    "fuente": "https://forbes.pe/economia-y-finanzas/2026-12-18/el-bcrp-reduce-a-3-su-proyeccion-de-crecimiento-de-la-economia-peruana-para-2026-que-espera-para-2027"
+  },
+  "historias": [
+    {
+      "tema": "inmo",
+      "visual": "bars",
+      "titulo": "los malls cierran 2026 vendiendo más de s/ 40 mil millones",
+      "bajada": "La Navidad empuja al retail físico, pese al calor y las lluvias.",
+      "que_paso": "La Asociación de Centros Comerciales (ACCEP) proyecta que los malls venderán más de S/ 8,000 millones entre noviembre y diciembre, y más de S/ 40,000 millones en todo 2026, cerca de 8% más que en 2025. En el año abrieron Jockey Premium Outlet en Lima y Cenco El Golf en Trujillo. (Infobae, viernes 18.)",
+      "por_que_importa": "Ventas que crecen sostienen los alquileres de los locales, que es lo que mira cualquier inversionista en retail. El riesgo es El Niño: calor que afecta inventarios y promociones, y lluvias en el norte que traban la cadena de suministro.",
+      "para_conversar": "En la encuesta Perú Top Brands, Jockey Plaza sigue primero como mall preferido pero cae de 46.9% a 34.9%, y Real Plaza sube de 10.3% a 13.9%. ¿Le está ganando la cercanía a la marca?",
+      "fuente": "https://www.infobae.com/peru/2026/12/19/navidad-impulsaria-las-ventas-de-centros-comerciales-y-superarian-los-s-8000-millones/"
+    },
+    {
+      "tema": "inmo",
+      "visual": "nodes",
+      "titulo": "los avisos de inmuebles ya tienen licencia para la ia",
+      "bajada": "Zillow firma un permiso explícito para usar datos de listados en sus herramientas de IA.",
+      "que_paso": "NTREIS, un MLS de Texas y Luisiana con más de 53,000 suscriptores, firmó con Zillow una licencia que define qué usos de IA se permiten con sus datos. Zillow no puede sublicenciarlos a terceros de IA ni usarlos para entrenar herramientas externas sin permiso. No se revelaron montos. (Inman, viernes 18.) Un MLS es la base de datos compartida donde los corredores publican sus inmuebles.",
+      "por_que_importa": "El dato de oferta (precios, metrajes, fotos) es la materia prima de cualquier valuación o estudio de mercado hecho con IA. Ahora tiene dueño y condiciones. Lo que NTREIS cobre va a los corredores mediante su programa NTREIS Rewards.",
+      "para_conversar": "Un analista citado por Inman dice que sin un acuerdo específico de IA, Zillow incumple sus licencias de datos. Si en Perú alguien entrena un modelo de precios con avisos de portales, ¿de quién son esos datos?",
+      "fuente": "https://www.inman.com/2026/12/18/zillow-ntreis-ai-listing-data/"
+    },
+    {
+      "tema": "ia",
+      "visual": "nodes",
+      "titulo": "casi todos usan ia, pero desde su cuenta personal",
+      "bajada": "El problema no es adoptarla, es que la empresa no captura el valor.",
+      "que_paso": "Un extracto del Swanepoel Trends Report 2027 cuenta que casi 4 de cada 5 agentes inmobiliarios en EE.UU. ya usan IA, sobre todo chatbots generales. Pero la mayoría lo hace desde cuentas personales que la empresa no controla. (Real Estate News, viernes 18.)",
+      "por_que_importa": "Pasa igual en consultoría: cada uno arma sus prompts y el aprendizaje se queda en su laptop. En dos despliegues con herramientas de la empresa, una firma llegó a 53% de sus agentes en ocho meses y otra a 63% de 4,500 agentes en 15 meses. El informe advierte que el tiempo ahorrado no se vuelve ingreso por sí solo.",
+      "para_conversar": "Según NAR, 55% de los agentes que usan IA dicen que les mejoró el negocio. ¿Qué tarea repetida de tu área (fichas de proyectos, comparables, resúmenes de mercado) valdría la pena convertir en una herramienta compartida?",
+      "fuente": "https://www.realestatenews.com/2026/12/18/trends-2027-agents-are-racing-to-adopt-ai-but-theres-a-catch"
+    },
+    {
+      "tema": "fin",
+      "visual": "curve",
+      "titulo": "colombia sube su tasa a 12.50%",
+      "bajada": "El vecino también pelea con una inflación que no cede.",
+      "que_paso": "El Banco de la República subió su tasa 25 puntos básicos, a 12.50%, en una decisión dividida. La inflación anual de noviembre fue 6.6% (6.3% en octubre) y la de alimentos pasó de 7.3% a 8.3%. El PBI del tercer trimestre creció solo 0.5%. (Bloomberg Línea, viernes 18.) 25 puntos básicos = 0.25 puntos porcentuales.",
+      "por_que_importa": "Es el mismo cuadro que en Perú: inflación por alimentos y clima, y bancos centrales que suben tasas aunque la economía se enfríe. Una región con tasas altas encarece el financiamiento de proyectos y hace más atractivos los depósitos frente a los inmuebles.",
+      "para_conversar": "Colombia tiene 12.50% y Perú 4.50% con inflaciones parecidas (6.6% y 6.8% esperado). ¿Qué dice eso de la credibilidad de cada banco central?",
+      "fuente": "https://www.bloomberglinea.com/latinoamerica/colombia/banco-central-colombiano-subio-tasas-en-25-puntos-basicos-hasta-el-1250/"
+    },
+    {
+      "tema": "peru",
+      "visual": "steps",
+      "titulo": "el bono fen de s/ 200 se pagaría la última semana de diciembre",
+      "bajada": "El MEF ya movió S/ 538 millones para el apoyo por El Niño.",
+      "que_paso": "El MEF transfirió S/ 538,170,400 para pagar un bono extraordinario de S/ 200 a 2,690,852 personas en pobreza que viven en distritos en emergencia por El Niño, como zonas de Piura y Tumbes con inundaciones. Lo pagaría Pensión 65 a fines de diciembre. (Infobae, viernes 18.)",
+      "por_que_importa": "Es la otra cara del Reporte de Inflación: El Niño ya obliga a gasto público. El BCRP espera un déficit fiscal de 1% del PBI en 2026 y 2% en 2027, con más gasto público por las medidas contra El Niño.",
+      "para_conversar": "Quedan fuera quienes ya reciben Juntos, Pensión 65 o Contigo. ¿Es mejor un bono de una vez o invertir ese dinero en obras de prevención?",
+      "fuente": "https://www.infobae.com/peru/2026/12/18/bono-fen-de-s200-casi-listo-para-pagarse-mef-transfiere-mas-de-s538-millones-para-apoyo/"
+    },
+    {
+      "tema": "mundo",
+      "visual": "curve",
+      "titulo": "europa también sube tasas por la energía",
+      "bajada": "El BCE sube 25 puntos básicos y deja abierta la puerta a más.",
+      "que_paso": "El Banco Central Europeo subió sus tasas 25 puntos básicos: la de depósito queda en 2.75% desde el 23 de diciembre. La inflación de la eurozona fue 3.7% en noviembre y el BCE la ve en 3.1% en promedio en 2026 y 2027. (Bastille Post, con información del BCE.)",
+      "por_que_importa": "El motivo es el encarecimiento de la energía. Con el BCE y Colombia subiendo, el dinero en el mundo está más caro, y eso llega a Perú por el tipo de cambio y por el costo de financiarse en dólares.",
+      "para_conversar": "La eurozona creció 0.4% en el tercer trimestre y aun así su banco central sube tasas. ¿Cuándo pesa más la inflación que el crecimiento?",
+      "fuente": "https://www.bastillepost.com/global/article/6469083-ecb-hikes-interest-rates-by-25-basis-points-2"
+    }
+  ],
+  "flashcards": [
+    {
+      "q": "¿Cuánto proyecta el BCRP que crezca el PBI en 2026 y 2027?",
+      "a": "3.0% en ambos años. Antes esperaba 3.2% para 2026."
+    },
+    {
+      "q": "¿Dónde cerraría la inflación de 2026, según el BCRP?",
+      "a": "En 6.8%, lejos del rango meta de 1% a 3%. Volvería a 2% en 2027."
+    },
+    {
+      "q": "¿Qué es la tasa de referencia y en cuánto está?",
+      "a": "El precio al que el BCRP presta a los bancos; guía las demás tasas. Está en 4.50%."
+    },
+    {
+      "q": "¿Cuántos puntos del PBI de 2026 le quita El Niño, según el BCRP?",
+      "a": "1.1 puntos porcentuales."
+    },
+    {
+      "q": "¿Cuánto venderían los malls peruanos en 2026, según ACCEP?",
+      "a": "Más de S/ 40,000 millones, cerca de 8% más que en 2025."
+    },
+    {
+      "q": "¿Qué es un MLS?",
+      "a": "La base de datos compartida donde los corredores publican los inmuebles en venta, común en EE.UU."
+    },
+    {
+      "q": "¿A cuánto subió Colombia su tasa?",
+      "a": "A 12.50%, con inflación de 6.6% en noviembre."
+    }
+  ],
+  "respuestas": [],
+  "curiosidades": []
+}
