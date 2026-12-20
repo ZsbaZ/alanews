@@ -1,0 +1,111 @@
+{
+  "numero": "032",
+  "fecha": "2026-12-20",
+  "fecha_texto": "domingo 20 dic 2026",
+  "fecha_corta": "20 dic",
+  "nota_edicion": "Edición de domingo: no hubo newsletters de Gestión ni El Comercio y el fin de semana trajo poca noticia nueva. Dos historias (CODIP y obras por impuestos) son del miércoles 16, pero no las habíamos contado.",
+  "portada": {
+    "tema": "inmo",
+    "minutos": 4,
+    "titular": "Lima queda 7ma de 11 ciudades latinoamericanas en precio por m², con US$ 2,454",
+    "que_paso": "El Relevamiento Inmobiliario de América Latina (RIAL), de la Universidad Torcuato Di Tella y Zonaprop, comparó precios de departamentos en 11 ciudades de 6 países, de septiembre 2025 a septiembre 2026. Lima quedó séptima con US$ 2,454 por m², justo en el promedio de la muestra. Arriba está Monterrey (US$ 3,192) y al final Quito (US$ 1,220). (La República, sábado 19.)",
+    "por_que_importa": "Es un buen dato para poner a Lima en contexto frente a un inversionista extranjero: no es barata ni cara para la región. Ojo con la letra chica: son precios de oferta (lo que piden los avisos de depas de 1 o 2 dormitorios), no de cierre. Un depa de 60 m² en Lima rondaría los US$ 147,240, según el cálculo del artículo.",
+    "zoom": "En dólares, el m² en Lima subió 9.4% en un año, la cuarta alza más alta del ranking (la región subió 8.2%). Pero medido en soles y descontando la inflación, el alza fue de solo 1.4%. Las tres primeras son mexicanas: Monterrey, Ciudad de México y Guadalajara.",
+    "para_conversar": "Si en dólares el m² sube 9.4% y en soles reales apenas 1.4%, ¿cuánto de esa 'valorización' es mérito del inmueble y cuánto es el tipo de cambio?",
+    "fuente": "https://larepublica.pe/mundo/2026/12/19/las-ciudades-mas-caras-y-baratas-de-america-latina-para-comprar-vivienda-en-2026-segun-ranking-en-que-lugar-esta-lima-1564632"
+  },
+  "historias": [
+    {
+      "tema": "inmo",
+      "visual": "dots",
+      "titulo": "360 familias reciben su depa en carabayllo",
+      "bajada": "Vivienda social con Techo Propio y Mivivienda en el norte de Lima.",
+      "que_paso": "El Ministerio de Vivienda entregó las llaves de 360 departamentos del proyecto Valles de Santa María 1, en Carabayllo: 285 se compraron con Techo Propio y 75 con Crédito Mivivienda. Son depas de 54.74 y 59 m² con tres dormitorios. La inversión fue de S/ 35 millones y el proyecto tendrá 480 viviendas en total. (Perú Construye, viernes 18.)",
+      "por_que_importa": "Techo Propio es el bono del Estado para familias de menores ingresos; Mivivienda es el crédito con apoyo estatal para un rango de precios más alto. Que casi 8 de cada 10 compras sean con Techo Propio muestra que en Lima Norte el subsidio sigue siendo el motor de la vivienda social.",
+      "para_conversar": "Con 3 dormitorios en menos de 60 m², ¿la vivienda social está haciendo depas para familias más grandes que el mercado tradicional, donde los depas se achican?",
+      "fuente": "https://peruconstruye.net/2026/12/18/mvcs-entrego-360-viviendas-familias-carabayllo/"
+    },
+    {
+      "tema": "inmo",
+      "visual": "bars",
+      "titulo": "la oferta de depas en lima se acaba en 20 meses",
+      "bajada": "Tres señales de CODIP para quien piensa comprar en 2027.",
+      "que_paso": "Según CODIP (los desarrolladores inmobiliarios), entre enero y septiembre se vendieron 23,626 viviendas nuevas en Lima y Callao, 26% más que el año anterior. El inventario promedio subió 10%, a 58,315 unidades. Al ritmo actual, esa oferta se vendería en 20 meses, contra 27 meses de promedio en los últimos cinco años. (Diario Correo, miércoles 16.)",
+      "por_que_importa": "Los meses para agotar la oferta miden qué tan apretado está el mercado: menos meses = más poder del vendedor. Aun así, el precio por m² subió solo 2.8% en un año y el precio promedio de una vivienda nueva es S/ 440,000. Lima Este fue la zona que más creció: de 536 a 800 viviendas vendidas (+49%).",
+      "para_conversar": "Se vende más rápido pero el precio casi no se mueve. ¿Es porque los depas son cada vez más chicos (el área promedio bajó de 66.1 a 64.3 m²)?",
+      "fuente": "https://diariocorreo.pe/peru/compraras-un-departamento-en-2027-tres-senales-del-mercado-inmobiliario-que-debes-evaluar-noticia/"
+    },
+    {
+      "tema": "ia",
+      "visual": "nodes",
+      "titulo": "2026, el año en que todos los portales sacaron su asistente de ia",
+      "bajada": "La pregunta para 2027 ya no es si usarla, sino quién responde cuando falla.",
+      "que_paso": "Real Estate News hizo el balance del año en EE.UU.: Redfin lanzó su asistente en febrero, Compass el suyo en julio y Realtor.com su RealAssist AI en octubre. Crear contenido (avisos, posts, correos) fue el uso más común. Desde enero, California obliga a avisar cuando una foto de un inmueble fue alterada digitalmente. (Real Estate News, viernes 18.)",
+      "por_que_importa": "Una consultora de cumplimiento citada en la nota advierte que no hay nadie que filtre lo que produce la IA: si sale un dato falso en un aviso o informe, el que paga es el profesional. Pasa igual en consultoría: la IA acelera la ficha de mercado, pero la firma es tuya.",
+      "para_conversar": "Una agente de Dallas predice que habrá muchos menos agentes haciendo muchas más operaciones. ¿Pasará lo mismo con los analistas en asesoría inmobiliaria?",
+      "fuente": "https://www.realestatenews.com/2026/12/18/the-ten-everyone-jumped-on-the-ai-bandwagon-in-2026-now-what"
+    },
+    {
+      "tema": "fin",
+      "visual": "curve",
+      "titulo": "japón sube su tasa al nivel más alto desde 1995",
+      "bajada": "El Banco de Japón pasa a 1.5% y otro banco central se suma a la ola de alzas.",
+      "que_paso": "El Banco de Japón subió su tasa de 1.25% a 1.5%, con 7 votos a favor y 2 en contra. Es el nivel más alto desde abril de 1995 y llega después de las alzas de junio y septiembre. La inflación subyacente llegó a 2.6% en noviembre, sobre su meta de 2%, empujada por un yen débil. (Al Jazeera, viernes 18.)",
+      "por_que_importa": "Japón pasó décadas con dinero casi gratis, y muchos inversionistas se prestaban en yenes para invertir en otros países. Cada alza encarece ese juego y puede sacar dinero de mercados emergentes como Perú. Con esto, la semana cerró con alzas en Colombia, Europa y Japón.",
+      "para_conversar": "La economía japonesa se contrajo 0.8% anualizado en el tercer trimestre y aun así suben tasas. Oxford Economics espera otra alza en abril, a 1.75%. ¿Hasta dónde aguanta?",
+      "fuente": "https://aljazeera.com/economy/2026/12/18/japan-hikes-interest-rates-to-highest-level-since-1995"
+    },
+    {
+      "tema": "peru",
+      "visual": "steps",
+      "titulo": "las obras por impuestos casi se triplican en 2026",
+      "bajada": "S/ 13,700 millones ejecutados, otro récord.",
+      "que_paso": "ProInversión informó que en 2026 se ejecutaron S/ 13,700 millones en obras por impuestos, frente a S/ 5,121 millones en 2025. Es el segundo récord seguido. Cusco lidera y Áncash es segunda con S/ 1,700 millones, donde destaca el Hospital Víctor Ramos Guardia de Huaraz (S/ 1,099 millones). (Forbes Perú, miércoles 16.)",
+      "por_que_importa": "En obras por impuestos una empresa financia y ejecuta una obra pública, y el Estado se lo descuenta de su impuesto a la renta. Es un salvavidas para la construcción en un año en que la obra pública tradicional avanza lento.",
+      "para_conversar": "Si las empresas hacen las obras más rápido que el Estado, ¿por qué no se usa este mecanismo para vivienda o saneamiento en zonas golpeadas por El Niño?",
+      "fuente": "https://forbes.pe/economia-y-finanzas/2026-12-16/obras-por-impuestos-movilizaron-s-13-700-millones-durante-2026"
+    },
+    {
+      "tema": "mundo",
+      "visual": "grid",
+      "titulo": "wall street cierra la semana subiendo 1.46%",
+      "bajada": "Los consumidores de EE.UU. recuperan algo de ánimo y el miedo del mercado baja.",
+      "que_paso": "El viernes el S&P 500 subió 1.46% hasta 7,301 puntos y el Nasdaq 1.92%. El VIX, el 'índice del miedo' que mide cuánta volatilidad espera el mercado, cayó 14.67%. La confianza del consumidor de la Universidad de Michigan subió a 56.4, desde 51.5, por encima de lo esperado. (The Rio Times, sábado 19.)",
+      "por_que_importa": "Los estadounidenses esperan ahora 3.5% de inflación a un año (antes 3.7%). Si ese miedo a la inflación baja, la Fed tendría menos presión para seguir subiendo tasas, y eso alivia a todo el mundo, incluido el costo de financiarse en dólares en Perú.",
+      "para_conversar": "El índice adelantado de la economía de EE.UU. cayó 0.5% en noviembre, peor de lo esperado. ¿La bolsa celebra demasiado pronto?",
+      "fuente": "https://www.riotimesonline.com/global-economy-briefing-december-19-2026/"
+    }
+  ],
+  "flashcards": [
+    {
+      "q": "¿En qué puesto quedó Lima en el ranking RIAL de precio por m² y con cuánto?",
+      "a": "7ma de 11 ciudades, con US$ 2,454 por m² (precios de oferta)."
+    },
+    {
+      "q": "¿Cuánto subió el m² en Lima en dólares y en soles reales?",
+      "a": "9.4% en dólares; solo 1.4% en moneda local descontando inflación."
+    },
+    {
+      "q": "¿En cuántos meses se vendería la oferta de vivienda nueva en Lima, según CODIP?",
+      "a": "En 20 meses, contra 27 de promedio en los últimos cinco años."
+    },
+    {
+      "q": "¿Qué son las obras por impuestos?",
+      "a": "Una empresa financia y hace una obra pública y se la descuentan de su impuesto a la renta."
+    },
+    {
+      "q": "¿Cuánto se ejecutó en obras por impuestos en 2026?",
+      "a": "S/ 13,700 millones, casi el triple que en 2025 (S/ 5,121 millones)."
+    },
+    {
+      "q": "¿A cuánto subió su tasa el Banco de Japón?",
+      "a": "A 1.5%, el nivel más alto desde 1995."
+    },
+    {
+      "q": "¿Qué mide el VIX?",
+      "a": "La volatilidad que espera el mercado de acciones de EE.UU.; por eso le dicen 'índice del miedo'."
+    }
+  ],
+  "respuestas": [],
+  "curiosidades": []
+}

@@ -1,6 +1,13 @@
 {
   "ediciones": [
     {
+      "numero": "032",
+      "fecha_corta": "20 dic",
+      "dia": "dom",
+      "titular": "Lima queda 7ma de 11 ciudades latinoamericanas en precio por m², con US$ 2,454",
+      "archivo": "ediciones/032.json"
+    },
+    {
       "numero": "031",
       "fecha_corta": "19 dic",
       "dia": "sáb",
