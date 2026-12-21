@@ -1,6 +1,13 @@
 {
   "ediciones": [
     {
+      "numero": "033",
+      "fecha_corta": "21 dic",
+      "dia": "lun",
+      "titular": "15 inmobiliarias de CODIP le donan a Sedapal un equipo de S/ 25 millones para el desagüe de Lima Norte",
+      "archivo": "ediciones/033.json"
+    },
+    {
       "numero": "032",
       "fecha_corta": "20 dic",
       "dia": "dom",

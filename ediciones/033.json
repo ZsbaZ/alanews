@@ -1,0 +1,89 @@
+{
+  "numero": "033",
+  "fecha": "2026-12-21",
+  "fecha_texto": "lunes 21 dic 2026",
+  "fecha_corta": "21 dic",
+  "nota_edicion": "Lunes después de un fin de semana flojo: no llegaron newsletters de Gestión ni El Comercio. Tres historias (Centenario, permisos en EE.UU. y Lensing) son del 15 al 18 de diciembre, pero no las habíamos contado.",
+  "portada": {
+    "tema": "inmo",
+    "minutos": 4,
+    "titular": "15 inmobiliarias de CODIP le donan a Sedapal un equipo de S/ 25 millones para el desagüe de Lima Norte",
+    "que_paso": "Quince desarrolladores asociados a CODIP firmaron con Sedapal un contrato no reembolsable para donar un ecualizador (un equipo que regula el caudal de las aguas servidas) valorizado en cerca de S/ 25 millones. Debería aliviar el desagüe del norte de Lima por unos diez años. Lo cuenta una columna de opinión escrita desde el lado de los privados. (Infobae, sábado 19.)",
+    "por_que_importa": "En 2012 Sedapal prometió una gran planta de tratamiento para el cono norte, de unos S/ 150 millones, y la obra nunca empezó. Sin desagüe no hay licencias ni proyectos: por eso las inmobiliarias terminan pagando infraestructura que le toca al Estado. Para un asesor, la factibilidad de servicios es tan importante como el precio del terreno.",
+    "zoom": "Según GRADE, citado en la columna: conectar al desagüe una vivienda ya construida le cuesta al Estado S/ 15,000 a 16,500, unas tres veces más que hacerlo antes (el modelo preventivo), y toma unos 12 años. El modelo preventivo es solo el 13% de las edificaciones nuevas, pero da el 68% de los nuevos accesos reales a agua y desagüe. La meta del gobierno es 1,125,000 viviendas.",
+    "para_conversar": "Si construir formal y con servicios desde el inicio sale tres veces más barato, ¿por qué el bono de vivienda se sigue contando como gasto y no como inversión?",
+    "fuente": "https://www.infobae.com/peru/2026/12/19/dejemos-de-alimentar-al-monstruo-de-la-ocupacion-informal-del-territorio-la-vivienda-formal-como-inversion/"
+  },
+  "historias": [
+    {
+      "tema": "inmo",
+      "visual": "dots",
+      "titulo": "centenario lleva sus lotes a tarapoto, sullana y huancayo",
+      "bajada": "El negocio de lotes ya se vende más en provincias que en Lima.",
+      "que_paso": "Grupo Centenario espera vender unos 3,700 lotes en 2026, 16% más que en 2025. Hoy el 60% de sus ventas está en provincias y el 40% en Lima. En 2027 invertirá S/ 200 millones en obras (S/ 140 millones este año) y entra a Tarapoto, Sullana y Huancayo. (Gestión, martes 15.)",
+      "por_que_importa": "Un lote urbanizado es la forma más barata de entrar a la vivienda formal en provincias: compras el terreno con servicios y construyes por etapas. Centenario apunta a más de 4,100 lotes en 2027 y más de 5,000 en 2028, y busca comprar unas 100 hectáreas más.",
+      "para_conversar": "Si el 60% de las ventas ya está fuera de Lima, ¿las consultoras inmobiliarias deberían mirar más las ciudades intermedias?",
+      "fuente": "https://gestion.pe/economia/empresas/grupo-centenario-lleva-sus-lotes-a-tarapoto-sullana-y-huancayo-su-plan-de-expansion-en-2027-noticia/"
+    },
+    {
+      "tema": "inmo",
+      "visual": "steps",
+      "titulo": "336 familias más reciben bono de alquiler por las lluvias",
+      "bajada": "S/ 500 al mes hasta por dos años, si tu casa quedó inhabitable.",
+      "que_paso": "El Ministerio de Vivienda aprobó 336 Bonos de Arrendamiento para Emergencias (BAE) en tres convocatorias publicadas el 19 y 20 de diciembre. 78 son para Piura por las lluvias de El Niño; los otros 258 van a nueve regiones, entre ellas Cusco, Huancavelica y Puno. (Infobae, domingo 20.)",
+      "por_que_importa": "Para cobrar hace falta un contrato de alquiler y que la vivienda esté verificada como colapsada o inhabitable. El pago es en el Banco de la Nación y la fecha del primer abono aún no se anuncia. Es una pequeña demanda de alquiler formal en zonas donde casi no hay contratos escritos.",
+      "para_conversar": "¿El bono de alquiler ayuda a formalizar el arrendamiento en provincias, o la gente firma un contrato solo para cobrar?",
+      "fuente": "https://www.infobae.com/peru/2026/12/20/gobierno-entregara-bono-de-s500-a-familias-afectadas-por-lluvias-y-el-fenomeno-el-nino-2026-2027/"
+    },
+    {
+      "tema": "ia",
+      "visual": "nodes",
+      "titulo": "siete agentes de ia para cerrar el mes contable",
+      "bajada": "La idea clave: la ia consulta la base de datos, no inventa el número.",
+      "que_paso": "Lensing, un ERP (software de gestión) financiero, sumó un chat, tableros en lenguaje natural y siete agentes de IA: conciliación bancaria, reglas bancarias, checklist de cierre, checklist de ingresos, estados financieros, reportes y uno que procesa facturas por pagar. (ERP Today, viernes 18.)",
+      "por_que_importa": "El chat y el agente de estados financieros no calculan las cifras por su cuenta: hacen consultas fijas a la base de datos y cada respuesta enlaza al registro de origen. El agente de facturas no libera pagos solo. Es el modelo a copiar en consultoría: la IA arma y resume, pero cada número tiene que poder rastrearse.",
+      "para_conversar": "En un informe de valorización, ¿qué partes dejarías a un agente y cuáles tendría que firmar siempre una persona?",
+      "fuente": "https://erp.today/lensing-adds-chat-and-seven-ai-agents-to-its-finance-erp"
+    },
+    {
+      "tema": "fin",
+      "visual": "curve",
+      "titulo": "semana corta, pero con el dato de inflación que mira la fed",
+      "bajada": "El mercado ya da casi por hecha otra subida en enero.",
+      "que_paso": "Es semana de Navidad: Wall Street cierra temprano el jueves 24 y no abre el viernes 25. El miércoles 23 sale el PCE de noviembre, la inflación que más sigue la Fed: se espera 3.7% anual (venía de 3.8%) y la subyacente en 3.4% (venía de 3.3%). Ese día también sale la inflación de Brasil y México. (The Rio Times, domingo 20.)",
+      "por_que_importa": "La Fed ya subió su tasa a 4%-4.25% el 9 de diciembre. En Polymarket, un mercado de apuestas, la probabilidad de otra subida en enero está en 84.5%. Tasas más altas en EE.UU. presionan el dólar y el costo de financiarse en todo el mundo, Perú incluido.",
+      "para_conversar": "Si la inflación general baja pero la subyacente sube, ¿la Fed debería mirar más la segunda?",
+      "fuente": "https://www.riotimesonline.com/key-market-events-for-the-week-of-december-21-25-2026"
+    },
+    {
+      "tema": "peru",
+      "visual": "bars",
+      "titulo": "los juguetes peruanos llegan a 41 países",
+      "bajada": "US$ 8 millones exportados, casi todo en peluches y figuras de animales.",
+      "que_paso": "Según ADEX, entre enero y octubre Perú exportó juguetes por US$ 8.13 millones a 41 mercados. EE.UU. compró US$ 2.66 millones, Canadá US$ 2.2 millones y China US$ 1.32 millones. (La República, domingo 20.)",
+      "por_que_importa": "Los juguetes con forma de animal suman US$ 7.08 millones, casi todo lo exportado, y cayeron 6.7%. Depender de un solo producto es riesgoso: en EE.UU. crecen los coleccionables (+56%) y los juegos de mesa (+45%), donde Perú casi no está.",
+      "para_conversar": "¿Qué le falta a una manufactura chica peruana para pasar del peluche artesanal al producto con licencia?",
+      "fuente": "https://larepublica.pe/economia/2026/12/20/juguetes-peruanos-conquistan-41-mercados-y-exportan-us8-millones-hnews-1278320"
+    },
+    {
+      "tema": "mundo",
+      "visual": "curve",
+      "titulo": "en ee.uu. se piden menos permisos para construir que desde 2020",
+      "bajada": "Las tasas altas ya frenan la construcción de viviendas.",
+      "que_paso": "Los permisos de construcción de viviendas en EE.UU. cayeron 8.2% en noviembre, a un ritmo anual de 1,191,000, el más bajo desde abril de 2020. Frente a noviembre de 2025 bajaron 15.8%. Los de edificios de 5 o más unidades cayeron 15.9%. (Comercio TV, con datos del Census Bureau, jueves 17.)",
+      "por_que_importa": "El permiso es el primer paso de una obra: si caen hoy, habrá menos viviendas nuevas en uno o dos años. Con la Fed subiendo tasas, construir y financiar cuesta más. Las viviendas terminadas también cayeron 12.4% en el mes.",
+      "para_conversar": "Si en EE.UU. se construye menos, ¿los precios de vivienda allá van a subir aunque haya menos compradores?",
+      "fuente": "https://www.comercio.tv/p/permisos-construccion-viviendas-noviembre-2026"
+    }
+  ],
+  "flashcards": [
+    { "q": "¿Cuánto vale el ecualizador que 15 inmobiliarias de CODIP donan a Sedapal?", "a": "Cerca de S/ 25 millones; aliviaría el desagüe de Lima Norte por unos diez años." },
+    { "q": "Según GRADE, ¿cuánto más cuesta conectar al desagüe una vivienda ya construida?", "a": "Unas tres veces más que el modelo preventivo: S/ 15,000 a 16,500, y toma unos 12 años." },
+    { "q": "¿Qué parte de las ventas de Grupo Centenario está en provincias?", "a": "El 60%; Lima es el 40%." },
+    { "q": "¿Cuánto paga el Bono de Arrendamiento para Emergencias?", "a": "S/ 500 al mes, hasta por dos años." },
+    { "q": "¿Qué es el PCE y cuánto se espera para noviembre?", "a": "Es la medida de inflación que más sigue la Fed; se espera 3.7% anual." },
+    { "q": "¿Cuánto cayeron los permisos de vivienda en EE.UU. en noviembre?", "a": "8.2%, a 1,191,000 anuales: lo más bajo desde abril de 2020." }
+  ],
+  "respuestas": [],
+  "curiosidades": []
+}
