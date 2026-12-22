@@ -1,6 +1,13 @@
 {
   "ediciones": [
     {
+      "numero": "034",
+      "fecha_corta": "22 dic",
+      "dia": "mar",
+      "titular": "Los créditos Mivivienda suman S/ 1,589 millones hasta octubre y ya superan todo 2025",
+      "archivo": "ediciones/034.json"
+    },
+    {
       "numero": "033",
       "fecha_corta": "21 dic",
       "dia": "lun",

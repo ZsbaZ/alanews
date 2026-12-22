@@ -1,0 +1,90 @@
+{
+  "numero": "034",
+  "fecha": "2026-12-22",
+  "fecha_texto": "martes 22 dic 2026",
+  "fecha_corta": "22 dic",
+  "nota_edicion": "Otra vez sin newsletters de Gestión ni El Comercio en el correo. La historia de IA (Robinhood) se anunció el 17 de diciembre, pero recién salió en los resúmenes del fin de semana.",
+  "portada": {
+    "tema": "inmo",
+    "minutos": 4,
+    "titular": "Los créditos Mivivienda suman S/ 1,589 millones hasta octubre y ya superan todo 2025",
+    "que_paso": "Entre enero y octubre se desembolsaron S/ 1,589 millones en créditos Mivivienda (el crédito hipotecario con apoyo del Estado para vivienda social y media). Es cerca de 30% más que todo 2025, que cerró en S/ 1,225 millones. Lo informó el Fondo Mivivienda. (Andina, lunes 21.)",
+    "por_que_importa": "El programa venía de dos años flojos: S/ 2,090 millones en 2023 y S/ 1,504 millones en 2024. Ahora pesa más en el mercado: entre enero y agosto fue cerca del 10% de todos los hipotecarios del país, frente al 8% de 2025. Más crédito Mivivienda significa más demanda para proyectos de ticket medio y bajo.",
+    "zoom": "BanBif colocó S/ 161 millones en Mivivienda hasta octubre, más que los cerca de S/ 130 millones de todo 2025. Dice que en el primer semestre sus desembolsos del programa crecieron unos 21% en provincias, más que en Lima. Las razones que da: tasas más bajas, más proyectos en oferta y evaluar a clientes sin ingresos formales a través de ahorro programado.",
+    "para_conversar": "Si el crédito Mivivienda depende de que haya presupuesto para los bonos, ¿qué pasa con la demanda de 2027 si el MEF ajusta el gasto por El Niño?",
+    "fuente": "https://andina.pe/agencia/noticia-creditos-mivivienda-alcanzan-s-1589-millones-a-octubre-y-superan-todo-2025-1104578.aspx"
+  },
+  "historias": [
+    {
+      "tema": "inmo",
+      "visual": "steps",
+      "titulo": "sunarp simplifica independizar un terreno dividido por un juez",
+      "bajada": "Dos precedentes nuevos del Tribunal Registral que ahorran trámites.",
+      "que_paso": "El Tribunal Registral de Sunarp aprobó dos precedentes de observancia obligatoria (criterios que todos los registradores deben seguir). Uno: si un juez ya dividió y adjudicó un terreno entre copropietarios, no hace falta otra autorización municipal para independizar cada parte, salvo que el juez diga lo contrario. Dos: un defecto de forma en los planos no basta para rechazar la primera inscripción de un predio. (Gestión, lunes 21.)",
+      "por_que_importa": "Independizar es separar un predio en partidas registrales propias. Herencias con varios hermanos o terrenos con pleito suelen quedar trabados años por estos pasos. Menos trabas registrales = terrenos que entran antes al mercado.",
+      "para_conversar": "¿Cuántos terrenos buenos en Lima están congelados por sucesiones sin resolver?",
+      "fuente": "https://gestion.pe/peru/sunarp-establece-dos-nuevos-precedentes-para-independizar-terrenos-e-inscribir-propiedades-noticia/"
+    },
+    {
+      "tema": "inmo",
+      "visual": "dots",
+      "titulo": "ya van 25 convocatorias de bonos de alquiler por las lluvias",
+      "bajada": "284 familias más, en ocho regiones de la sierra y en Piura.",
+      "que_paso": "Vivienda aprobó dos convocatorias más del Bono de Arrendamiento para Emergencias: 206 bonos en ocho regiones y 78 en Piura. Son S/ 500 al mes hasta por dos años para quien perdió su casa por las lluvias de El Niño. Los distritos con más cupos: Sapillica (Piura) con 56, Pazos (Huancavelica) con 42 y Santo Tomás (Cusco) con 41. (Andina, domingo 20.)",
+      "por_que_importa": "Ya es la convocatoria 25 del año. El Niño no solo es un tema agrícola: crea demanda de alquiler en provincias y presiona el presupuesto de Vivienda, el mismo que financia los bonos de compra.",
+      "para_conversar": "¿Conviene más pagar alquiler dos años o acelerar reconstrucción con vivienda formal?",
+      "fuente": "https://andina.pe/agencia/noticia-gobierno-aprueba-convocatorias-para-otorgar-284-bonos-arrendamiento-vivienda-1104443.aspx"
+    },
+    {
+      "tema": "ia",
+      "visual": "nodes",
+      "titulo": "robinhood deja que chatgpt opere tus acciones, pero con permiso",
+      "bajada": "Agentes que investigan, proponen y ejecutan, en una cuenta aparte.",
+      "que_paso": "Robinhood conectó su plataforma a agentes de IA en ChatGPT, Grok y su propio asistente Muse, vía MCP (un estándar para que la IA use herramientas externas). Los agentes pueden analizar el portafolio y proponer o lanzar operaciones. En ChatGPT y Muse cada orden necesita aprobación humana; las operaciones solo ocurren en una cuenta separada. Desde mayo, más de 250,000 clientes abrieron esa cuenta. (Robinhood, 17 dic.)",
+      "por_que_importa": "Es el diseño a copiar para usar agentes en la chamba: la IA hace el análisis, tú apruebas, y todo pasa en un espacio acotado. Lo mismo aplica si un agente arma un estudio de mercado o un flujo de caja: revisión humana antes de que salga.",
+      "para_conversar": "¿Qué tarea de tu equipo dejarías a un agente si solo tuvieras que aprobar el resultado final?",
+      "fuente": "https://robinhood.com/newsroom/robinhood-muse-chatgpt-grokbot/"
+    },
+    {
+      "tema": "fin",
+      "visual": "curve",
+      "titulo": "el bono de ee.uu. a 10 años vuelve a pasar el 5%",
+      "bajada": "El mercado se prepara para el dato de inflación del miércoles.",
+      "que_paso": "El rendimiento del bono del Tesoro a 10 años subió 3.9 puntos básicos (centésimas de punto porcentual) a 5.018% el lunes, por encima de 5% por primera vez en dos semanas. Igual el S&P 500 subió 0.49%. El miércoles 23 sale el PCE subyacente de noviembre (la inflación que mira la Fed), con 3.7% anual esperado. (Babypips, lunes 21.)",
+      "por_que_importa": "Ese bono es la tasa de referencia del mundo. Si sube, el crédito se encarece en todos lados, también la deuda en dólares de las empresas peruanas. La Fed subió tasas en diciembre y anticipó al menos dos alzas más.",
+      "para_conversar": "Con el 10 años en 5%, ¿le conviene más a un inversionista un bono del Tesoro o un depa para alquilar en Lima?",
+      "fuente": "https://www.babypips.com/news/daily-financial-forex-market-recap-2026-12-21"
+    },
+    {
+      "tema": "peru",
+      "visual": "steps",
+      "titulo": "la plata contra el dengue llega el miércoles",
+      "bajada": "El MEF la saca del fondo de contingencia y de la recaudación de diciembre.",
+      "que_paso": "El ministro de Economía, Elmer Cuba, dijo que el decreto de urgencia para financiar la lucha contra el dengue estaría listo entre el lunes y el martes, y que el dinero estará disponible el miércoles temprano. Irá a medicinas, telemedicina y vacunas. No dio el monto. (Andina, lunes 21.)",
+      "por_que_importa": "Un decreto de urgencia es una norma del Ejecutivo con fuerza de ley para gastos que no pueden esperar. El dengue sube con las lluvias de El Niño, y cada sol de emergencia sale de un fondo que también sirve para otros desastres.",
+      "para_conversar": "¿Debería el Estado tener un fondo fijo para epidemias en vez de sacarlo cada año por decreto?",
+      "fuente": "https://andina.pe/agencia/noticia-mef-recursos-para-enfrentar-dengue-estaran-disponibles-desde-miercoles-1104573.aspx"
+    },
+    {
+      "tema": "mundo",
+      "visual": "grid",
+      "titulo": "el senado de ee.uu. aprieta la exportación de chips de ia",
+      "bajada": "Aprobado por unanimidad; ahora le toca a la Cámara.",
+      "que_paso": "El Senado aprobó por consentimiento unánime un paquete que junta tres leyes: prohíbe exportar los chips de IA más potentes a China, Irán, Cuba y Corea del Norte, exige verificar dónde terminan los chips vendidos afuera y bloquea la venta de máquinas para fabricar chips a empresas de esos países. La Cámara necesita dos tercios para aprobarlo por vía rápida. (The Next Web, domingo 20.)",
+      "por_que_importa": "La IA depende de chips y quien controla los chips controla el ritmo. Países aliados como Países Bajos se quejan porque tendrían que copiar las mismas restricciones.",
+      "para_conversar": "Si EE.UU. cierra el paso de chips, ¿la IA se vuelve más cara para países como Perú?",
+      "fuente": "https://thenextweb.com/news/senate-passes-chip-export-controls-overwatch-match-chip-security-act"
+    }
+  ],
+  "flashcards": [
+    { "q": "¿Cuánto se desembolsó en créditos Mivivienda de enero a octubre de 2026?", "a": "S/ 1,589 millones, cerca de 30% más que todo 2025 (S/ 1,225 millones)." },
+    { "q": "¿Qué parte de los hipotecarios del país fue Mivivienda entre enero y agosto?", "a": "Cerca del 10%, frente al 8% del mismo periodo de 2025." },
+    { "q": "¿Qué es un precedente de observancia obligatoria de Sunarp?", "a": "Un criterio del Tribunal Registral que todos los registradores deben aplicar igual." },
+    { "q": "¿Cuánto paga el Bono de Arrendamiento para Emergencias?", "a": "S/ 500 al mes, hasta por dos años." },
+    { "q": "¿Qué es un punto básico?", "a": "Una centésima de punto porcentual. El lunes el bono a 10 años de EE.UU. subió 3.9 pb, a 5.018%." },
+    { "q": "¿Qué es el PCE subyacente?", "a": "La inflación sin alimentos ni energía que usa la Fed; para noviembre se esperaba 3.7% anual." },
+    { "q": "¿Qué es MCP?", "a": "Un estándar que permite a un asistente de IA conectarse y usar herramientas externas, como una plataforma de inversión." }
+  ],
+  "respuestas": [],
+  "curiosidades": []
+}
