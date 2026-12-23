@@ -1,6 +1,13 @@
 {
   "ediciones": [
     {
+      "numero": "035",
+      "fecha_corta": "23 dic",
+      "dia": "mié",
+      "titular": "El BCP espera que el BCR suba su tasa a 4.75% a inicios de 2027, con la inflación rozando el 7%",
+      "archivo": "ediciones/035.json"
+    },
+    {
       "numero": "034",
       "fecha_corta": "22 dic",
       "dia": "mar",

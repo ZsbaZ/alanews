@@ -1,0 +1,90 @@
+{
+  "numero": "035",
+  "fecha": "2026-12-23",
+  "fecha_texto": "miércoles 23 dic 2026",
+  "fecha_corta": "23 dic",
+  "nota_edicion": "Tampoco hoy llegaron newsletters de Gestión ni El Comercio al correo. Todo sale de notas publicadas el lunes 21 y el martes 22.",
+  "portada": {
+    "tema": "fin",
+    "minutos": 4,
+    "titular": "El BCP espera que el BCR suba su tasa a 4.75% a inicios de 2027, con la inflación rozando el 7%",
+    "que_paso": "El BCP (Credicorp) cree que el BCR subirá su tasa de referencia una vez más, de 4.50% a 4.75%, entre enero y febrero. La tasa de referencia es la que el BCR usa para encarecer o abaratar el crédito en toda la economía. La inflación cerró noviembre en 6.3% anual y podría pasar el 7% en enero o febrero, según su gerente de estudios económicos, Carlos Prieto. (Infobae y Gestión, martes 22.)",
+    "por_que_importa": "La meta del BCR es una inflación de 1% a 3%: estamos lejos. Una tasa más alta suele llegar con retraso a los créditos nuevos, y eso incluye los hipotecarios. Para un comprador de depa, cada cuarto de punto pesa en la cuota.",
+    "zoom": "Lo que sube son los alimentos (10% anual) y el transporte (cerca de 18%). La inflación subyacente (sin alimentos ni energía) anda en 2%. Por eso Prieto dice que la economía no se está sobrecalentando: es un golpe de oferta por El Niño. El BCP ve la inflación bajando desde marzo hasta 2.5% a fines de 2027, y la tasa volviendo a 4.50% en la segunda mitad del año.",
+    "para_conversar": "Si la subida es temporal, ¿conviene que un cliente adelante su compra antes de que los bancos ajusten las tasas hipotecarias o que espere a la bajada de fines de 2027?",
+    "fuente": "https://www.infobae.com/peru/2026/12/22/inflacion-superaria-el-7-en-febrero-y-elevaria-aun-mas-la-presion-sobre-los-hogares-peruanos-alerta-bcp/"
+  },
+  "historias": [
+    {
+      "tema": "inmo",
+      "visual": "grid",
+      "titulo": "torre rosales ya tiene la mitad comprometida",
+      "bajada": "La oficina prime de San Isidro vuelve a tener demanda.",
+      "que_paso": "Urbanova, la inmobiliaria del Grupo Breca, ya comprometió cerca del 50% de Torre Rosales, una torre de oficinas A+ de 22 pisos en San Isidro. La estructura se termina este diciembre, la obra completa a fines de 2027 y la operación total a inicios de 2028. Lo dijo su CEO, Giacomo Sissa. (Gestión, martes 22.)",
+      "por_que_importa": "La vacancia (porcentaje de oficinas vacías) prime bajó de 24%-25% en 2024 a un estimado de 7%-8% a fines de 2026, según Sissa. Menos oficinas vacías suele empujar las rentas: Urbanova espera cobrar por encima del promedio prime. El proyecto también suma un hotel de estadía larga de 112 habitaciones.",
+      "para_conversar": "Sissa dice que la demanda aún está debajo del pico de 2013-2017. ¿Qué haría falta para que otro desarrollador se anime a lanzar una torre prime hoy?",
+      "fuente": "https://gestion.pe/economia/empresas/urbanova-inmobiliario-del-grupo-breca-ya-comprometio-la-mitad-de-torre-rosales-en-san-isidro-que-esta-pasando-con-las-oficinas-prime-noticia/"
+    },
+    {
+      "tema": "inmo",
+      "visual": "bars",
+      "titulo": "S/ 30,700 millones esperan en obras paralizadas",
+      "bajada": "Capeco: menos obras paradas, pero más plata atrapada.",
+      "que_paso": "Al 30 de setiembre había 2,238 obras públicas paralizadas, con una inversión de más de S/ 67,852 millones, de los cuales más de S/ 30,700 millones faltan ejecutar. La inversión comprometida en obras paradas creció 8% entre julio y setiembre, su segundo nivel más alto en tres años. Son datos de Contraloría en el informe de construcción de Capeco. (La República, lunes 21.)",
+      "por_que_importa": "Transporte y Vivienda concentran el 65% de esa inversión. Diez proyectos suman el 42.3%, con la Línea 2 del Metro (S/ 17,700 millones) a la cabeza. La causa principal es el incumplimiento de contratos (57.8% de la inversión). Lima tiene el 36.7%.",
+      "para_conversar": "La Línea 2 es clave para el valor del suelo en el eje este-oeste de Lima. ¿Cuánto descuenta hoy el mercado por sus retrasos?",
+      "fuente": "https://larepublica.pe/economia/2026/12/21/obras-paralizadas-inversion-comprometida-crecio-8-y-alcanzo-su-segundo-nivel-mas-alto-en-tres-anos-hnews-736722"
+    },
+    {
+      "tema": "ia",
+      "visual": "nodes",
+      "titulo": "chatgpt ahora compara term sheets y abre data rooms",
+      "bajada": "OpenAI actualiza su versión para bancos y fondos.",
+      "que_paso": "OpenAI renovó ChatGPT for Financial Services con su modelo GPT-6.3 Astra. Trae buscadores de empresas por criterios (crecimiento, márgenes), un índice de búsqueda financiera que lee hasta las notas al pie de los reportes y nuevos datos como los consensos de LSEG I/B/E/S. Con Datasite, los equipos autorizados pueden analizar documentos de due diligence sin sacarlos del data room. (Blog de OpenAI, martes 22.)",
+      "por_que_importa": "Un caso de uso concreto: reenvías por correo el term sheet original y el revisado y te devuelve una comparación de tasas, comisiones y límites. Es exactamente el trabajo de revisar condiciones de financiamiento de un proyecto. Por ahora es solo para instituciones financieras con ChatGPT Enterprise.",
+      "para_conversar": "¿Qué parte de una asesoría inmobiliaria (comparar ofertas de bancos, revisar contratos, armar comparables) se podría delegar así hoy mismo?",
+      "fuente": "https://openai.com/index/chatgpt-financial-services-updates/"
+    },
+    {
+      "tema": "fin",
+      "visual": "steps",
+      "titulo": "la caída de interbank llega al congreso",
+      "bajada": "Velarde, la SBS e Indecopi fueron citados hoy a las 9 a.m.",
+      "que_paso": "Tras las fallas en los servicios de Interbank entre el domingo 20 y el lunes 21, la Comisión de Economía de la Cámara de Diputados citó a Julio Velarde (BCR), Sergio Espinosa (SBS) y Milagros Maraví (Indecopi) a una sesión extraordinaria este miércoles 23. (Infomercado y Caretas, martes 22.)",
+      "por_que_importa": "Interbank es parte de Plin, así que el BCR debe explicar el impacto en las transferencias interoperables. La SBS ya pidió información al banco. Indecopi abrió una investigación preliminar: si encuentra infracción, la multa puede llegar a 450 UIT, unos S/ 2.5 millones.",
+      "para_conversar": "Cuando todo el país paga con Yape o Plin, ¿una caída bancaria ya es un riesgo para todo el sistema de pagos y no solo para un banco?",
+      "fuente": "https://infomercado.pe/caida-de-interbank-lleva-a-velarde-la-sbs-e-indecopi-al-congreso/"
+    },
+    {
+      "tema": "peru",
+      "visual": "curve",
+      "titulo": "el niño le quita 2.7 puntos al pbi en dos años",
+      "bajada": "El MEF lo ve más fuerte que el BCR.",
+      "que_paso": "El ministro de Economía, Elmer Cuba, dijo que El Niño restará 1.2 puntos al crecimiento de 2026 y 1.5 puntos al de 2027. El BCR estima 1.1 y 1.2. Sin El Niño, la economía habría crecido cerca de 4% este año. Para 2027 el MEF proyecta 3.4%. (La República, martes 22.)",
+      "por_que_importa": "La pesca cae 40% y el empleo agrícola formal perdió unos 16,000 puestos en octubre. El Gobierno arma un paquete de unos S/ 18,000 millones en bonos, apoyo a la pesca, alivio de créditos y postergación de impuestos. Cuba espera la recuperación desde abril.",
+      "para_conversar": "Con la inversión privada creciendo cerca de 15%, ¿El Niño frena la demanda de vivienda en el norte o solo la posterga?",
+      "fuente": "https://larepublica.pe/economia/2026/12/22/el-nino-restaria-hasta-27-puntos-al-crecimiento-economico-de-peru-entre-2026-y-2027-estima-el-mef-hnews-364782"
+    },
+    {
+      "tema": "mundo",
+      "visual": "curve",
+      "titulo": "la fed mira el último dato de inflación del año",
+      "bajada": "El mercado ya apuesta a otra subida en enero.",
+      "que_paso": "Hoy a las 8:30 a.m. (hora de Lima) sale el PCE de EE.UU., el índice de inflación que más mira la Fed. Se espera que la inflación total baje a 3.7% anual (desde 3.8%) y que la subyacente suba a 3.4% (desde 3.3%). (investingLive, miércoles 23.)",
+      "por_que_importa": "Los futuros de tasas dan cerca de 83% de probabilidad de que la Fed suba su tasa otra vez en enero, y unos 57 puntos básicos de alzas hasta junio. Tasas altas en EE.UU. fortalecen el dólar y le complican la vida al BCR.",
+      "para_conversar": "Si la Fed y el BCR suben a la vez, ¿qué pasa con el tipo de cambio para quien compra un depa en dólares?",
+      "fuente": "https://investinglive.com/news/us-pce-inflation-is-the-final-data-hurdle-before-markets-call-it-a-year"
+    }
+  ],
+  "flashcards": [
+    { "q": "¿A cuánto subiría el BCR su tasa según el BCP?", "a": "De 4.50% a 4.75%, entre enero y febrero de 2027." },
+    { "q": "¿Cuál es el rango meta de inflación del BCR?", "a": "Entre 1% y 3%. Noviembre cerró en 6.3%." },
+    { "q": "¿Qué es la vacancia en oficinas?", "a": "El porcentaje de metros de oficinas vacíos. En prime bajó de 24%-25% (2024) a 7%-8% (2026)." },
+    { "q": "¿Cuántas obras públicas estaban paralizadas a setiembre?", "a": "2,238, con más de S/ 30,700 millones por ejecutar." },
+    { "q": "¿Cuántos puntos de PBI le quita El Niño según el MEF?", "a": "2.7 en total: 1.2 en 2026 y 1.5 en 2027." },
+    { "q": "¿Cuál es la multa máxima que evalúa Indecopi contra Interbank?", "a": "450 UIT, unos S/ 2.5 millones." },
+    { "q": "¿Qué es el PCE?", "a": "El índice de precios de consumo personal de EE.UU., la medida de inflación favorita de la Fed." }
+  ],
+  "respuestas": [],
+  "curiosidades": []
+}
