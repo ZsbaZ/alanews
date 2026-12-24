@@ -1,6 +1,13 @@
 {
   "ediciones": [
     {
+      "numero": "036",
+      "fecha_corta": "24 dic",
+      "dia": "jue",
+      "titular": "El IPE ve al Perú cerrando 2026 con inflación cerca de 7% y crecimiento de 3%",
+      "archivo": "ediciones/036.json"
+    },
+    {
       "numero": "035",
       "fecha_corta": "23 dic",
       "dia": "mié",

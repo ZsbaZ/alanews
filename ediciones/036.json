@@ -1,0 +1,111 @@
+{
+  "numero": "036",
+  "fecha": "2026-12-24",
+  "fecha_texto": "jueves 24 dic 2026",
+  "fecha_corta": "24 dic",
+  "nota_edicion": "Edición de Nochebuena: corta y al grano. Feliz Navidad, Sebas.",
+  "portada": {
+    "tema": "fin",
+    "minutos": 4,
+    "titular": "El IPE ve al Perú cerrando 2026 con inflación cerca de 7% y crecimiento de 3%",
+    "que_paso": "El Instituto Peruano de Economía (IPE) bajó su proyección de crecimiento a 3.0% para 2026 y 2027 (antes 3.3% y 3.2%). Calcula que la inflación terminará el año en torno a 7.0%, fuera del rango meta del BCR (1% a 3%) por primera vez desde 2023.",
+    "por_que_importa": "Inflación alta = BCR con la tasa arriba más tiempo = créditos hipotecarios que no bajan. Y la gente gana menos en términos reales: el ingreso laboral real cayó 1% en el tercer trimestre, la primera caída en cuatro años (unos S/ 20 al mes de poder de compra). Eso pega justo en la cuota inicial.",
+    "zoom": "El Niño le resta 1 punto al PBI en 2026 y 1.4 en 2027; sin él, creceríamos más de 4%. Lo bueno: la inversión privada crece a doble dígito por segundo año y se crearon unos 240 mil empleos formales privados en 12 meses a octubre (el promedio de diez años es 146 mil).",
+    "para_conversar": "La demanda de vivienda viene fuerte por empleo e inversión, pero el bolsillo real se achica. ¿Ajustan las inmobiliarias con áreas más chicas o con más facilidades de pago?",
+    "fuente": "https://diariodechimbote.com/2026/12/24/ipe-el-peru-cerrara-2026-con-menor-crecimiento-elevada-inflacion-y-alto-riesgo-de-mayor-pobreza/"
+  },
+  "historias": [
+    {
+      "tema": "inmo",
+      "visual": "dots",
+      "titulo": "jesús maría manda en lima moderna",
+      "bajada": "Lima Moderna vendió 9,575 viviendas nuevas entre enero y septiembre, 32% más que en 2025.",
+      "que_paso": "Según el reporte de CODIP (el gremio de desarrolladores), Jesús María lidera las ventas de la zona con 1,070 viviendas, seguido de Pueblo Libre con 619. Ojo: la nota no es clara sobre el periodo exacto de esa cifra.",
+      "por_que_importa": "Para un asesor, el porqué vale más que el ranking: conectividad (Salaverry, Brasil, Pershing), áreas verdes como el Campo de Marte y demanda de alquiler cerca de universidades, clínicas y oficinas. Eso es lo que busca el inversionista que compra para alquilar.",
+      "para_conversar": "¿Jesús María es el nuevo Surquillo? Dos distritos que crecen por ubicación céntrica y ticket más bajo que Miraflores o San Isidro.",
+      "fuente": "https://constructianews.com/jesus-maria-lidera-ventas-en-lima-moderna-con-1070-unidades/"
+    },
+    {
+      "tema": "inmo",
+      "visual": "bars",
+      "titulo": "ubuntu duplica ventas y se va a tacna y trujillo",
+      "bajada": "La inmobiliaria de provincias pasa de tres a cinco sedes y apunta a crecer más de 100% en 2027.",
+      "que_paso": "Ubuntu Corporation duplicó sus ventas en 2026 frente a 2025. Abrirá oficinas en Tacna y Trujillo (hoy está en Lima, Arequipa y Puno) y pasará de 13 a 15 proyectos. Su red de asesores independientes saltó de 214 a cerca de 500 en el año.",
+      "por_que_importa": "El crecimiento inmobiliario no es solo Lima: Norte Chico, Arequipa y la selva tienen demanda. La empresa reconoce que cada plaza es distinta; en Puno, por ejemplo, hay poca data pública sobre suelo.",
+      "para_conversar": "Vender con 500 asesores independientes escala rápido, pero ¿cómo controlas la calidad de la venta y del cliente?",
+      "fuente": "https://constructianews.com/ubuntu-corporation-duplica-ventas-y-expande-sedes-a-dos-ciudades/"
+    },
+    {
+      "tema": "ia",
+      "visual": "nodes",
+      "titulo": "la fiebre de agentes en real estate se enfría",
+      "bajada": "Tras un 2026 de hype, el sector inmobiliario de EE.UU. entra a 2027 con más cautela frente a la IA.",
+      "que_paso": "Inman repasa el año: Gartner ubicó a la IA agéntica (agentes que actúan solos, no solo responden) cerca del 'pico de expectativas infladas' de su ciclo de hype. Kevin Hawkins, de WAV Group, cree que una gran inmobiliaria sufrirá tarde o temprano una brecha de seguridad ligada a IA.",
+      "por_que_importa": "En consultoría manejas data sensible de clientes: precios, terrenos, flujos. La lección práctica: usa agentes para el trabajo pesado (recopilar comparables, armar tablas), pero con revisión humana y sin subir información confidencial a herramientas no aprobadas.",
+      "para_conversar": "¿Qué tarea de tu semana delegarías a un agente sin miedo, y cuál nunca?",
+      "fuente": "https://www.inman.com/2026/12/23/ai-in-real-estate-2026/"
+    },
+    {
+      "tema": "fin",
+      "visual": "curve",
+      "titulo": "la inflación de ee.uu. no se rinde",
+      "bajada": "El índice que mira la Fed subió a 3.4% en noviembre, lo más alto desde 2023.",
+      "que_paso": "El PCE subyacente (inflación sin alimentos ni energía, el indicador favorito de la Fed) llegó a 3.4% anual, por encima del 3.3% esperado. El PCE total marcó 3.8%. La Fed ya subió su tasa a 4.00%-4.25% el 9 de diciembre.",
+      "por_que_importa": "El mercado ya ve 85% de probabilidad de otra subida en enero. Con el bono a 10 años en 5.02%, la plata cara en EE.UU. presiona al dólar y encarece el financiamiento en dólares para todos, también para proyectos en Perú.",
+      "para_conversar": "Fed y BCR van en la misma dirección: subiendo. ¿Cuánto aguanta el boom de ventas de vivienda con tasas arriba en ambos lados?",
+      "fuente": "https://admiralmarkets.com/analytics/traders-blog/us-pce-inflation-november-2026-result"
+    },
+    {
+      "tema": "peru",
+      "visual": "steps",
+      "titulo": "se acaba el reinfo: la minería informal tiene un año",
+      "bajada": "APOYO Consultoría ve la nueva Ley MAPE como el primer gran logro del Congreso bicameral.",
+      "que_paso": "La Ley de Pequeña Minería y Minería Artesanal, promulgada el 18 de diciembre, cierra el Reinfo (el registro que protegía a mineros en formalización) el 31 de diciembre. Los cerca de 22,700 inscritos tienen hasta fines de 2027 para cumplir todos los permisos.",
+      "por_que_importa": "En diez años solo el 2% de inscritos se formalizó, y el registro sirvió para lavar oro ilegal. APOYO estima que el 54% de las exportaciones de oro de 2025 vino de fuentes informales o ilegales (17% en 2016). Lo que viene es lo difícil: reglamentos en 60 días y más de 20,000 expedientes que el Minem debe revisar en un año.",
+      "para_conversar": "Es un informe de tu propia casa: ¿qué tan creíble es que el Estado revise 20,000 expedientes en un año sin nueva prórroga?",
+      "fuente": "https://es.linkedin.com/pulse/el-cierre-del-reinfo-marca-un-avance-contra-la-miner%C3%ADa-ui4rc"
+    },
+    {
+      "tema": "mundo",
+      "visual": "grid",
+      "titulo": "ee.uu. y china extienden la tregua comercial",
+      "bajada": "Seis meses más sin escalada de aranceles, hasta el 10 de julio de 2027.",
+      "que_paso": "El secretario del Tesoro, Scott Bessent, anunció la extensión el 23 de diciembre. El mismo día el petróleo WTI cayó 3.71% a US$ 82.13, después de que Trump dijera que no hay planes inmediatos de actuar contra Irán.",
+      "por_que_importa": "China es el principal comprador de los metales peruanos y el petróleo pesa en nuestra inflación. Menos tensión comercial y crudo más barato son dos buenas noticias para el Perú en el cierre del año.",
+      "para_conversar": "Una tregua de seis meses no es un acuerdo: ¿alcanza para que las empresas vuelvan a planificar inversiones?",
+      "fuente": "https://www.babypips.com/news/daily-financial-forex-market-recap-2026-12-23"
+    }
+  ],
+  "flashcards": [
+    {
+      "q": "¿En cuánto cerraría la inflación peruana 2026 según el IPE?",
+      "a": "En torno a 7.0%, fuera del rango meta del BCR (1%-3%) por primera vez desde 2023."
+    },
+    {
+      "q": "¿Cuánto cayó el ingreso laboral real en el 3T 2026?",
+      "a": "1%, la primera caída en cuatro años: unos S/ 20 menos al mes de poder de compra."
+    },
+    {
+      "q": "¿Qué distrito lidera las ventas de vivienda en Lima Moderna?",
+      "a": "Jesús María, con 1,070 viviendas; le sigue Pueblo Libre con 619 (CODIP)."
+    },
+    {
+      "q": "¿Qué es el PCE subyacente?",
+      "a": "La inflación de consumo en EE.UU. sin alimentos ni energía. Es la favorita de la Fed; en noviembre llegó a 3.4%."
+    },
+    {
+      "q": "¿Cuándo cierra el Reinfo y qué plazo tienen los inscritos?",
+      "a": "Cierra el 31 de diciembre de 2026; los inscritos tienen hasta fines de 2027 para cumplir los permisos."
+    },
+    {
+      "q": "¿Qué % de las exportaciones de oro de 2025 fue informal o ilegal según APOYO?",
+      "a": "54%, frente a 17% en 2016."
+    },
+    {
+      "q": "¿Hasta cuándo va la tregua comercial EE.UU.-China?",
+      "a": "Hasta el 10 de julio de 2027, tras una extensión de seis meses."
+    }
+  ],
+  "respuestas": [],
+  "curiosidades": []
+}
