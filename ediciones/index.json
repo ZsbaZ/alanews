@@ -1,6 +1,13 @@
 {
   "ediciones": [
     {
+      "numero": "037",
+      "fecha_corta": "25 dic",
+      "dia": "vie",
+      "titular": "Techo Propio abre 2,689 bonos para construir en terreno propio: inscripciones del 6 al 12 de enero",
+      "archivo": "ediciones/037.json"
+    },
+    {
       "numero": "036",
       "fecha_corta": "24 dic",
       "dia": "jue",

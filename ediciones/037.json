@@ -1,0 +1,110 @@
+{
+  "numero": "037",
+  "fecha": "2026-12-25",
+  "fecha_texto": "viernes 25 dic 2026",
+  "fecha_corta": "25 dic",
+  "nota_edicion": "Edición de Navidad. Semana flaca de noticias: dos historias (proptech e IA) son de inicios de semana. Feliz Navidad, Sebas.",
+  "portada": {
+    "tema": "inmo",
+    "minutos": 4,
+    "titular": "Techo Propio abre 2,689 bonos para construir en terreno propio: inscripciones del 6 al 12 de enero",
+    "que_paso": "El Ministerio de Vivienda aprobó la segunda convocatoria nacional de 2026 de Techo Propio en la modalidad Construcción en Sitio Propio (CSP): hasta 2,689 Bonos Familiares Habitacionales (BFH) para familias que ya tienen terreno. La norma es la RM 461-2026-VIVIENDA.",
+    "por_que_importa": "El bono es un subsidio que no se devuelve: el Estado pone la plata y la familia construye. Equivale a 6 UIT (la UIT es la unidad de referencia tributaria que fija el MEF cada año). Con la UIT 2026 de S/ 5,500, el bono de 2027 superaría los S/ 33,000, porque se calcula con la UIT nueva.",
+    "zoom": "La inscripción va del miércoles 6 al martes 12 de enero de 2027 y se hace a través de Entidades Técnicas registradas en el Fondo Mivivienda, no directamente. Puede cerrarse antes si llegan 3,496 postulantes (los bonos más 30%). Hay montos más altos en algunas regiones: hasta +17% en Madre de Dios, donde el bono superaría los S/ 38,610.",
+    "para_conversar": "Este bono no compra un depa en un proyecto: financia construir en lote propio. Para un desarrollador de vivienda social no es demanda directa, pero sí dice dónde está poniendo la plata el Estado en 2027."
+  },
+  "historias": [
+    {
+      "tema": "inmo",
+      "visual": "dots",
+      "titulo": "lima y callao se llevan la mayor tajada de bonos",
+      "bajada": "266 de los 2,689 bonos van a Lima y Callao; Madre de Dios recibe solo 32.",
+      "que_paso": "El reparto por región de la nueva convocatoria pone primero a Lima y Callao (266), seguidos de San Martín (237), Ica (233), Áncash (226) y La Libertad (210). Además, el Fondo Mivivienda podrá ampliar una vez, hasta 60 días calendario, el plazo de obra de casas afectadas por El Niño 2026-2027 en distritos en emergencia.",
+      "por_que_importa": "El mapa muestra dónde habrá obra chica de vivienda en 2027: fuera de Lima pesa más que en la capital. Y la ampliación por El Niño reconoce que las lluvias van a retrasar construcciones.",
+      "para_conversar": "Piura recibe 182 bonos y Lambayeque 154: el norte golpeado por El Niño concentra buena parte del programa.",
+      "fuente": "https://www.infobae.com/peru/2026/12/24/techo-propio-lanza-en-navidad-2689-bonos-de-vivienda-para-construir-en-terreno-propio-montos-podrian-superar-los-s38610/"
+    },
+    {
+      "tema": "inmo",
+      "visual": "bars",
+      "titulo": "menos plata para proptech, más para la ia",
+      "bajada": "La inversión de riesgo en tecnología inmobiliaria de EE.UU. cayó 14% en 2026, a US$ 2,300 millones.",
+      "que_paso": "Según el reporte de J.P. Morgan citado por Commercial Observer, el venture capital (plata de fondos que apuestan por startups) en real estate tech bajó de US$ 2,900 millones en 2025 a US$ 2,300 millones en 2026. Pero el ticket promedio subió de US$ 12 millones a US$ 14 millones.",
+      "por_que_importa": "Entra menos plata total, pero cada ronda es más grande, y buena parte va a startups de IA. La startup de IA inmobiliaria EliseAI habría duplicado su valorización a US$ 4,000 millones, y Kastle levantó US$ 24 millones para agentes de IA que operan créditos en bancos.",
+      "para_conversar": "El proptech de 'portal bonito' ya no levanta plata; lo que levanta es software que reemplaza horas de trabajo operativo.",
+      "fuente": "https://commercialobserver.com/2026/12/2026-real-estate-tech-investment/"
+    },
+    {
+      "tema": "ia",
+      "visual": "nodes",
+      "titulo": "agentes que hacen la mitad de un alquiler",
+      "bajada": "En Reino Unido, Dwelly dice que sus agentes de IA ya completan 55% de los pasos de un arriendo sin una persona.",
+      "que_paso": "Dwelly, una empresa de alquileres británica, metió agentes de IA en abril de 2026. Según sus propias cifras, pasar de la oferta al contrato firmado bajó de 19 a 11 días y el tiempo del negociador por alquiler se redujo a la mitad, a 3.2 horas.",
+      "por_que_importa": "Un agente de IA es un programa que no solo responde, sino que ejecuta tareas en cadena (filtrar postulantes, pedir documentos, agendar). El ahorro está en el trabajo repetitivo del medio, no en la decisión final.",
+      "para_conversar": "Su meta es 85% de automatización a inicios de 2027. Ojo: son datos de la propia empresa, no auditados.",
+      "fuente": "https://digitalbydefault.ai/blog/property-ai-news-december-2026"
+    },
+    {
+      "tema": "fin",
+      "visual": "curve",
+      "titulo": "el dólar tocó los S/ 3.50",
+      "bajada": "Llegó a S/ 3.503 en la jornada del 23 y cerró en S/ 3.494.",
+      "que_paso": "El tipo de cambio subió 0.09% frente al cierre anterior (S/ 3.491). Un operador de Kambista lo atribuyó a un dólar más fuerte en el mundo y a que el bono del Tesoro de EE.UU. a 10 años subió a 5.032%. El BCR colocó S/ 130 millones en swaps cambiarios (instrumentos para calmar la volatilidad del dólar).",
+      "por_que_importa": "Muchos proyectos inmobiliarios en Lima Top se cotizan en dólares y los compradores ganan en soles: un dólar más caro encarece la cuota inicial.",
+      "para_conversar": "Con el bono a 10 años de EE.UU. arriba de 5%, la presión sobre el sol no viene de Perú, viene de afuera.",
+      "fuente": "https://andina.pe/agencia/noticia-dolar-supera-los-s-350-durante-jornada-y-cierra-s-3494-1104885.aspx"
+    },
+    {
+      "tema": "peru",
+      "visual": "steps",
+      "titulo": "S/ 979 millones en garantías para mypes golpeadas por el niño",
+      "bajada": "COFIDE adjudicó S/ 470.9 millones más del Fondo Crecer en cinco subastas.",
+      "que_paso": "El 22 de diciembre, COFIDE subastó líneas de garantía del Fondo Crecer y repartió S/ 470.9 millones entre 12 entidades, como Mibanco, BCP y varias cajas. Con las subastas previas, el total llega a S/ 979 millones. Una garantía estatal cubre parte del préstamo si la mype no paga.",
+      "por_que_importa": "La cobertura va de 70% a 90% (hasta 95% en agro, pesca y acuicultura), para créditos de hasta S/ 300,000 en zonas en emergencia. Eso empuja a bancos y cajas a prestar o reprogramar deudas.",
+      "para_conversar": "La mype no le pide a COFIDE: va a su banco o caja. Las líneas se usan del 23 de diciembre al 26 de febrero de 2027.",
+      "fuente": "https://www.infobae.com/peru/2026/12/23/cofide-realiza-cinco-nuevas-subastas-y-adjudica-s-4709-millones-en-garantias-para-creditos/"
+    },
+    {
+      "tema": "mundo",
+      "visual": "grid",
+      "titulo": "el bce pisa el freno",
+      "bajada": "Un miembro del BCE ve 'probable' una pausa en las subidas de tasas.",
+      "que_paso": "Yannis Stournaras, del Banco Central Europeo, dijo que es probable pausar las alzas de tasa en la próxima reunión. En Japón, el gobernador del BoJ, Kazuo Ueda, dijo que la economía se recuperó moderadamente y que mirarán el efecto de la IA al fijar su política.",
+      "por_que_importa": "Si Europa deja de subir mientras la Fed sigue apretando, el dólar se fortalece más, y eso llega al tipo de cambio en Lima.",
+      "para_conversar": "Canadá ya subió su tasa a 2.75% el 9 de diciembre: el ciclo de alzas por la inflación sigue en varios países.",
+      "fuente": "https://www.tmgm.com/en/analysis/market-insight/morning-brief-2026-12-23"
+    }
+  ],
+  "flashcards": [
+    {
+      "q": "¿Cuántos bonos ofrece la nueva convocatoria de Techo Propio CSP?",
+      "a": "Hasta 2,689, con inscripción del 6 al 12 de enero de 2027."
+    },
+    {
+      "q": "¿Cuánto vale el bono regular de Techo Propio CSP?",
+      "a": "6 UIT. Con la UIT nueva de 2027 superaría los S/ 33,000."
+    },
+    {
+      "q": "¿Qué región recibe más bonos en esta convocatoria?",
+      "a": "Lima y Callao, con 266."
+    },
+    {
+      "q": "¿Cuánto cayó la inversión de riesgo en proptech de EE.UU. en 2026?",
+      "a": "14%, a US$ 2,300 millones, según J.P. Morgan."
+    },
+    {
+      "q": "¿Qué es una garantía del Fondo Crecer?",
+      "a": "Respaldo del Estado que cubre parte del crédito de una mype si no paga; va de 70% a 95%."
+    },
+    {
+      "q": "¿En cuánto cerró el dólar el 23 de diciembre?",
+      "a": "S/ 3.494, tras tocar S/ 3.503 en la jornada."
+    },
+    {
+      "q": "¿Qué porcentaje de los pasos de un alquiler hacen los agentes de Dwelly?",
+      "a": "Alrededor de 55%, según la propia empresa."
+    }
+  ],
+  "respuestas": [],
+  "curiosidades": []
+}
