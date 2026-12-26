@@ -1,0 +1,89 @@
+{
+  "numero": "038",
+  "fecha": "2026-12-26",
+  "fecha_texto": "sábado 26 dic 2026",
+  "fecha_corta": "26 dic",
+  "nota_edicion": "Día después de Navidad: casi no hubo noticias. Tres historias (Credicorp, LIDZ.ai y el bono de alquiler) son de semanas anteriores pero siguen vigentes.",
+  "portada": {
+    "tema": "inmo",
+    "minutos": 4,
+    "titular": "El Gobierno da poderes extra por El Niño hasta fines de 2027: Vivienda toma el control del drenaje pluvial y las obras urgentes ya no esperan licencia municipal",
+    "que_paso": "En Navidad salió el Decreto de Urgencia 026-2026, que rige hasta el 31 de diciembre de 2027 en los distritos en emergencia por El Niño 2026-2027. El Ministerio de Vivienda (MVCS) podrá manejar temporalmente los sistemas de drenaje pluvial (SARE, las redes que recogen y evacúan el agua de lluvia) aunque sean de gobiernos regionales o municipios.",
+    "por_que_importa": "Las obras urgentes pueden arrancar sin permiso municipal previo, solo registrándose en el Sinpad (el sistema nacional de emergencias). Eso acelera la obra pública en zonas golpeadas por lluvias, y el Ejército podrá operar bombas y motobombas.",
+    "zoom": "También habilita el bono de alquiler de emergencia para el año fiscal 2026, permite que las EPS (empresas de agua) usen en 2027 sus fondos de inversión y reservas para obras de El Niño, y da 5 días hábiles a Salud para autorizar camiones cisterna. La plata sale de reasignaciones de Vivienda y Defensa.",
+    "para_conversar": "Para un proyecto inmobiliario en el norte, la pregunta ya no es solo el precio del m²: es si la zona drena bien cuando llueve. Este decreto dice que el Estado espera un 2027 complicado."
+  },
+  "historias": [
+    {
+      "tema": "inmo",
+      "visual": "steps",
+      "titulo": "S/ 500 al mes para alquilar si tu casa colapsó",
+      "bajada": "Vivienda abrió la convocatoria 25 del año: 78 bonos de alquiler para familias de Piura.",
+      "que_paso": "La RM 458-2026-VIVIENDA aprobó 78 Bonos de Arrendamiento para Emergencias (BAE) para familias cuyas casas colapsaron o quedaron inhabitables por las lluvias. 56 van solo a Sapillica (Ayabaca). Cada bono paga S/ 500 al mes por hasta dos años.",
+      "por_que_importa": "Es demanda de alquiler formal financiada por el Estado en zonas donde casi no existe ese mercado. Con el nuevo decreto de urgencia, este bono queda habilitado para seguir saliendo.",
+      "para_conversar": "Ya van 25 convocatorias en 2026: el bono de alquiler se volvió la herramienta de reacción rápida del ministerio.",
+      "fuente": "https://busquedas.elperuano.pe/dispositivo/NL/2585400-1"
+    },
+    {
+      "tema": "inmo",
+      "visual": "bars",
+      "titulo": "año récord, pero diciembre frena",
+      "bajada": "Credicorp Capital proyecta 32,762 viviendas vendidas en Lima en 2026, 22.3% más que en 2025.",
+      "que_paso": "Credicorp Capital estima que 2026 cerrará con ventas récord de vivienda en Lima, cinco veces el volumen de 2017. Pero recuerda que diciembre y enero son meses flojos y que la recuperación llega en marzo.",
+      "por_que_importa": "Para 2027 espera otro crecimiento de dos dígitos, quizá más lento por El Niño: Gino Layseca (Layseca Asociados) cree que las familias desviarán plata a reparaciones durante el primer semestre.",
+      "para_conversar": "El depa promedio bajó de 81 m² en 2017 a 66 m² en 2026, y los hogares de una persona o parejas sin hijos ya son 25% del total. Nota de Gestión para suscriptores: vale leerla completa.",
+      "fuente": "https://gestion.pe/tu-dinero/ventas-de-vivienda-habra-record-en-2026-pero-frenazo-viene-desde-diciembre-noticia/"
+    },
+    {
+      "tema": "ia",
+      "visual": "nodes",
+      "titulo": "un agente que atiende leads por whatsapp",
+      "bajada": "La chilena LIDZ.ai ya trabaja con unas 25 inmobiliarias en Perú y quiere vender 500 a 600 viviendas al mes aquí.",
+      "que_paso": "LIDZ.ai pone agentes de IA a conversar con compradores por WhatsApp: responden, califican y empujan la venta. Llegó a Perú en setiembre de 2025 y tiene unos 150 clientes en la región.",
+      "por_que_importa": "Según la nota, solo 1 de cada 200 leads termina comprando. Un agente que filtra a los 199 restantes libera horas del equipo comercial. Su siguiente paso es conectar compradores con bancos para el hipotecario.",
+      "para_conversar": "Su meta es pasar por el 30% a 40% de la venta de vivienda nueva en Perú en un par de años. Ambicioso: pregunta en APOYO qué inmobiliarias ya lo usan.",
+      "fuente": "https://gestion.pe/economia/empresas/lidzai-lleva-la-ia-al-sector-inmobiliario-en-peru-y-apunta-a-ganar-mayor-presencia-en-el-mercado-noticia/"
+    },
+    {
+      "tema": "fin",
+      "visual": "curve",
+      "titulo": "el dólar se calma bajo S/ 3.50",
+      "bajada": "Las casas de cambio de Lima abrieron el sábado comprando a S/ 3.460 y vendiendo a S/ 3.480.",
+      "que_paso": "Tras rozar los S/ 3.50 esta semana, el tipo de cambio en el mercado paralelo (casas de cambio, fuera de los bancos) amaneció este sábado en S/ 3.460 compra y S/ 3.480 venta.",
+      "por_que_importa": "Muchos departamentos se cotizan en dólares y muchas familias ganan en soles. Cada centavo que sube el dólar encarece la cuota inicial para quien ahorra en soles.",
+      "para_conversar": "Si te preguntan si conviene comprar dólares: el lunes vuelve a operar el mercado formal y ahí se ve la tendencia real.",
+      "fuente": "https://larepublica.pe/economia/precio-del-dolar/2026/12/26/precio-del-dolar-hoy-en-peru-sabado-26-de-diciembre-revisa-el-tipo-de-cambio-en-bancos-y-casas-de-cambio-1831925"
+    },
+    {
+      "tema": "peru",
+      "visual": "bars",
+      "titulo": "perú pasaría a chile por US$ 154 millones",
+      "bajada": "Con las cifras del FMI, el PBI nominal peruano de 2027 sería US$ 413,597 millones, apenas encima de Chile.",
+      "que_paso": "Según el World Economic Outlook de octubre del FMI, Perú sería la quinta economía de América Latina en 2027, detrás de Brasil, México, Argentina y Colombia. Chile quedaría sexto con US$ 413,443 millones.",
+      "por_que_importa": "El FMI ve a Perú creciendo 3% en 2026 y 2.9% en 2027, contra 0.6% y 2.6% de Chile. El PBI nominal es el tamaño de la economía en dólares corrientes, sin ajustar por precios.",
+      "para_conversar": "Ojo con el titular: por persona, Chile tendría US$ 20,415 y Perú US$ 11,783. Más grande no es más rico.",
+      "fuente": "https://larepublica.pe/mundo/2026/12/25/las-15-economias-mas-grandes-de-america-latina-en-2027-segun-el-fmi-peru-superaria-a-chile-y-ocuparia-el-quinto-lugar-617375"
+    },
+    {
+      "tema": "mundo",
+      "visual": "grid",
+      "titulo": "quién le debe más al fmi en la región",
+      "bajada": "Argentina le debe US$ 56,169 millones al FMI; Ecuador, US$ 9,627 millones.",
+      "que_paso": "Bloomberg Línea armó el ranking de deuda con el FMI al cierre de 2026. Argentina lidera de lejos, pero en relación al tamaño de su economía el más expuesto es Surinam (9.49% del PBI). Bolivia recibió en octubre un programa de US$ 1,900 millones y Colombia negociaría unos US$ 15,000 millones.",
+      "por_que_importa": "Deberle al FMI significa aceptar condiciones de ajuste fiscal. Perú no aparece en la lista, un punto a favor cuando las calificadoras miran la región.",
+      "para_conversar": "Argentina ya recibió US$ 16,700 millones de su programa de US$ 20,000 millones a 48 meses.",
+      "fuente": "https://www.bloomberglinea.com/economia/los-paises-de-america-latina-mas-endeudados-con-el-fmi-al-cierre-de-2026/"
+    }
+  ],
+  "flashcards": [
+    { "q": "¿Hasta cuándo rigen las medidas del DU 026-2026 por El Niño?", "a": "Hasta el 31 de diciembre de 2027." },
+    { "q": "¿Qué es el SARE?", "a": "El sistema de recolección y evacuación de aguas pluviales: el drenaje de lluvia. Con el decreto, Vivienda puede manejarlo temporalmente." },
+    { "q": "¿Cuánto paga el Bono de Arrendamiento para Emergencias?", "a": "S/ 500 al mes, por hasta dos años." },
+    { "q": "¿Cuántas viviendas vendería Lima en 2026 según Credicorp Capital?", "a": "32,762, un récord y 22.3% más que en 2025." },
+    { "q": "¿Qué proporción de leads compra, según la nota de LIDZ.ai?", "a": "1 de cada 200." },
+    { "q": "¿Qué puesto tendría Perú en América Latina en 2027 por PBI nominal, según el FMI?", "a": "El quinto, superando a Chile por US$ 154 millones." },
+    { "q": "¿Qué país de la región tiene la mayor deuda con el FMI en relación a su PBI?", "a": "Surinam, con 9.49%. En monto, Argentina (US$ 56,169 millones)." }
+  ],
+  "respuestas": [],
+  "curiosidades": []
+}

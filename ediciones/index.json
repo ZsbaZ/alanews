@@ -1,6 +1,13 @@
 {
   "ediciones": [
     {
+      "numero": "038",
+      "fecha_corta": "26 dic",
+      "dia": "sáb",
+      "titular": "El Gobierno da poderes extra por El Niño hasta fines de 2027: Vivienda toma el control del drenaje pluvial y las obras urgentes ya no esperan licencia municipal",
+      "archivo": "ediciones/038.json"
+    },
+    {
       "numero": "037",
       "fecha_corta": "25 dic",
       "dia": "vie",
